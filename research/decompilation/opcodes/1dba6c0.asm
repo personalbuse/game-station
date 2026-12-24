@@ -1,0 +1,12 @@
+01eba6c0	MOV EAX,ESI
+01eba6c2	SHR EAX,0x6
+01eba6c5	MOV ECX,ESI
+01eba6c7	SHR ECX,0xd
+01eba6ca	AND ECX,0xf8
+01eba6d0	SHR ESI,0x8
+01eba6d3	AND ESI,0xf8
+01eba6d9	AND AL,0x1f
+01eba6db	OR AL,0x20
+01eba6dd	SHRX RAX,qword ptr [RDI + RCX*0x1 + 0x48b80],RAX
+01eba6e7	MOV qword ptr [RDI + RSI*0x1 + 0x48b80],RAX
+01eba6ef	RET

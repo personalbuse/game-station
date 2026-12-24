@@ -1,0 +1,15 @@
+10 pc=a4001144 320x240 lit=0 hash=88efd400 samples=0 pcm=00000000 rate=33600 missing=0
+20 pc=a40000d4 320x240 lit=0 hash=88efd400 samples=0 pcm=00000000 rate=33600 missing=0
+30 pc=a40000d0 320x240 lit=0 hash=88efd400 samples=0 pcm=00000000 rate=33600 missing=0
+40 pc=a40002b0 320x240 lit=0 hash=88efd400 samples=0 pcm=00000000 rate=33600 missing=0
+50 pc=800108dc 640x240 lit=1665 hash=e6dd09c1 samples=0 pcm=00000000 rate=33600 missing=0
+60 pc=800108dc 640x240 lit=1657 hash=d34659b9 samples=0 pcm=00000000 rate=33600 missing=0
+70 pc=800108dc 640x240 lit=1657 hash=73407c39 samples=0 pcm=00000000 rate=33600 missing=0
+80 pc=800108dc 640x240 lit=1661 hash=d793af3d samples=0 pcm=00000000 rate=33600 missing=0
+90 pc=800108dc 640x240 lit=1647 hash=0189482f samples=0 pcm=00000000 rate=33600 missing=0
+100 pc=800108dc 640x240 lit=1656 hash=f3ba02f8 samples=0 pcm=00000000 rate=33600 missing=0
+110 pc=800108d0 640x240 lit=1621 hash=f115c715 samples=0 pcm=00000000 rate=33600 missing=0
+120 pc=800108dc 640x240 lit=1606 hash=21dd6dc6 samples=0 pcm=00000000 rate=33600 missing=0
+130 pc=800108dc 640x240 lit=1607 hash=32aa6587 samples=0 pcm=00000000 rate=33600 missing=0
+140 pc=800108dc 640x240 lit=1597 hash=eb2a457d samples=0 pcm=00000000 rate=33600 missing=0
+150 pc=800108dc 640x240 lit=1608 hash=63f2bcc8 samples=0 pcm=00000000 rate=33600 missing=0

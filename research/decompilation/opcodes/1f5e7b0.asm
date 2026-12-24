@@ -1,0 +1,10 @@
+0205e7b0	CMP byte ptr [RDI + 0x46ec],0x3
+0205e7b7	JZ 0x0205e7dd
+0205e7b9	MOV byte ptr [RDI + 0x46ec],0x1
+0205e7c0	MOV EAX,dword ptr [RDI + 0x8700]
+0205e7c6	ADD EAX,0x4
+0205e7c9	AND EAX,0xf0000000
+0205e7ce	AND ESI,0x3ffffff
+0205e7d4	LEA EAX,[RAX + RSI*0x4]
+0205e7d7	MOV dword ptr [RDI + 0x46e8],EAX
+0205e7dd	RET

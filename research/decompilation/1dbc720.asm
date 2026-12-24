@@ -1,0 +1,12 @@
+01ebc720	PUSH R14
+01ebc722	PUSH RBX
+01ebc723	PUSH RAX
+01ebc724	MOV RBX,RDI
+01ebc727	MOV RAX,qword ptr [RDI + 0xa30]
+01ebc72e	MOV R14,qword ptr [RDI + 0xa38]
+01ebc735	MOV qword ptr [RDI + 0xa30],-0x1
+01ebc740	INC RAX
+01ebc743	LEA RCX,[0x685184]
+01ebc74a	MOVSXD RAX,dword ptr [RCX + RAX*0x4]
+01ebc74e	ADD RAX,RCX
+01ebc751	JMP RAX

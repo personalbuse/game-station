@@ -1,0 +1,37 @@
+01e81c90	CMP byte ptr [RDI + 0x86f8],0x0
+01e81c97	JNZ 0x01e81ca1
+01e81c99	ADD qword ptr [RDI + 0x4a920],0x14
+01e81ca1	SHR ESI,0x2
+01e81ca4	AND ESI,0x3fff
+01e81caa	CMP ESI,0x2
+01e81cad	JZ 0x01e81cf6
+01e81caf	CMP ESI,0x3
+01e81cb2	JZ 0x01e81ccb
+01e81cb4	MOV EAX,0xffffff
+01e81cb9	CMP ESI,0x4
+01e81cbc	JZ 0x01e81cf5
+01e81cbe	CMP ESI,0x8
+01e81cc1	JNC 0x01e81d0d
+01e81cc3	MOV EAX,dword ptr [RDI + RSI*0x4 + 0x4b590]
+01e81cca	RET
+01e81ccb	MOV EAX,dword ptr [RDI + 0x4b59c]
+01e81cd1	MOV ECX,EAX
+01e81cd3	AND ECX,0x60
+01e81cd6	SETZ DL
+01e81cd9	CMP ECX,dword ptr [RDI + 0x4b5c0]
+01e81cdf	SETNZ SIL
+01e81ce3	OR SIL,DL
+01e81ce6	JNZ 0x01e81cef
+01e81ce8	MOV byte ptr [RDI + 0x86f9],0x1
+01e81cef	MOV dword ptr [RDI + 0x4b5c0],ECX
+01e81cf5	RET
+01e81cf6	CMP byte ptr [RDI + 0x4b5c4],0x0
+01e81cfd	JZ 0x01e81d06
+01e81cff	MOV byte ptr [RDI + 0x86f9],0x1
+01e81d06	MOV EAX,dword ptr [RDI + 0x4b598]
+01e81d0c	RET
+01e81d0d	PUSH RAX
+01e81d0e	LEA RDX,[0x40042a8]
+01e81d15	MOV RDI,RSI
+01e81d18	MOV ESI,0x8
+01e81d1d	CALL qword ptr [0x0415a238]

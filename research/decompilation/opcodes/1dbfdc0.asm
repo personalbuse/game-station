@@ -1,0 +1,100 @@
+01ebfdc0	PUSH R15
+01ebfdc2	PUSH R14
+01ebfdc4	PUSH RBX
+01ebfdc5	SUB RSP,0x10
+01ebfdc9	MOV RCX,qword ptr [RDI + 0x4a938]
+01ebfdd0	TEST ECX,0x20000000
+01ebfdd6	JNZ 0x01ebfe85
+01ebfddc	MOVZX EAX,byte ptr [RDI + 0x4a941]
+01ebfde3	SHL EAX,0x8
+01ebfde6	LEA RDX,[RAX + 0x1000002c]
+01ebfded	MOV qword ptr [RDI + 0x4a940],RDX
+01ebfdf4	TEST CL,0x2
+01ebfdf7	JNZ 0x01ebfe3f
+01ebfdf9	MOV RDX,qword ptr [RDI + 0x48d90]
+01ebfe00	MOV qword ptr [RDI + 0x4a948],RDX
+01ebfe07	MOVZX ESI,byte ptr [RDI + 0x48d88]
+01ebfe0e	CMP ESI,0x8
+01ebfe11	JA 0x01ebfe3f
+01ebfe13	MOV R8D,0x118
+01ebfe19	BT R8D,ESI
+01ebfe1d	JNC 0x01ebfe3f
+01ebfe1f	MOV ESI,0x80000000
+01ebfe24	ADD RAX,RSI
+01ebfe27	ADD RAX,0x1000002c
+01ebfe2d	MOV qword ptr [RDI + 0x4a940],RAX
+01ebfe34	ADD RDX,-0x4
+01ebfe38	MOV qword ptr [RDI + 0x4a948],RDX
+01ebfe3f	MOV RAX,RCX
+01ebfe42	OR RAX,0x2
+01ebfe46	MOV qword ptr [RDI + 0x4a938],RAX
+01ebfe4d	TEST ECX,0x400000
+01ebfe53	MOV RAX,-0x7ffffe80
+01ebfe5a	MOV RCX,-0x403ffc80
+01ebfe61	CMOVZ RCX,RAX
+01ebfe65	MOV qword ptr [RDI + 0x48d90],RCX
+01ebfe6c	MOV byte ptr [RDI + 0x48d88],0x6
+01ebfe73	ADD qword ptr [RDI + 0x4a920],0x2
+01ebfe7b	ADD RSP,0x10
+01ebfe7f	POP RBX
+01ebfe80	POP R14
+01ebfe82	POP R15
+01ebfe84	RET
+01ebfe85	MOV EAX,0x80000000
+01ebfe8a	MOV EDX,ESI
+01ebfe8c	SHR EDX,0x12
+01ebfe8f	AND EDX,0xf8
+01ebfe95	MOVSX R9,SI
+01ebfe99	ADD R9,qword ptr [RDI + RDX*0x1 + 0x48b80]
+01ebfea1	MOV EDX,R9D
+01ebfea4	AND EDX,0xc0000000
+01ebfeaa	CMP EDX,EAX
+01ebfeac	JZ 0x01ebfec6
+01ebfeae	MOV RDX,R9
+01ebfeb1	SHR RDX,0x20
+01ebfeb5	CMP EDX,0x90000000
+01ebfebb	JNZ 0x01ebfefb
+01ebfebd	ADD RAX,0x20000000
+01ebfec3	OR R9,RAX
+01ebfec6	MOV EAX,R9D
+01ebfec9	AND EAX,0x1fffffff
+01ebfece	XOR R8D,R8D
+01ebfed1	TEST R9D,0x20000000
+01ebfed8	SETZ R8B
+01ebfedc	SHR ESI,0x10
+01ebfedf	TEST ECX,0x4000000
+01ebfee5	JNZ 0x01ebff47
+01ebfee7	MOV ECX,ESI
+01ebfee9	AND ECX,0x1e
+01ebfeec	SHL ESI,0x5
+01ebfeef	SHRX RDX,qword ptr [RDI + RCX*0x8 + 0x497c8],RSI
+01ebfef9	JMP 0x01ebff52
+01ebfefb	MOV RBX,RSI
+01ebfefe	MOV RAX,RSP
+01ebff01	MOV RSI,RDI
+01ebff04	MOV RDI,RAX
+01ebff07	MOV R15,RSI
+01ebff0a	MOV R14,R9
+01ebff0d	MOV RDX,R9
+01ebff10	XOR ECX,ECX
+01ebff12	CALL 0x0205ff30
+01ebff17	CMP byte ptr [RSP + 0x9],0x0
+01ebff1c	JNZ 0x01ebfe7b
+01ebff22	MOV RAX,qword ptr [RSP]
+01ebff26	MOVZX R8D,byte ptr [RSP + 0x8]
+01ebff2c	MOV RDI,R15
+01ebff2f	MOV RCX,qword ptr [R15 + 0x4a938]
+01ebff36	MOV RSI,RBX
+01ebff39	MOV R9,R14
+01ebff3c	SHR ESI,0x10
+01ebff3f	TEST ECX,0x4000000
+01ebff45	JZ 0x01ebfee7
+01ebff47	AND ESI,0x1f
+01ebff4a	MOV RDX,qword ptr [RDI + RSI*0x8 + 0x497c8]
+01ebff52	MOV RSI,RAX
+01ebff55	MOV ECX,0xffffffff
+01ebff5a	ADD RSP,0x10
+01ebff5e	POP RBX
+01ebff5f	POP R14
+01ebff61	POP R15
+01ebff63	JMP 0x01e830b0

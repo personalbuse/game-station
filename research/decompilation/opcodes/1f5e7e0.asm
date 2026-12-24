@@ -1,0 +1,8 @@
+0205e7e0	CMP byte ptr [RDI + 0x46ec],0x3
+0205e7e7	JZ 0x0205e803
+0205e7e9	MOV byte ptr [RDI + 0x46ec],0x1
+0205e7f0	SHR ESI,0x13
+0205e7f3	AND ESI,0x7c
+0205e7f6	MOV EAX,dword ptr [RDI + RSI*0x1 + 0x4560]
+0205e7fd	MOV dword ptr [RDI + 0x46e8],EAX
+0205e803	RET

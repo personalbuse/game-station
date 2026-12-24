@@ -1,0 +1,22 @@
+// Offline tests of the actual wasm-bindgen ABI. No user cartridges or saves.
+import {readFileSync} from "node:fs";
+import assert from "node:assert/strict";
+import {Core,initSync} from "./pkg/gopher64_core.js";
+initSync({module:readFileSync(new URL("./pkg/gopher64_core_bg.wasm",import.meta.url))});
+const rom=readFileSync(process.argv[2]);
+assert.throws(()=>new Core(rom.subarray(0,4095)));
+const original=new Core(rom);
+const save=original.export_save();
+assert.equal(original.save_dirty(),false);
+original.free();
+for (let i=69;i<save.length;i++)save[i]=(i*37)&255;
+const restored=new Core(rom);
+restored.import_save(save);
+assert.deepEqual(restored.export_save(),save);
+const invalid=save.slice();
+invalid[10]^=1;
+assert.throws(()=>restored.import_save(invalid));
+assert.throws(()=>restored.import_save(save.slice(0,-1)));
+assert.deepEqual(restored.export_save(),save);
+restored.free();
+console.log("Battery and Controller Pak save round-trip, invalid length and identity passed");

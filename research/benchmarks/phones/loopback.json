@@ -1,0 +1,108 @@
+{
+  "platform": "Linux-6.18.55-1-MANJARO-x86_64-with-glibc2.44",
+  "python": "3.14.7",
+  "websockets": "17.4",
+  "launcher_sha256": "0d118b26ba160509c488c7d511c3b8f0938482c094216cb686416af10df11010",
+  "clients": 4,
+  "target_hz_per_client": 60,
+  "warmup_per_client": 30,
+  "samples_per_client": 600,
+  "total_samples": 2400,
+  "measured_seconds": 10.456,
+  "milliseconds": {
+    "J1": {
+      "controller_ack_rtt": {
+        "p50": 1.5028,
+        "p95": 5.9031,
+        "p99": 12.1699
+      },
+      "adapter_emit_to_host_sse": {
+        "p50": 0.7944,
+        "p95": 3.8782,
+        "p99": 7.0
+      },
+      "phone_send_to_host_sse": {
+        "p50": 1.5208,
+        "p95": 5.5154,
+        "p99": 9.4272
+      }
+    },
+    "J2": {
+      "controller_ack_rtt": {
+        "p50": 1.5561,
+        "p95": 6.3106,
+        "p99": 15.0872
+      },
+      "adapter_emit_to_host_sse": {
+        "p50": 0.714,
+        "p95": 3.6174,
+        "p99": 6.8393
+      },
+      "phone_send_to_host_sse": {
+        "p50": 1.6599,
+        "p95": 6.1801,
+        "p99": 9.281
+      }
+    },
+    "J3": {
+      "controller_ack_rtt": {
+        "p50": 1.6495,
+        "p95": 6.7016,
+        "p99": 14.9261
+      },
+      "adapter_emit_to_host_sse": {
+        "p50": 0.6626,
+        "p95": 3.731,
+        "p99": 7.9262
+      },
+      "phone_send_to_host_sse": {
+        "p50": 1.9192,
+        "p95": 6.4181,
+        "p99": 10.279
+      }
+    },
+    "J4": {
+      "controller_ack_rtt": {
+        "p50": 1.7299,
+        "p95": 6.872,
+        "p99": 14.9695
+      },
+      "adapter_emit_to_host_sse": {
+        "p50": 0.6255,
+        "p95": 3.7095,
+        "p99": 8.2401
+      },
+      "phone_send_to_host_sse": {
+        "p50": 2.0213,
+        "p95": 6.6143,
+        "p99": 10.3015
+      }
+    },
+    "pooled": {
+      "controller_ack_rtt": {
+        "p50": 1.6084,
+        "p95": 6.357,
+        "p99": 14.9695
+      },
+      "adapter_emit_to_host_sse": {
+        "p50": 0.7039,
+        "p95": 3.7608,
+        "p99": 7.8259
+      },
+      "phone_send_to_host_sse": {
+        "p50": 1.7589,
+        "p95": 6.2623,
+        "p99": 10.2719
+      }
+    }
+  },
+  "ui": {
+    "browser": "157.0.8103.79",
+    "invitation_j2_qr_and_code": true,
+    "theme_after_reload": "Noche",
+    "style_after_reload": "Arcade",
+    "layout_after_reload": true,
+    "layout_after_controller_restart": true
+  },
+  "independent_controller_alive_host_and_profile_unchanged": true
+}

@@ -1,0 +1,31 @@
+[package]
+name="gopher64-core"
+version="1.2.6"
+edition="2024"
+license="GPL-3.0-only"
+
+[lib]
+crate-type=["cdylib","rlib"]
+
+[dependencies]
+sha2="0.11"
+rustc-hash="2"
+rand={version="0.10",default-features=false,features=["serde"]}
+serde={version="1",features=["derive"]}
+serde-big-array="0.5"
+postcard={version="1.1",default-features=false,features=["use-std"]}
+miniz_oxide="0.8"
+time="0.3"
+encoding_rs="0.8"
+fatfs={version="0.3",default-features=false,features=["std","alloc"]}
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen="=0.2.129"
+
+[profile.release]
+opt-level=3
+
+[features]
+native-rdp = ["dep:game-station-native-rdp"]
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+game-station-native-rdp = {path="native-rdp", optional=true}

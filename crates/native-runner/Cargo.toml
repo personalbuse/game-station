@@ -1,0 +1,14 @@
+[package]
+name = "native-runner"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[features]
+default=["native-rdp"]
+native-rdp=["gopher64-core/native-rdp"]
+
+[dependencies]
+emulator-api = { path = "../emulator-api" }
+gopher64-core = { path = "../../emulators/gopher64/core" }
+jpeg-encoder = { version = "0.6", features = ["simd"] }

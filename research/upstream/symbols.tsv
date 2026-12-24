@@ -1,0 +1,838 @@
+# ELF SHA256 57b2cadae9c0e62e7fd0124c7b00b75fb2cb3ee37f85d58c28fafbed8398c3ee
+address	function	location
+0x0000000000ff7a20	gopher64::device::rdram::write_regs	src/device/rdram.rs:178
+0x0000000000ff7af0	gopher64::device::rdram::read_mem_fast	src/device/rdram.rs:39
+0x0000000000ff7c10	gopher64::device::rdram::write_mem_repeat	src/device/rdram.rs:123
+0x0000000000ff8160	gopher64::device::rdram::set_write_handler	src/device/rdram.rs:109
+0x0000000000ff8220	gopher64::device::rdram::rdram_calculate_cycles	src/device/rdram.rs:217
+0x0000000000ff8260	gopher64::device::rdram::init	src/device/rdram.rs:188
+0x0000000000ff8560	gopher64::device::rdram::read_mem	src/device/rdram.rs:56
+0x0000000000ff8720	gopher64::device::rdram::read_regs	src/device/rdram.rs:156
+0x0000000000ff8870	gopher64::device::rdram::write_mem	src/device/rdram.rs:86
+0x0000000000ff8d80	gopher64::device::memory::data_write	src/device/memory.rs:112
+0x0000000000ff8e50	gopher64::device::memory::write_cycles	src/device/memory.rs:87
+0x0000000000ff8ec0	gopher64::device::memory::masked_write_32	src/device/memory.rs:55
+0x0000000000ff8ee0	gopher64::device::memory::masked_write_64	src/device/memory.rs:59
+0x0000000000ff8f10	gopher64::device::memory::init	src/device/memory.rs:132
+0x0000000000ff9bd0	gopher64::device::memory::data_read	src/device/memory.rs:95
+0x0000000000ff9e10	gopher64::device::pif::process_ram	src/device/pif.rs:206
+0x0000000000ff9f40	gopher64::device::pif::vru_enabled	src/device/pif.rs:247
+0x0000000000ff9fa0	gopher64::device::pif::write_reply	src/device/pif.rs:145
+0x0000000000ffa120	gopher64::device::pif::packet_lengths	src/device/pif.rs:165
+0x0000000000ffa150	gopher64::device::pif::update_pif_ram	src/device/pif.rs:94
+0x0000000000ffa940	gopher64::device::pif::dma_write_target	src/device/pif.rs:151
+0x0000000000ffaaf0	gopher64::device::pif::n64_cic_nus_6105	src/device/pif.rs:327
+0x0000000000ffafd0	gopher64::device::pif::clear_joybus_layout	src/device/pif.rs:172
+0x0000000000ffb030	gopher64::device::pif::connect_pif_channels	src/device/pif.rs:251
+0x0000000000ffb120	gopher64::device::pif::controller_connected	src/device/pif.rs:237
+0x0000000000ffb240	gopher64::device::pif::process_cic_challenge	src/device/pif.rs:306
+0x0000000000ffb6b0	gopher64::device::pif::setup_channels_format	src/device/pif.rs:178
+0x0000000000ffb9f0	gopher64::device::pif::init	src/device/pif.rs:278
+0x0000000000ffbb60	gopher64::device::pif::read_mem	src/device/pif.rs:53
+0x0000000000ffbec0	gopher64::device::pif::reset_pif	src/device/pif.rs:263
+0x0000000000ffbfe0	gopher64::device::pif::write_mem	src/device/pif.rs:77
+0x0000000000ffdb80	gopher64::device::cop2::map_instructions	src/device/cop2.rs:67
+0x0000000000ffdd50	gopher64::device::cop2::cfc2	src/device/cop2.rs:25
+0x0000000000ffddf0	gopher64::device::cop2::ctc2	src/device/cop2.rs:47
+0x0000000000ffde80	gopher64::device::cop2::init	src/device/cop2.rs:104
+0x0000000000ffde90	gopher64::device::cop2::mfc2	src/device/cop2.rs:10
+0x0000000000ffdf30	gopher64::device::cop2::mtc2	src/device/cop2.rs:33
+0x0000000000ffdfc0	gopher64::device::cop2::dmfc2	src/device/cop2.rs:18
+0x0000000000ffe060	gopher64::device::cop2::dmtc2	src/device/cop2.rs:40
+0x0000000000ffe0f0	gopher64::device::cop2::reserved	src/device/cop2.rs:55
+0x0000000000ffe140	gopher64::device::cop2::unusable	src/device/cop2.rs:63
+0x000000000104a7e0	gopher64::device::exceptions::reset_event	src/device/exceptions.rs:158
+0x000000000104a870	gopher64::device::exceptions::trap_exception	src/device/exceptions.rs:58
+0x000000000104a8a0	gopher64::device::exceptions::break_exception	src/device/exceptions.rs:70
+0x000000000104a8d0	gopher64::device::exceptions::exception_general	src/device/exceptions.rs:175
+0x000000000104aa60	gopher64::device::exceptions::syscall_exception	src/device/exceptions.rs:64
+0x000000000104aa90	gopher64::device::exceptions::overflow_exception	src/device/exceptions.rs:46
+0x000000000104aac0	gopher64::device::exceptions::reserved_exception	src/device/exceptions.rs:76
+0x000000000104aaf0	gopher64::device::exceptions::tlb_miss_exception	src/device/exceptions.rs:95
+0x000000000104aea0	gopher64::device::exceptions::interrupt_exception	src/device/exceptions.rs:41
+0x000000000104aed0	gopher64::device::exceptions::set_exception_cause	src/device/exceptions.rs:35
+0x000000000104af10	gopher64::device::exceptions::cop_unusable_exception	src/device/exceptions.rs:82
+0x000000000104af40	gopher64::device::exceptions::address_error_exception	src/device/exceptions.rs:88
+0x000000000104af90	gopher64::device::exceptions::check_pending_interrupts	src/device/exceptions.rs:4
+0x000000000104b040	gopher64::device::exceptions::floating_point_exception	src/device/exceptions.rs:52
+0x000000000104b300	gopher64::ui::video::load_state	src/ui/video.rs:202
+0x000000000104b470	gopher64::ui::video::pause_loop	src/ui/video.rs:212
+0x000000000104b520	gopher64::ui::video::save_state	src/ui/video.rs:194
+0x000000000104b530	gopher64::ui::video::state_size	src/ui/video.rs:190
+0x000000000104b540	gopher64::ui::video::fps_counter	src/ui/video.rs:148
+0x000000000104b6f0	gopher64::ui::video::render_frame	src/ui/video.rs:186
+0x000000000104b700	gopher64::ui::video::set_register	src/ui/video.rs:285
+0x000000000104b710	gopher64::ui::video::update_screen	src/ui/video.rs:182
+0x000000000104b720	gopher64::ui::video::build_gfx_info	src/ui/video.rs:13
+0x000000000104b8f0	gopher64::ui::video::check_callback	src/ui/video.rs:226
+0x000000000104bd30	gopher64::ui::video::check_rdram_read	src/ui/video.rs:300
+0x000000000104bd50	gopher64::ui::video::onscreen_message	src/ui/video.rs:309
+0x000000000104bed0	gopher64::ui::video::process_rdp_list	src/ui/video.rs:291
+0x000000000104bee0	gopher64::ui::video::check_rdram_write	src/ui/video.rs:305
+0x000000000104bf00	gopher64::ui::video::translate_rdp_busy_until	src/ui/video.rs:295
+0x000000000104bf20	gopher64::ui::video::idle	src/ui/video.rs:198
+0x000000000104bf30	gopher64::ui::video::init	src/ui/video.rs:37
+0x000000000104c920	gopher64::ui::video::close	src/ui/video.rs:175
+0x000000000105a8b0	gopher64::device::ri::write_regs	src/device/ri.rs:39
+0x000000000105a950	gopher64::device::ri::read_regs	src/device/ri.rs:19
+0x000000000105ab20	gopher64::savestates::serialize_m128i::<&mut postcard::ser::serializer::Serializer<postcard::ser::flavors::alloc_vec::AllocVec>>	src/savestates.rs:42
+0x000000000105ab60	gopher64::savestates::deserialize_m128i::<&mut postcard::de::deserializer::Deserializer<postcard::de::flavors::Slice>>	src/savestates.rs:50
+0x000000000105ac00	gopher64::savestates::default_instructions::<16>	src/savestates.rs:378
+0x000000000105ac50	gopher64::savestates::default_instructions::<32>	src/savestates.rs:378
+0x000000000105aca0	gopher64::savestates::default_instructions::<64>	src/savestates.rs:378
+0x000000000105acf0	gopher64::savestates::default_instructions::<8>	src/savestates.rs:378
+0x000000000105ad40	gopher64::savestates::serialize_sorted_map::<&mut postcard::ser::serializer::Serializer<postcard::ser::flavors::alloc_vec::AllocVec>, u32, u8>	src/savestates.rs:62
+0x000000000105b1b0	gopher64::savestates::serialize_sorted_map::<&mut postcard::ser::serializer::Serializer<postcard::ser::flavors::alloc_vec::AllocVec>, u64, gopher64::device::tlb::TlbLut>	src/savestates.rs:62
+0x000000000105b620	gopher64::savestates::serialize_m128i_array::<&mut postcard::ser::serializer::Serializer<postcard::ser::flavors::alloc_vec::AllocVec>>	src/savestates.rs:81
+0x000000000105b810	gopher64::savestates::deserialize_m128i_array::<&mut postcard::de::deserializer::Deserializer<postcard::de::flavors::Slice>, 16>	src/savestates.rs:33
+0x000000000105b840	gopher64::savestates::deserialize_m128i_array::<&mut postcard::de::deserializer::Deserializer<postcard::de::flavors::Slice>, 32>	src/savestates.rs:33
+0x0000000001068260	gopher64::device::mi::write_regs	src/device/mi.rs:61
+0x0000000001068310	gopher64::device::mi::update_init_mode	src/device/mi.rs:75
+0x0000000001068480	gopher64::device::mi::update_intr_mask	src/device/mi.rs:105
+0x0000000001068650	gopher64::device::mi::set_rcp_interrupt	src/device/mi.rs:152
+0x0000000001068680	gopher64::device::mi::clear_rcp_interrupt	src/device/mi.rs:144
+0x00000000010686d0	gopher64::device::mi::init	src/device/mi.rs:157
+0x00000000010686e0	gopher64::device::mi::read_regs	src/device/mi.rs:52
+0x0000000001069180	gopher64::device::rdp::read_regs_dpc	src/device/rdp.rs:51
+0x0000000001069360	gopher64::device::rdp::read_regs_dps	src/device/rdp.rs:140
+0x00000000010693d0	gopher64::device::rdp::write_regs_dpc	src/device/rdp.rs:81
+0x00000000010695e0	gopher64::device::rdp::write_regs_dps	src/device/rdp.rs:149
+0x0000000001069660	gopher64::device::rdp::update_dpc_status	src/device/rdp.rs:157
+0x0000000001069820	gopher64::device::rdp::rdp_interrupt_event	src/device/rdp.rs:211
+0x0000000001069840	gopher64::device::rdp::translate_busy_until	src/device/rdp.rs:136
+0x0000000001069860	gopher64::device::rdp::init	src/device/rdp.rs:205
+0x0000000001069890	gopher64::device::rdp::run_rdp	src/device/rdp.rs:116
+0x00000000010e4890	gopher64::device::cart::format_eeprom	src/device/cart.rs:149
+0x00000000010e4900	gopher64::device::cart::af_rtc_read_block	src/device/cart.rs:180
+0x00000000010e4a50	gopher64::device::cart::af_rtc_write_block	src/device/cart.rs:200
+0x00000000010e4ba0	gopher64::device::cart::process	src/device/cart.rs:74
+0x00000000010e51d0	gopher64::device::cart::byte2bcd	src/device/cart.rs:28
+0x00000000010e5210	gopher64::device::cart::rtc_time	src/device/cart.rs:161
+0x00000000010f1a90	gopher64::ui::audio::play_audio	src/ui/audio.rs:120
+0x00000000010f1fc0	gopher64::ui::audio::queue_audio	src/ui/audio.rs:153
+0x00000000010f23d0	gopher64::ui::audio::update_freq	src/ui/audio.rs:21
+0x00000000010f2440	gopher64::ui::audio::reset_stream	src/ui/audio.rs:42
+0x00000000010f2490	gopher64::ui::audio::frequency_ratio	src/ui/audio.rs:15
+0x00000000010f2560	gopher64::ui::audio::init_game_audio	src/ui/audio.rs:50
+0x00000000010f2650	gopher64::ui::audio::close_game_audio	src/ui/audio.rs:83
+0x00000000010f26a0	gopher64::ui::audio::reset_game_audio	src/ui/audio.rs:37
+0x00000000010f26d0	gopher64::ui::audio::lower_audio_volume	src/ui/audio.rs:92
+0x00000000010f2850	gopher64::ui::audio::raise_audio_volume	src/ui/audio.rs:106
+0x00000000010f29e0	gopher64::ui::audio::init	src/ui/audio.rs:9
+0x00000000010f2a10	gopher64::ui::audio::close	src/ui/audio.rs:79
+0x000000000111ed40	gopher64::device::controller::mempak::format_mempak	src/device/controller/mempak.rs:8
+0x000000000111ffd0	gopher64::device::controller::mempak::read	src/device/controller/mempak.rs:84
+0x0000000001120110	gopher64::device::controller::mempak::write	src/device/controller/mempak.rs:98
+0x0000000001121a30	gopher64::device::cpu::decode_opcode	src/device/cpu.rs:49
+0x0000000001121c60	gopher64::device::cpu::in_delay_slot	src/device/cpu.rs:247
+0x0000000001121ca0	gopher64::device::cpu::map_instructions	src/device/cpu.rs:60
+0x0000000001122570	gopher64::device::cpu::in_delay_slot_taken	src/device/cpu.rs:254
+0x00000000011225b0	gopher64::device::cpu::run	src/device/cpu.rs:261
+0x0000000001122af0	gopher64::device::cpu::init	src/device/cpu.rs:229
+0x0000000001123030	gopher64::device::tlb::clear_cache	src/device/tlb.rs:29
+0x00000000011230c0	gopher64::device::tlb::get_physical_address	src/device/tlb.rs:273
+0x0000000001123410	gopher64::device::tlb::read	src/device/tlb.rs:58
+0x00000000011238c0	gopher64::device::tlb::probe	src/device/tlb.rs:152
+0x0000000001123a20	gopher64::device::tlb::write	src/device/tlb.rs:85
+0x0000000001124710	gopher64::device::tlb::tlb_map	src/device/tlb.rs:206
+0x0000000001124e50	gopher64::device::tlb::tlb_unmap	src/device/tlb.rs:171
+0x00000000011c00b0	gopher64::device::rsp_interface::dma_cycles	src/device/rsp_interface.rs:236
+0x00000000011c0240	gopher64::device::rsp_interface::read_regs2	src/device/rsp_interface.rs:369
+0x00000000011c02b0	gopher64::device::rsp_interface::write_regs	src/device/rsp_interface.rs:342
+0x00000000011c04e0	gopher64::device::rsp_interface::write_regs2	src/device/rsp_interface.rs:378
+0x00000000011c05e0	gopher64::device::rsp_interface::read_mem_fast	src/device/rsp_interface.rs:92
+0x00000000011c0710	gopher64::device::rsp_interface::update_sp_status	src/device/rsp_interface.rs:394
+0x00000000011c0ca0	gopher64::device::rsp_interface::apply_pending_status	src/device/rsp_interface.rs:521
+0x00000000011c0cf0	gopher64::device::rsp_interface::init	src/device/rsp_interface.rs:549
+0x00000000011c0d10	gopher64::device::rsp_interface::do_dma	src/device/rsp_interface.rs:148
+0x00000000011c18c0	gopher64::device::rsp_interface::do_task	src/device/rsp_interface.rs:507
+0x00000000011c1940	gopher64::device::rsp_interface::fifo_pop	src/device/rsp_interface.rs:281
+0x00000000011c1a20	gopher64::device::rsp_interface::read_mem	src/device/rsp_interface.rs:105
+0x00000000011c1bf0	gopher64::device::rsp_interface::fifo_push	src/device/rsp_interface.rs:247
+0x00000000011c1d70	gopher64::device::rsp_interface::read_regs	src/device/rsp_interface.rs:303
+0x00000000011c1f90	gopher64::device::rsp_interface::rsp_event	src/device/rsp_interface.rs:528
+0x00000000011c2040	gopher64::device::rsp_interface::write_mem	src/device/rsp_interface.rs:129
+0x00000000011c68f0	gopher64::device::controller::vru::set_status	src/device/controller/vru.rs:53
+0x00000000011c6a00	gopher64::device::controller::vru::vru_talking_event	src/device/controller/vru.rs:244
+0x00000000011c6a10	gopher64::device::controller::vru::create_word_mappings	src/device/controller/vru.rs:248
+0x00000000011ee750	gopher64::device::controller::vru::init	src/device/controller/vru.rs:37
+0x00000000011ee760	gopher64::device::controller::vru::process	src/device/controller/vru.rs:71
+0x00000000011efce0	gopher64::device::controller::vru::reset_vru	src/device/controller/vru.rs:41
+0x00000000011f0390	gopher64::device::cart::rom::is_system_pal	src/device/cart/rom.rs:147
+0x00000000011f04f0	gopher64::device::cart::rom::read_mem_fast	src/device/cart/rom.rs:25
+0x00000000011f0520	gopher64::device::cart::rom::calculate_hash	src/device/cart/rom.rs:185
+0x00000000011f06b0	gopher64::device::cart::rom::read_cart_word	src/device/cart/rom.rs:14
+0x00000000011f0740	gopher64::device::cart::rom::romsave_persists	src/device/cart/rom.rs:10
+0x00000000011f0750	gopher64::device::cart::rom::init	src/device/cart/rom.rs:130
+0x00000000011f0b70	gopher64::device::cart::rom::set_cic	src/device/cart/rom.rs:157
+0x00000000011f0da0	gopher64::device::cart::rom::dma_read	src/device/cart/rom.rs:76
+0x00000000011f0f20	gopher64::device::cart::rom::read_mem	src/device/cart/rom.rs:34
+0x00000000011f0fb0	gopher64::device::cart::rom::dma_write	src/device/cart/rom.rs:103
+0x00000000011f1190	gopher64::device::cart::rom::write_mem	src/device/cart/rom.rs:51
+0x00000000011f1700	gopher64::device::controller::gbcart::ram_offset	src/device/controller/gbcart.rs:291
+0x00000000011f17a0	gopher64::device::controller::gbcart::resize_ram	src/device/controller/gbcart.rs:146
+0x00000000011f1920	gopher64::device::controller::gbcart::rom_offset	src/device/controller/gbcart.rs:287
+0x00000000011f19a0	gopher64::device::controller::gbcart::write_mbc1	src/device/controller/gbcart.rs:300
+0x00000000011f1bb0	gopher64::device::controller::gbcart::write_mbc3	src/device/controller/gbcart.rs:356
+0x00000000011f1f70	gopher64::device::controller::gbcart::write_mbc5	src/device/controller/gbcart.rs:432
+0x00000000011f21e0	gopher64::device::controller::gbcart::advance_rtc	src/device/controller/gbcart.rs:223
+0x00000000011f2510	gopher64::device::controller::gbcart::mbc1_ram_bank	src/device/controller/gbcart.rs:295
+0x00000000011f2540	gopher64::device::controller::gbcart::update_rtc_regs	src/device/controller/gbcart.rs:217
+0x00000000011f25a0	gopher64::device::controller::gbcart::fill	src/device/controller/gbcart.rs:283
+0x00000000011f2640	gopher64::device::controller::gbcart::init	src/device/controller/gbcart.rs:89
+0x00000000011f49f0	gopher64::device::controller::gbcart::read	src/device/controller/gbcart.rs:492
+0x00000000011f4bc0	gopher64::device::controller::gbcart::save	src/device/controller/gbcart.rs:164
+0x00000000011f5f10	gopher64::device::controller::gbcart::write	src/device/controller/gbcart.rs:515
+0x00000000011f6040	gopher64::device::controller::gbcart::read_ram	src/device/controller/gbcart.rs:263
+0x00000000011f6200	gopher64::device::controller::gbcart::read_rom	src/device/controller/gbcart.rs:253
+0x00000000011f63c0	gopher64::device::controller::gbcart::read_file	src/device/controller/gbcart.rs:78
+0x00000000011f65d0	gopher64::device::controller::gbcart::read_mbc1	src/device/controller/gbcart.rs:329
+0x00000000011f6790	gopher64::device::controller::gbcart::read_mbc3	src/device/controller/gbcart.rs:396
+0x00000000011f6ab0	gopher64::device::controller::gbcart::read_mbc5	src/device/controller/gbcart.rs:463
+0x00000000011f6cd0	gopher64::device::controller::gbcart::write_ram	src/device/controller/gbcart.rs:273
+0x0000000001216130	gopher64::device::cart::sc64::write_regs	src/device/cart/sc64.rs:63
+0x0000000001218680	gopher64::device::cart::sc64::format_sdcard	src/device/cart/sc64.rs:38
+0x00000000012187f0	gopher64::device::cart::sc64::dma_read	src/device/cart/sc64.rs:436
+0x00000000012189c0	gopher64::device::cart::sc64::read_mem	src/device/cart/sc64.rs:389
+0x0000000001218cf0	gopher64::device::cart::sc64::dma_write	src/device/cart/sc64.rs:467
+0x0000000001218eb0	gopher64::device::cart::sc64::read_regs	src/device/cart/sc64.rs:46
+0x0000000001219010	gopher64::device::cart::sc64::write_mem	src/device/cart/sc64.rs:411
+0x000000000121b3a0	gopher64::device::unmapped::read_mem_fast	src/device/unmapped.rs:3
+0x000000000121b3d0	gopher64::device::unmapped::read_mem	src/device/unmapped.rs:12
+0x000000000121b3f0	gopher64::device::unmapped::write_mem	src/device/unmapped.rs:20
+0x0000000001225b40	gopher64::device::controller::bk2::parse_frame	src/device/controller/bk2.rs:159
+0x0000000001226320	gopher64::device::controller::bk2::parse_log_key	src/device/controller/bk2.rs:99
+0x0000000001297300	gopher64::ui::storage::load_saves	src/ui/storage.rs:261
+0x0000000001299070	gopher64::ui::storage::save_event	src/ui/storage.rs:478
+0x0000000001299080	gopher64::ui::storage::write_save	src/ui/storage.rs:513
+0x0000000001299630	gopher64::ui::storage::write_saves	src/ui/storage.rs:451
+0x00000000012997d0	gopher64::ui::storage::format_saves	src/ui/storage.rs:373
+0x0000000001299810	gopher64::ui::storage::get_game_crc	src/ui/storage.rs:176
+0x000000000129a050	gopher64::ui::storage::compress_file	src/ui/storage.rs:393
+0x000000000129a460	gopher64::ui::storage::get_game_name	src/ui/storage.rs:190
+0x000000000129a7b0	gopher64::ui::storage::get_save_type	src/ui/storage.rs:101
+0x000000000129bbb0	gopher64::ui::storage::schedule_save	src/ui/storage.rs:482
+0x000000000129bc70	gopher64::ui::storage::decompress_file	src/ui/storage.rs:380
+0x000000000129c160	gopher64::ui::storage::writeback_sdcard	src/ui/storage.rs:415
+0x000000000129c590	gopher64::ui::storage::init	src/ui/storage.rs:200
+0x00000000012b9e90	gopher64::device::ai::write_regs	src/device/ai.rs:141
+0x00000000012ba130	gopher64::device::ai::get_dma_duration	src/device/ai.rs:49
+0x00000000012ba1d0	gopher64::device::ai::play_consumed_samples	src/device/ai.rs:75
+0x00000000012ba2c0	gopher64::device::ai::get_remaining_dma_length	src/device/ai.rs:30
+0x00000000012ba3f0	gopher64::device::ai::do_dma	src/device/ai.rs:56
+0x00000000012ba4d0	gopher64::device::ai::fifo_pop	src/device/ai.rs:109
+0x00000000012ba560	gopher64::device::ai::dma_event	src/device/ai.rs:166
+0x00000000012ba590	gopher64::device::ai::fifo_push	src/device/ai.rs:89
+0x00000000012ba660	gopher64::device::ai::read_regs	src/device/ai.rs:123
+0x00000000012ef5e0	gopher64::device::cpu_instructions::bits_above_mask::<u64>	src/device/cpu_instructions.rs:47
+0x00000000012ef5f0	gopher64::device::cpu_instructions::bits_below_mask::<u64>	src/device/cpu_instructions.rs:43
+0x00000000012ef660	gopher64::device::cpu_instructions::bshift::<u64>	src/device/cpu_instructions.rs:35
+0x00000000012ef680	gopher64::device::cpu_instructions::hshift::<u64>	src/device/cpu_instructions.rs:39
+0x00000000012efe70	gopher64::device::events::dummy_event	src/device/events.rs:107
+0x00000000012efea0	gopher64::device::events::create_event	src/device/events.rs:28
+0x00000000012eff40	gopher64::device::events::remove_event	src/device/events.rs:51
+0x00000000012effb0	gopher64::device::events::trigger_event	src/device/events.rs:77
+0x00000000012f0040	gopher64::device::events::set_next_event	src/device/events.rs:88
+0x00000000012f0150	gopher64::device::events::create_event_at	src/device/events.rs:36
+0x00000000012f01d0	gopher64::device::events::translate_events	src/device/events.rs:98
+0x00000000012f02d0	gopher64::device::events::get_event_handler	src/device/events.rs:56
+0x00000000012f0400	gopher64::device::events::get_event	src/device/events.rs:44
+0x0000000001327560	gopher64::device::controller::transferpak::read	src/device/controller/transferpak.rs:28
+0x0000000001327820	gopher64::device::controller::transferpak::write	src/device/controller/transferpak.rs:85
+0x000000000132c0a0	gopher64::device::cart::sram::FlashramEraseSetup::Sector	src/device/cart/sram.rs:30
+0x000000000132c0b0	gopher64::device::cart::sram::flash_read	src/device/cart/sram.rs:110
+0x000000000132c4d0	gopher64::device::cart::sram::format_sram	src/device/cart/sram.rs:77
+0x000000000132c550	gopher64::device::cart::sram::sram_offset	src/device/cart/sram.rs:64
+0x000000000132c660	gopher64::device::cart::sram::format_flash	src/device/cart/sram.rs:84
+0x000000000132c6d0	gopher64::device::cart::sram::dma_read_sram	src/device/cart/sram.rs:195
+0x000000000132c860	gopher64::device::cart::sram::read_mem_sram	src/device/cart/sram.rs:96
+0x000000000132c900	gopher64::device::cart::sram::dma_read_flash	src/device/cart/sram.rs:221
+0x000000000132cac0	gopher64::device::cart::sram::dma_write_sram	src/device/cart/sram.rs:246
+0x000000000132cc40	gopher64::device::cart::sram::read_mem_flash	src/device/cart/sram.rs:135
+0x000000000132ccb0	gopher64::device::cart::sram::write_mem_sram	src/device/cart/sram.rs:156
+0x000000000132cf10	gopher64::device::cart::sram::dma_write_flash	src/device/cart/sram.rs:263
+0x000000000132d200	gopher64::device::cart::sram::write_mem_flash	src/device/cart/sram.rs:176
+0x000000000132d250	gopher64::device::cart::sram::flashram_command	src/device/cart/sram.rs:284
+0x000000000132d570	gopher64::device::cart::sram::flashram_finish_operation	src/device/cart/sram.rs:318
+0x000000000132d590	gopher64::device::cart::sram::is_sram	src/device/cart/sram.rs:41
+0x000000000132d5e0	gopher64::device::cart::sram::dma_read	src/device/cart/sram.rs:237
+0x000000000132d660	gopher64::device::cart::sram::read_mem	src/device/cart/sram.rs:141
+0x000000000132d6e0	gopher64::device::cart::sram::dma_write	src/device/cart/sram.rs:275
+0x000000000132d760	gopher64::device::cart::sram::sram_size	src/device/cart/sram.rs:52
+0x000000000132d7f0	gopher64::device::cart::sram::write_mem	src/device/cart/sram.rs:182
+0x000000000132d970	gopher64::device::cpu_instructions::j	src/device/cpu_instructions.rs:75
+0x000000000132da10	gopher64::device::cpu_instructions::check_absolute_idle_loop	src/device/cpu_instructions.rs:63
+0x000000000132dae0	gopher64::device::cpu_instructions::check_relative_idle_loop	src/device/cpu_instructions.rs:51
+0x000000000132dbc0	gopher64::device::cpu_instructions::jr	src/device/cpu_instructions.rs:939
+0x000000000132dc80	gopher64::device::cpu_instructions::lb	src/device/cpu_instructions.rs:297
+0x000000000132dfb0	gopher64::device::cpu_instructions::ld	src/device/cpu_instructions.rs:796
+0x000000000132e310	gopher64::device::cpu_instructions::lh	src/device/cpu_instructions.rs:316
+0x000000000132e640	gopher64::device::cpu_instructions::ll	src/device/cpu_instructions.rs:747
+0x000000000132e930	gopher64::device::cpu_instructions::lw	src/device/cpu_instructions.rs:362
+0x000000000132ec10	gopher64::device::cpu_instructions::or	src/device/cpu_instructions.rs:1152
+0x000000000132ed10	gopher64::device::cpu_instructions::rd	src/device/cpu_instructions.rs:3
+0x000000000132ed20	gopher64::device::cpu_instructions::rs	src/device/cpu_instructions.rs:7
+0x000000000132ed30	gopher64::device::cpu_instructions::rt	src/device/cpu_instructions.rs:11
+0x000000000132ed40	gopher64::device::cpu_instructions::sa	src/device/cpu_instructions.rs:15
+0x000000000132ed50	gopher64::device::cpu_instructions::sb	src/device/cpu_instructions.rs:465
+0x000000000132f0a0	gopher64::device::cpu_instructions::sc	src/device/cpu_instructions.rs:822
+0x000000000132f400	gopher64::device::cpu_instructions::sd	src/device/cpu_instructions.rs:877
+0x000000000132f750	gopher64::device::cpu_instructions::sh	src/device/cpu_instructions.rs:486
+0x000000000132faa0	gopher64::device::cpu_instructions::sw	src/device/cpu_instructions.rs:534
+0x000000000132fd50	gopher64::device::cpu_instructions::add	src/device/cpu_instructions.rs:1115
+0x000000000132fe80	gopher64::device::cpu_instructions::and	src/device/cpu_instructions.rs:1147
+0x000000000132ff80	gopher64::device::cpu_instructions::beq	src/device/cpu_instructions.rs:101
+0x00000000013300c0	gopher64::device::cpu_instructions::bne	src/device/cpu_instructions.rs:111
+0x0000000001330200	gopher64::device::cpu_instructions::div	src/device/cpu_instructions.rs:1031
+0x00000000013304a0	gopher64::device::cpu_instructions::imm	src/device/cpu_instructions.rs:19
+0x00000000013304b0	gopher64::device::cpu_instructions::jal	src/device/cpu_instructions.rs:85
+0x0000000001330600	gopher64::device::cpu_instructions::lbu	src/device/cpu_instructions.rs:380
+0x0000000001330930	gopher64::device::cpu_instructions::ldl	src/device/cpu_instructions.rs:231
+0x0000000001330e00	gopher64::device::cpu_instructions::ldr	src/device/cpu_instructions.rs:262
+0x0000000001331330	gopher64::device::cpu_instructions::lhu	src/device/cpu_instructions.rs:399
+0x0000000001331660	gopher64::device::cpu_instructions::lld	src/device/cpu_instructions.rs:767
+0x00000000013319e0	gopher64::device::cpu_instructions::lui	src/device/cpu_instructions.rs:175
+0x0000000001331a60	gopher64::device::cpu_instructions::lwl	src/device/cpu_instructions.rs:337
+0x0000000001331e90	gopher64::device::cpu_instructions::lwr	src/device/cpu_instructions.rs:418
+0x0000000001332330	gopher64::device::cpu_instructions::lwu	src/device/cpu_instructions.rs:447
+0x0000000001332600	gopher64::device::cpu_instructions::nor	src/device/cpu_instructions.rs:1162
+0x0000000001332700	gopher64::device::cpu_instructions::ori	src/device/cpu_instructions.rs:167
+0x00000000013327d0	gopher64::device::cpu_instructions::scd	src/device/cpu_instructions.rs:846
+0x0000000001332bc0	gopher64::device::cpu_instructions::sdl	src/device/cpu_instructions.rs:553
+0x0000000001333040	gopher64::device::cpu_instructions::sdr	src/device/cpu_instructions.rs:582
+0x00000000013334e0	gopher64::device::cpu_instructions::se8	src/device/cpu_instructions.rs:31
+0x00000000013334f0	gopher64::device::cpu_instructions::sll	src/device/cpu_instructions.rs:903
+0x00000000013335e0	gopher64::device::cpu_instructions::slt	src/device/cpu_instructions.rs:1167
+0x00000000013336e0	gopher64::device::cpu_instructions::sra	src/device/cpu_instructions.rs:913
+0x00000000013337d0	gopher64::device::cpu_instructions::srl	src/device/cpu_instructions.rs:908
+0x00000000013338c0	gopher64::device::cpu_instructions::sub	src/device/cpu_instructions.rs:1131
+0x00000000013339f0	gopher64::device::cpu_instructions::swl	src/device/cpu_instructions.rs:507
+0x0000000001333df0	gopher64::device::cpu_instructions::swr	src/device/cpu_instructions.rs:607
+0x0000000001334220	gopher64::device::cpu_instructions::teq	src/device/cpu_instructions.rs:1231
+0x00000000013342e0	gopher64::device::cpu_instructions::tge	src/device/cpu_instructions.rs:1206
+0x00000000013343a0	gopher64::device::cpu_instructions::tlt	src/device/cpu_instructions.rs:1219
+0x0000000001334460	gopher64::device::cpu_instructions::tne	src/device/cpu_instructions.rs:1237
+0x0000000001334520	gopher64::device::cpu_instructions::xor	src/device/cpu_instructions.rs:1157
+0x0000000001334620	gopher64::device::cpu_instructions::addi	src/device/cpu_instructions.rs:141
+0x0000000001334720	gopher64::device::cpu_instructions::addu	src/device/cpu_instructions.rs:1124
+0x0000000001334830	gopher64::device::cpu_instructions::andi	src/device/cpu_instructions.rs:163
+0x0000000001334900	gopher64::device::cpu_instructions::beql	src/device/cpu_instructions.rs:179
+0x0000000001334a40	gopher64::device::cpu_instructions::bgez	src/device/cpu_instructions.rs:1279
+0x0000000001334b40	gopher64::device::cpu_instructions::bgtz	src/device/cpu_instructions.rs:131
+0x0000000001334c40	gopher64::device::cpu_instructions::blez	src/device/cpu_instructions.rs:121
+0x0000000001334d40	gopher64::device::cpu_instructions::bltz	src/device/cpu_instructions.rs:1269
+0x0000000001334e40	gopher64::device::cpu_instructions::bnel	src/device/cpu_instructions.rs:189
+0x0000000001334f80	gopher64::device::cpu_instructions::dadd	src/device/cpu_instructions.rs:1178
+0x00000000013350b0	gopher64::device::cpu_instructions::ddiv	src/device/cpu_instructions.rs:1087
+0x0000000001335480	gopher64::device::cpu_instructions::divu	src/device/cpu_instructions.rs:1053
+0x00000000013356f0	gopher64::device::cpu_instructions::dsll	src/device/cpu_instructions.rs:1243
+0x00000000013357d0	gopher64::device::cpu_instructions::dsra	src/device/cpu_instructions.rs:1251
+0x00000000013358c0	gopher64::device::cpu_instructions::dsrl	src/device/cpu_instructions.rs:1247
+0x00000000013359a0	gopher64::device::cpu_instructions::dsub	src/device/cpu_instructions.rs:1192
+0x0000000001335ad0	gopher64::device::cpu_instructions::jalr	src/device/cpu_instructions.rs:953
+0x0000000001335c90	gopher64::device::cpu_instructions::mfhi	src/device/cpu_instructions.rs:977
+0x0000000001335d00	gopher64::device::cpu_instructions::mflo	src/device/cpu_instructions.rs:985
+0x0000000001335d70	gopher64::device::cpu_instructions::mthi	src/device/cpu_instructions.rs:981
+0x0000000001335de0	gopher64::device::cpu_instructions::mtlo	src/device/cpu_instructions.rs:989
+0x0000000001335e50	gopher64::device::cpu_instructions::mult	src/device/cpu_instructions.rs:1009
+0x0000000001335f60	gopher64::device::cpu_instructions::se16	src/device/cpu_instructions.rs:27
+0x0000000001335f70	gopher64::device::cpu_instructions::se32	src/device/cpu_instructions.rs:23
+0x0000000001335f80	gopher64::device::cpu_instructions::sllv	src/device/cpu_instructions.rs:918
+0x00000000013360a0	gopher64::device::cpu_instructions::slti	src/device/cpu_instructions.rs:153
+0x0000000001336170	gopher64::device::cpu_instructions::sltu	src/device/cpu_instructions.rs:1173
+0x0000000001336270	gopher64::device::cpu_instructions::srav	src/device/cpu_instructions.rs:932
+0x00000000013363a0	gopher64::device::cpu_instructions::srlv	src/device/cpu_instructions.rs:925
+0x00000000013364c0	gopher64::device::cpu_instructions::subu	src/device/cpu_instructions.rs:1140
+0x00000000013365d0	gopher64::device::cpu_instructions::sync	src/device/cpu_instructions.rs:975
+0x00000000013365e0	gopher64::device::cpu_instructions::teqi	src/device/cpu_instructions.rs:1333
+0x0000000001336670	gopher64::device::cpu_instructions::tgei	src/device/cpu_instructions.rs:1309
+0x0000000001336700	gopher64::device::cpu_instructions::tgeu	src/device/cpu_instructions.rs:1213
+0x00000000013367c0	gopher64::device::cpu_instructions::tlti	src/device/cpu_instructions.rs:1321
+0x0000000001336850	gopher64::device::cpu_instructions::tltu	src/device/cpu_instructions.rs:1225
+0x0000000001336910	gopher64::device::cpu_instructions::tnei	src/device/cpu_instructions.rs:1339
+0x00000000013369a0	gopher64::device::cpu_instructions::xori	src/device/cpu_instructions.rs:171
+0x0000000001336a70	gopher64::device::cpu_instructions::addiu	src/device/cpu_instructions.rs:148
+0x0000000001336b40	gopher64::device::cpu_instructions::bgezl	src/device/cpu_instructions.rs:1299
+0x0000000001336c40	gopher64::device::cpu_instructions::bgtzl	src/device/cpu_instructions.rs:209
+0x0000000001336d40	gopher64::device::cpu_instructions::blezl	src/device/cpu_instructions.rs:199
+0x0000000001336e40	gopher64::device::cpu_instructions::bltzl	src/device/cpu_instructions.rs:1289
+0x0000000001336f40	gopher64::device::cpu_instructions::cache	src/device/cpu_instructions.rs:630
+0x0000000001337c60	gopher64::device::cpu_instructions::daddi	src/device/cpu_instructions.rs:219
+0x0000000001337d60	gopher64::device::cpu_instructions::daddu	src/device/cpu_instructions.rs:1187
+0x0000000001337e70	gopher64::device::cpu_instructions::ddivu	src/device/cpu_instructions.rs:1104
+0x00000000013380c0	gopher64::device::cpu_instructions::dmult	src/device/cpu_instructions.rs:1071
+0x0000000001338250	gopher64::device::cpu_instructions::dsllv	src/device/cpu_instructions.rs:993
+0x0000000001338370	gopher64::device::cpu_instructions::dsrav	src/device/cpu_instructions.rs:1003
+0x0000000001338490	gopher64::device::cpu_instructions::dsrlv	src/device/cpu_instructions.rs:998
+0x00000000013385b0	gopher64::device::cpu_instructions::dsubu	src/device/cpu_instructions.rs:1201
+0x00000000013386c0	gopher64::device::cpu_instructions::multu	src/device/cpu_instructions.rs:1021
+0x00000000013387d0	gopher64::device::cpu_instructions::sltiu	src/device/cpu_instructions.rs:158
+0x00000000013388b0	gopher64::device::cpu_instructions::tgeiu	src/device/cpu_instructions.rs:1315
+0x0000000001338940	gopher64::device::cpu_instructions::tltiu	src/device/cpu_instructions.rs:1327
+0x00000000013389d0	gopher64::device::cpu_instructions::bgezal	src/device/cpu_instructions.rs:1356
+0x0000000001338b60	gopher64::device::cpu_instructions::bltzal	src/device/cpu_instructions.rs:1345
+0x0000000001338c90	gopher64::device::cpu_instructions::daddiu	src/device/cpu_instructions.rs:226
+0x0000000001338d70	gopher64::device::cpu_instructions::dmultu	src/device/cpu_instructions.rs:1079
+0x0000000001338e90	gopher64::device::cpu_instructions::dsll32	src/device/cpu_instructions.rs:1256
+0x0000000001338f90	gopher64::device::cpu_instructions::dsra32	src/device/cpu_instructions.rs:1264
+0x0000000001339090	gopher64::device::cpu_instructions::dsrl32	src/device/cpu_instructions.rs:1260
+0x0000000001339190	gopher64::device::cpu_instructions::bgezall	src/device/cpu_instructions.rs:1385
+0x00000000013392c0	gopher64::device::cpu_instructions::bltzall	src/device/cpu_instructions.rs:1374
+0x000000000133f870	gopher64::device::pi::write_regs	src/device/pi.rs:138
+0x000000000133fb70	gopher64::device::pi::get_handler	src/device/pi.rs:111
+0x000000000133fc50	gopher64::device::pi::calculate_cycles	src/device/pi.rs:175
+0x000000000133fff0	gopher64::device::pi::unknown_dma_read	src/device/pi.rs:209
+0x0000000001340020	gopher64::device::pi::unknown_dma_write	src/device/pi.rs:218
+0x0000000001340130	gopher64::device::pi::randomize_interrupt_time	src/device/pi.rs:171
+0x0000000001340150	gopher64::device::pi::dma_read	src/device/pi.rs:56
+0x0000000001340310	gopher64::device::pi::dma_event	src/device/pi.rs:202
+0x0000000001340340	gopher64::device::pi::dma_write	src/device/pi.rs:82
+0x0000000001340530	gopher64::device::pi::read_regs	src/device/pi.rs:41
+0x000000000137e4f0	gopher64::device::cop0::add_cycles	src/device/cop0.rs:270
+0x000000000137e540	gopher64::device::cop0::execute_cp0	src/device/cop0.rs:179
+0x000000000137e5a0	gopher64::device::cop0::compare_event	src/device/cop0.rs:249
+0x000000000137e610	gopher64::device::cop0::map_instructions	src/device/cop0.rs:274
+0x000000000137eb60	gopher64::device::cop0::set_random_register	src/device/cop0.rs:260
+0x000000000137eca0	gopher64::device::cop0::get_control_registers	src/device/cop0.rs:198
+0x000000000137edd0	gopher64::device::cop0::set_control_registers	src/device/cop0.rs:207
+0x000000000137efc0	gopher64::device::cop0::schedule_compare_event	src/device/cop0.rs:236
+0x000000000137f060	gopher64::device::cop0::eret	src/device/cop0.rs:162
+0x000000000137f110	gopher64::device::cop0::init	src/device/cop0.rs:378
+0x000000000137f310	gopher64::device::cop0::mfc0	src/device/cop0.rs:117
+0x000000000137f3a0	gopher64::device::cop0::mtc0	src/device/cop0.rs:128
+0x000000000137f420	gopher64::device::cop0::noop	src/device/cop0.rs:196
+0x000000000137f430	gopher64::device::cop0::tlbp	src/device/cop0.rs:158
+0x000000000137f450	gopher64::device::cop0::tlbr	src/device/cop0.rs:145
+0x000000000137f470	gopher64::device::cop0::dmfc0	src/device/cop0.rs:123
+0x000000000137f4f0	gopher64::device::cop0::dmtc0	src/device/cop0.rs:137
+0x000000000137f570	gopher64::device::cop0::tlbwi	src/device/cop0.rs:149
+0x000000000137f590	gopher64::device::cop0::tlbwr	src/device/cop0.rs:153
+0x000000000137f5c0	gopher64::device::cop0::break_	src/device/cop0.rs:187
+0x000000000137f5e0	gopher64::device::cop0::syscall	src/device/cop0.rs:183
+0x000000000137f600	gopher64::device::cop0::reserved	src/device/cop0.rs:191
+0x000000000137fd20	gopher64::device::controller::pak_switch_event	src/device/controller.rs:152
+0x0000000001380150	gopher64::device::controller::start_pak_switch	src/device/controller.rs:137
+0x00000000013801f0	gopher64::device::controller::pak_crc	src/device/controller.rs:109
+0x0000000001380260	gopher64::device::controller::process	src/device/controller.rs:34
+0x0000000001380b40	gopher64::device::controller::data_crc	src/device/controller.rs:119
+0x0000000001381a40	gopher64::device::cart::patches::apply	src/device/cart/patches.rs:3
+0x0000000001386600	gopher64::device::si::Transfer::Read	src/device/si.rs:26
+0x0000000001386610	gopher64::device::si::write_regs	src/device/si.rs:92
+0x0000000001386730	gopher64::device::si::start_transfer	src/device/si.rs:50
+0x0000000001386790	gopher64::device::si::copy_pif_to_rdram	src/device/si.rs:116
+0x0000000001386a40	gopher64::device::si::copy_rdram_to_pif	src/device/si.rs:107
+0x0000000001386d80	gopher64::device::si::randomize_interrupt_time	src/device/si.rs:46
+0x0000000001386da0	gopher64::device::si::dma_read	src/device/si.rs:60
+0x0000000001386e30	gopher64::device::si::io_write	src/device/si.rs:83
+0x0000000001386e50	gopher64::device::si::dma_event	src/device/si.rs:127
+0x0000000001386f10	gopher64::device::si::dma_write	src/device/si.rs:66
+0x00000000013870e0	gopher64::device::si::dram_addr	src/device/si.rs:56
+0x0000000001387100	gopher64::device::si::read_regs	src/device/si.rs:37
+0x0000000001387170	gopher64::device::is_viewer::read_mem	src/device/is_viewer.rs:5
+0x00000000013872b0	gopher64::device::is_viewer::write_mem	src/device/is_viewer.rs:18
+0x00000000013c2800	gopher64::device::controller::rumble::read	src/device/controller/rumble.rs:4
+0x00000000013c2850	gopher64::device::controller::rumble::write	src/device/controller/rumble.rs:14
+0x00000000013c6f70	gopher64::device::rsp_cpu::decode_opcode	src/device/rsp_cpu.rs:203
+0x00000000013c7290	gopher64::device::rsp_cpu::in_delay_slot	src/device/rsp_cpu.rs:119
+0x00000000013c7310	gopher64::device::rsp_cpu::map_instructions	src/device/rsp_cpu.rs:247
+0x00000000013c8580	gopher64::device::rsp_cpu::elapsed_cpu_cycles	src/device/rsp_cpu.rs:199
+0x00000000013c85c0	gopher64::device::rsp_cpu::in_delay_slot_taken	src/device/rsp_cpu.rs:124
+0x00000000013c85f0	gopher64::device::rsp_cpu::run	src/device/rsp_cpu.rs:128
+0x00000000013c8980	gopher64::device::rsp_cpu::init	src/device/rsp_cpu.rs:609
+0x00000000013c9cc0	gopher64::device::rsp_su_instructions::get_vpr128	src/device/rsp_su_instructions.rs:139
+0x00000000013c9ce0	gopher64::device::rsp_su_instructions::modify_vpr8	src/device/rsp_su_instructions.rs:49
+0x00000000013c9da0	gopher64::device::rsp_su_instructions::modify_vpr16	src/device/rsp_su_instructions.rs:59
+0x00000000013c9f20	gopher64::device::rsp_su_instructions::modify_vpr32	src/device/rsp_su_instructions.rs:91
+0x00000000013ca000	gopher64::device::rsp_su_instructions::modify_vpr64	src/device/rsp_su_instructions.rs:115
+0x00000000013ca0a0	gopher64::device::rsp_su_instructions::modify_vpr128	src/device/rsp_su_instructions.rs:135
+0x00000000013ca0d0	gopher64::device::rsp_su_instructions::special_reserved	src/device/rsp_su_instructions.rs:1237
+0x00000000013ca1e0	gopher64::device::rsp_su_instructions::j	src/device/rsp_su_instructions.rs:173
+0x00000000013ca260	gopher64::device::rsp_su_instructions::sign_extend_7bit_offset	src/device/rsp_su_instructions.rs:43
+0x00000000013ca2b0	gopher64::device::rsp_su_instructions::jr	src/device/rsp_su_instructions.rs:428
+0x00000000013ca350	gopher64::device::rsp_su_instructions::lb	src/device/rsp_su_instructions.rs:258
+0x00000000013ca460	gopher64::device::rsp_su_instructions::lh	src/device/rsp_su_instructions.rs:266
+0x00000000013ca7a0	gopher64::device::rsp_su_instructions::lw	src/device/rsp_su_instructions.rs:287
+0x00000000013caba0	gopher64::device::rsp_su_instructions::or	src/device/rsp_su_instructions.rs:484
+0x00000000013caca0	gopher64::device::rsp_su_instructions::rd	src/device/rsp_su_instructions.rs:11
+0x00000000013cacb0	gopher64::device::rsp_su_instructions::rs	src/device/rsp_su_instructions.rs:15
+0x00000000013cacc0	gopher64::device::rsp_su_instructions::rt	src/device/rsp_su_instructions.rs:19
+0x00000000013cacd0	gopher64::device::rsp_su_instructions::sa	src/device/rsp_su_instructions.rs:23
+0x00000000013cace0	gopher64::device::rsp_su_instructions::sb	src/device/rsp_su_instructions.rs:361
+0x00000000013cae00	gopher64::device::rsp_su_instructions::sh	src/device/rsp_su_instructions.rs:368
+0x00000000013cb060	gopher64::device::rsp_su_instructions::sw	src/device/rsp_su_instructions.rs:383
+0x00000000013cb370	gopher64::device::rsp_su_instructions::add	src/device/rsp_su_instructions.rs:459
+0x00000000013cb470	gopher64::device::rsp_su_instructions::and	src/device/rsp_su_instructions.rs:479
+0x00000000013cb570	gopher64::device::rsp_su_instructions::beq	src/device/rsp_su_instructions.rs:199
+0x00000000013cb640	gopher64::device::rsp_su_instructions::bne	src/device/rsp_su_instructions.rs:204
+0x00000000013cb708	gopher64::device::rsp_su_instructions::imm	src/device/rsp_su_instructions.rs:27
+0x00000000013cb710	gopher64::device::rsp_su_instructions::jal	src/device/rsp_su_instructions.rs:183
+0x00000000013cb840	gopher64::device::rsp_su_instructions::lbu	src/device/rsp_su_instructions.rs:310
+0x00000000013cb950	gopher64::device::rsp_su_instructions::lbv	src/device/rsp_su_instructions.rs:685
+0x00000000013cbaa0	gopher64::device::rsp_su_instructions::ldv	src/device/rsp_su_instructions.rs:765
+0x00000000013cc040	gopher64::device::rsp_su_instructions::lfv	src/device/rsp_su_instructions.rs:930
+0x00000000013cc450	gopher64::device::rsp_su_instructions::lhu	src/device/rsp_su_instructions.rs:317
+0x00000000013cc7a0	gopher64::device::rsp_su_instructions::lhv	src/device/rsp_su_instructions.rs:913
+0x00000000013ccaa0	gopher64::device::rsp_su_instructions::llv	src/device/rsp_su_instructions.rs:724
+0x00000000013cd0b0	gopher64::device::rsp_su_instructions::lpv	src/device/rsp_su_instructions.rs:879
+0x00000000013cd380	gopher64::device::rsp_su_instructions::lqv	src/device/rsp_su_instructions.rs:806
+0x00000000013cd970	gopher64::device::rsp_su_instructions::lrv	src/device/rsp_su_instructions.rs:843
+0x00000000013cdf30	gopher64::device::rsp_su_instructions::lsv	src/device/rsp_su_instructions.rs:697
+0x00000000013ce2b0	gopher64::device::rsp_su_instructions::ltv	src/device/rsp_su_instructions.rs:968
+0x00000000013ce7d0	gopher64::device::rsp_su_instructions::lui	src/device/rsp_su_instructions.rs:254
+0x00000000013ce850	gopher64::device::rsp_su_instructions::luv	src/device/rsp_su_instructions.rs:896
+0x00000000013ceb20	gopher64::device::rsp_su_instructions::lwu	src/device/rsp_su_instructions.rs:338
+0x00000000013cef20	gopher64::device::rsp_su_instructions::lwv	src/device/rsp_su_instructions.rs:966
+0x00000000013cef30	gopher64::device::rsp_su_instructions::nor	src/device/rsp_su_instructions.rs:494
+0x00000000013cf030	gopher64::device::rsp_su_instructions::ori	src/device/rsp_su_instructions.rs:244
+0x00000000013cf0f0	gopher64::device::rsp_su_instructions::sbv	src/device/rsp_su_instructions.rs:999
+0x00000000013cf240	gopher64::device::rsp_su_instructions::sdv	src/device/rsp_su_instructions.rs:1051
+0x00000000013cf570	gopher64::device::rsp_su_instructions::sfv	src/device/rsp_su_instructions.rs:1170
+0x00000000013cfc70	gopher64::device::rsp_su_instructions::shv	src/device/rsp_su_instructions.rs:1155
+0x00000000013cffb0	gopher64::device::rsp_su_instructions::sll	src/device/rsp_su_instructions.rs:399
+0x00000000013d0090	gopher64::device::rsp_su_instructions::slt	src/device/rsp_su_instructions.rs:499
+0x00000000013d0190	gopher64::device::rsp_su_instructions::slv	src/device/rsp_su_instructions.rs:1029
+0x00000000013d04f0	gopher64::device::rsp_su_instructions::spv	src/device/rsp_su_instructions.rs:1117
+0x00000000013d07a0	gopher64::device::rsp_su_instructions::sqv	src/device/rsp_su_instructions.rs:1073
+0x00000000013d0b10	gopher64::device::rsp_su_instructions::sra	src/device/rsp_su_instructions.rs:407
+0x00000000013d0bf0	gopher64::device::rsp_su_instructions::srl	src/device/rsp_su_instructions.rs:403
+0x00000000013d0cd0	gopher64::device::rsp_su_instructions::srv	src/device/rsp_su_instructions.rs:1094
+0x00000000013d10c0	gopher64::device::rsp_su_instructions::ssv	src/device/rsp_su_instructions.rs:1007
+0x00000000013d13f0	gopher64::device::rsp_su_instructions::stv	src/device/rsp_su_instructions.rs:1215
+0x00000000013d17a0	gopher64::device::rsp_su_instructions::sub	src/device/rsp_su_instructions.rs:469
+0x00000000013d18a0	gopher64::device::rsp_su_instructions::suv	src/device/rsp_su_instructions.rs:1136
+0x00000000013d1b50	gopher64::device::rsp_su_instructions::swv	src/device/rsp_su_instructions.rs:1199
+0x00000000013d1d60	gopher64::device::rsp_su_instructions::xor	src/device/rsp_su_instructions.rs:489
+0x00000000013d1e60	gopher64::device::rsp_su_instructions::addi	src/device/rsp_su_instructions.rs:219
+0x00000000013d1f30	gopher64::device::rsp_su_instructions::addu	src/device/rsp_su_instructions.rs:464
+0x00000000013d2030	gopher64::device::rsp_su_instructions::andi	src/device/rsp_su_instructions.rs:239
+0x00000000013d20f0	gopher64::device::rsp_su_instructions::bgez	src/device/rsp_su_instructions.rs:515
+0x00000000013d2170	gopher64::device::rsp_su_instructions::bgtz	src/device/rsp_su_instructions.rs:214
+0x00000000013d21f0	gopher64::device::rsp_su_instructions::blez	src/device/rsp_su_instructions.rs:209
+0x00000000013d2270	gopher64::device::rsp_su_instructions::bltz	src/device/rsp_su_instructions.rs:510
+0x00000000013d22f0	gopher64::device::rsp_su_instructions::cfc2	src/device/rsp_su_instructions.rs:591
+0x00000000013d2530	gopher64::device::rsp_su_instructions::ctc2	src/device/rsp_su_instructions.rs:635
+0x00000000013d2790	gopher64::device::rsp_su_instructions::jalr	src/device/rsp_su_instructions.rs:437
+0x00000000013d2930	gopher64::device::rsp_su_instructions::link	src/device/rsp_su_instructions.rs:165
+0x00000000013d2a00	gopher64::device::rsp_su_instructions::mfc0	src/device/rsp_su_instructions.rs:532
+0x00000000013d2bf0	gopher64::device::rsp_su_instructions::mfc2	src/device/rsp_su_instructions.rs:581
+0x00000000013d2d90	gopher64::device::rsp_su_instructions::mtc0	src/device/rsp_su_instructions.rs:563
+0x00000000013d2eb0	gopher64::device::rsp_su_instructions::mtc2	src/device/rsp_su_instructions.rs:620
+0x00000000013d3070	gopher64::device::rsp_su_instructions::se16	src/device/rsp_su_instructions.rs:31
+0x00000000013d3080	gopher64::device::rsp_su_instructions::sllv	src/device/rsp_su_instructions.rs:412
+0x00000000013d3190	gopher64::device::rsp_su_instructions::slti	src/device/rsp_su_instructions.rs:229
+0x00000000013d3260	gopher64::device::rsp_su_instructions::sltu	src/device/rsp_su_instructions.rs:505
+0x00000000013d3360	gopher64::device::rsp_su_instructions::srav	src/device/rsp_su_instructions.rs:422
+0x00000000013d3480	gopher64::device::rsp_su_instructions::srlv	src/device/rsp_su_instructions.rs:417
+0x00000000013d3590	gopher64::device::rsp_su_instructions::subu	src/device/rsp_su_instructions.rs:474
+0x00000000013d3690	gopher64::device::rsp_su_instructions::xori	src/device/rsp_su_instructions.rs:249
+0x00000000013d3750	gopher64::device::rsp_su_instructions::addiu	src/device/rsp_su_instructions.rs:224
+0x00000000013d3820	gopher64::device::rsp_su_instructions::sltiu	src/device/rsp_su_instructions.rs:234
+0x00000000013d38f0	gopher64::device::rsp_su_instructions::bgezal	src/device/rsp_su_instructions.rs:526
+0x00000000013d3980	gopher64::device::rsp_su_instructions::bltzal	src/device/rsp_su_instructions.rs:520
+0x00000000013d3a10	gopher64::device::rsp_su_instructions::branch	src/device/rsp_su_instructions.rs:145
+0x00000000013d3b00	gopher64::device::rsp_su_instructions::break_	src/device/rsp_su_instructions.rs:455
+0x00000000013d3b20	gopher64::device::rsp_su_instructions::voffset	src/device/rsp_su_instructions.rs:35
+0x00000000013d3b30	gopher64::device::rsp_su_instructions::get_vpr8	src/device/rsp_su_instructions.rs:54
+0x00000000013d3bb0	gopher64::device::rsp_su_instructions::reserved	src/device/rsp_su_instructions.rs:1242
+0x00000000013d3bc0	gopher64::device::rsp_su_instructions::velement	src/device/rsp_su_instructions.rs:39
+0x00000000013d3bd0	gopher64::device::rsp_su_instructions::get_vpr16	src/device/rsp_su_instructions.rs:75
+0x00000000013d3cc0	gopher64::device::rsp_su_instructions::get_vpr32	src/device/rsp_su_instructions.rs:103
+0x00000000013d3d60	gopher64::device::rsp_su_instructions::get_vpr64	src/device/rsp_su_instructions.rs:125
+0x00000000013d51c0	gopher64::device::rsp_vu_instructions::clamp_signed_32	src/device/rsp_vu_instructions.rs:32
+0x00000000013d51e0	gopher64::device::rsp_vu_instructions::clamp_signed_64	src/device/rsp_vu_instructions.rs:36
+0x00000000013d5200	gopher64::device::rsp_vu_instructions::compute_reciprocal	src/device/rsp_vu_instructions.rs:46
+0x00000000013d53a0	gopher64::device::rsp_vu_instructions::compute_inverse_sqrt	src/device/rsp_vu_instructions.rs:65
+0x00000000013d5550	gopher64::device::rsp_vu_instructions::de	src/device/rsp_vu_instructions.rs:28
+0x00000000013d5560	gopher64::device::rsp_vu_instructions::vd	src/device/rsp_vu_instructions.rs:24
+0x00000000013d5570	gopher64::device::rsp_vu_instructions::ve	src/device/rsp_vu_instructions.rs:16
+0x00000000013d5580	gopher64::device::rsp_vu_instructions::vs	src/device/rsp_vu_instructions.rs:20
+0x00000000013d5590	gopher64::device::rsp_vu_instructions::vt	src/device/rsp_vu_instructions.rs:12
+0x00000000013d55a0	gopher64::device::rsp_vu_instructions::vch	src/device/rsp_vu_instructions.rs:701
+0x00000000013d5990	gopher64::device::rsp_vu_instructions::vcl	src/device/rsp_vu_instructions.rs:665
+0x00000000013d5e40	gopher64::device::rsp_vu_instructions::vcr	src/device/rsp_vu_instructions.rs:738
+0x00000000013d60c0	gopher64::device::rsp_vu_instructions::veq	src/device/rsp_vu_instructions.rs:615
+0x00000000013d6290	gopher64::device::rsp_vu_instructions::vge	src/device/rsp_vu_instructions.rs:646
+0x00000000013d64c0	gopher64::device::rsp_vu_instructions::vlt	src/device/rsp_vu_instructions.rs:596
+0x00000000013d66f0	gopher64::device::rsp_vu_instructions::vne	src/device/rsp_vu_instructions.rs:630
+0x00000000013d68f0	gopher64::device::rsp_vu_instructions::vor	src/device/rsp_vu_instructions.rs:790
+0x00000000013d6a30	gopher64::device::rsp_vu_instructions::vte	src/device/rsp_vu_instructions.rs:84
+0x00000000013d6b00	gopher64::device::rsp_vu_instructions::vabs	src/device/rsp_vu_instructions.rs:534
+0x00000000013d6ce0	gopher64::device::rsp_vu_instructions::vadd	src/device/rsp_vu_instructions.rs:491
+0x00000000013d6ee0	gopher64::device::rsp_vu_instructions::vand	src/device/rsp_vu_instructions.rs:771
+0x00000000013d7020	gopher64::device::rsp_vu_instructions::vmov	src/device/rsp_vu_instructions.rs:875
+0x00000000013d7120	gopher64::device::rsp_vu_instructions::vmrg	src/device/rsp_vu_instructions.rs:760
+0x00000000013d7290	gopher64::device::rsp_vu_instructions::vnop	src/device/rsp_vu_instructions.rs:932
+0x00000000013d72a0	gopher64::device::rsp_vu_instructions::vnor	src/device/rsp_vu_instructions.rs:799
+0x00000000013d7410	gopher64::device::rsp_vu_instructions::vrcp	src/device/rsp_vu_instructions.rs:828
+0x00000000013d75c0	gopher64::device::rsp_vu_instructions::vrsq	src/device/rsp_vu_instructions.rs:885
+0x00000000013d7770	gopher64::device::rsp_vu_instructions::vsar	src/device/rsp_vu_instructions.rs:578
+0x00000000013d7870	gopher64::device::rsp_vu_instructions::vsub	src/device/rsp_vu_instructions.rs:508
+0x00000000013d7a90	gopher64::device::rsp_vu_instructions::vxor	src/device/rsp_vu_instructions.rs:809
+0x00000000013d7bd0	gopher64::device::rsp_vu_instructions::vaddc	src/device/rsp_vu_instructions.rs:548
+0x00000000013d7d90	gopher64::device::rsp_vu_instructions::vmacf	src/device/rsp_vu_instructions.rs:243
+0x00000000013d8240	gopher64::device::rsp_vu_instructions::vmacq	src/device/rsp_vu_instructions.rs:351
+0x00000000013d8470	gopher64::device::rsp_vu_instructions::vmacu	src/device/rsp_vu_instructions.rs:280
+0x00000000013d89c0	gopher64::device::rsp_vu_instructions::vmadh	src/device/rsp_vu_instructions.rs:470
+0x00000000013d8c60	gopher64::device::rsp_vu_instructions::vmadl	src/device/rsp_vu_instructions.rs:369
+0x00000000013d9030	gopher64::device::rsp_vu_instructions::vmadm	src/device/rsp_vu_instructions.rs:401
+0x00000000013d9430	gopher64::device::rsp_vu_instructions::vmadn	src/device/rsp_vu_instructions.rs:433
+0x00000000013d98d0	gopher64::device::rsp_vu_instructions::vmudh	src/device/rsp_vu_instructions.rs:230
+0x00000000013d9ab0	gopher64::device::rsp_vu_instructions::vmudl	src/device/rsp_vu_instructions.rs:191
+0x00000000013d9c10	gopher64::device::rsp_vu_instructions::vmudm	src/device/rsp_vu_instructions.rs:202
+0x00000000013d9df0	gopher64::device::rsp_vu_instructions::vmudn	src/device/rsp_vu_instructions.rs:216
+0x00000000013d9fd0	gopher64::device::rsp_vu_instructions::vmulf	src/device/rsp_vu_instructions.rs:93
+0x00000000013da2f0	gopher64::device::rsp_vu_instructions::vmulq	src/device/rsp_vu_instructions.rs:170
+0x00000000013da600	gopher64::device::rsp_vu_instructions::vmulu	src/device/rsp_vu_instructions.rs:116
+0x00000000013da900	gopher64::device::rsp_vu_instructions::vnand	src/device/rsp_vu_instructions.rs:780
+0x00000000013daa70	gopher64::device::rsp_vu_instructions::vnxor	src/device/rsp_vu_instructions.rs:818
+0x00000000013dabe0	gopher64::device::rsp_vu_instructions::vrcph	src/device/rsp_vu_instructions.rs:863
+0x00000000013dad70	gopher64::device::rsp_vu_instructions::vrcpl	src/device/rsp_vu_instructions.rs:843
+0x00000000013dafe0	gopher64::device::rsp_vu_instructions::vrndn	src/device/rsp_vu_instructions.rs:320
+0x00000000013db320	gopher64::device::rsp_vu_instructions::vrndp	src/device/rsp_vu_instructions.rs:139
+0x00000000013db660	gopher64::device::rsp_vu_instructions::vrsqh	src/device/rsp_vu_instructions.rs:920
+0x00000000013db7f0	gopher64::device::rsp_vu_instructions::vrsql	src/device/rsp_vu_instructions.rs:900
+0x00000000013dba60	gopher64::device::rsp_vu_instructions::vsubc	src/device/rsp_vu_instructions.rs:563
+0x00000000013dbc70	gopher64::device::rsp_vu_instructions::vzero	src/device/rsp_vu_instructions.rs:525
+0x00000000013dbdb0	gopher64::device::rsp_vu_instructions::s_clip	src/device/rsp_vu_instructions.rs:40
+0x00000000013dbed0	gopher64::device::rsp_vu_instructions::reserved	src/device/rsp_vu_instructions.rs:934
+0x00000000013e22d0	gopher64::ui::input::bound_axis	src/ui/input.rs:26
+0x00000000013e2370	gopher64::ui::input::set_rumble	src/ui/input.rs:216
+0x00000000013e2590	gopher64::ui::input::set_buttons	src/ui/input.rs:192
+0x00000000013e2880	gopher64::ui::input::get_joysticks	src/ui/input.rs:516
+0x00000000013e2950	gopher64::ui::input::apply_deadzone	src/ui/input.rs:40
+0x00000000013e2a50	gopher64::ui::input::clear_bindings	src/ui/input.rs:509
+0x00000000013e2cf0	gopher64::ui::input::handle_hotkeys	src/ui/input.rs:351
+0x00000000013e2e40	gopher64::ui::input::hotkey_pressed	src/ui/input.rs:240
+0x00000000013e2ef0	gopher64::ui::input::set_axis_value	src/ui/input.rs:62
+0x00000000013e2fd0	gopher64::ui::input::assign_controller	src/ui/input.rs:474
+0x00000000013e3590	gopher64::ui::input::bind_input_profile	src/ui/input.rs:501
+0x00000000013e37c0	gopher64::ui::input::joystick_available	src/ui/input.rs:469
+0x00000000013e3810	gopher64::ui::input::get_controller_names	src/ui/input.rs:253
+0x00000000013e3b50	gopher64::ui::input::handle_joystick_events	src/ui/input.rs:298
+0x00000000013e3f00	gopher64::ui::input::normalize_axis_position	src/ui/input.rs:58
+0x00000000013e3f30	gopher64::ui::input::is_controller_button_pressed	src/ui/input.rs:136
+0x00000000013e4230	gopher64::ui::input::get	src/ui/input.rs:386
+0x00000000013e48b0	gopher64::ui::input::init	src/ui/input.rs:531
+0x00000000013e5170	gopher64::ui::input::close	src/ui/input.rs:612
+0x00000000013e5250	gopher64::ui::input::set_axis	src/ui/input.rs:72
+0x000000000141d430	gopher64::savestates::apply_state	src/savestates.rs:316
+0x000000000141dc40	gopher64::savestates::load_savestate	src/savestates.rs:224
+0x000000000141ed40	gopher64::savestates::create_savestate	src/savestates.rs:145
+0x000000000141f340	gopher64::savestates::process_savestates	src/savestates.rs:124
+0x000000000141f430	gopher64::savestates::default_instruction	src/savestates.rs:376
+0x000000000141f440	gopher64::savestates::default_memory_read	src/savestates.rs:390
+0x000000000141f490	gopher64::savestates::default_memory_write	src/savestates.rs:395
+0x000000000141f4e0	gopher64::savestates::default_memory_read_fast	src/savestates.rs:385
+0x0000000001424a88	gopher64::device::zero_m128i	src/device.rs:289
+0x0000000001424a90	gopher64::device::init_rng_rtc	src/device.rs:142
+0x0000000001424cd0	gopher64::device::get_rom_contents	src/device.rs:192
+0x0000000001425c30	gopher64::device::set_rng	src/device.rs:138
+0x0000000001425cc0	gopher64::device::run_game	src/device.rs:50
+0x0000000001426450	gopher64::device::swap_rom	src/device.rs:166
+0x00000000014361f0	gopher64::device::vi::frame_time	src/device/vi.rs:53
+0x0000000001436250	gopher64::device::vi::write_regs	src/device/vi.rs:149
+0x00000000014364c0	gopher64::device::vi::field_event	src/device/vi.rs:231
+0x0000000001436610	gopher64::device::vi::current_line	src/device/vi.rs:122
+0x0000000001436770	gopher64::device::vi::speed_limiter	src/device/vi.rs:277
+0x0000000001436d50	gopher64::device::vi::update_screen	src/device/vi.rs:180
+0x00000000014370e0	gopher64::device::vi::schedule_field	src/device/vi.rs:57
+0x00000000014373a0	gopher64::device::vi::reset_pace_deadline	src/device/vi.rs:273
+0x00000000014373c0	gopher64::device::vi::elapsed_field_cycles	src/device/vi.rs:86
+0x0000000001437420	gopher64::device::vi::vertical_interrupt_event	src/device/vi.rs:262
+0x0000000001437440	gopher64::device::vi::schedule_vertical_interrupt	src/device/vi.rs:93
+0x00000000014375f0	gopher64::device::vi::reprogram_vertical_interrupt	src/device/vi.rs:112
+0x0000000001437670	gopher64::device::vi::init	src/device/vi.rs:266
+0x00000000014376d0	gopher64::device::vi::field_end	src/device/vi.rs:81
+0x00000000014376e0	gopher64::device::vi::read_regs	src/device/vi.rs:134
+0x000000000144bc70	gopher64::device::cop1::cu1_enabled	src/device/cop1.rs:31
+0x000000000144bc90	gopher64::device::cop1::get_fpr_word	src/device/cop1.rs:344
+0x000000000144bda0	gopher64::device::cop1::set_fpr_word	src/device/cop1.rs:352
+0x000000000144bf40	gopher64::device::cop1::get_fpr_dword	src/device/cop1.rs:366
+0x000000000144bfd0	gopher64::device::cop1::set_fpr_dword	src/device/cop1.rs:370
+0x000000000144c070	gopher64::device::cop1::unimplemented	src/device/cop1.rs:244
+0x000000000144c0d0	gopher64::device::cop1::execute_cop1_b	src/device/cop1.rs:199
+0x000000000144c150	gopher64::device::cop1::execute_cop1_d	src/device/cop1.rs:215
+0x000000000144c1d0	gopher64::device::cop1::execute_cop1_l	src/device/cop1.rs:223
+0x000000000144c250	gopher64::device::cop1::execute_cop1_s	src/device/cop1.rs:207
+0x000000000144c2d0	gopher64::device::cop1::execute_cop1_w	src/device/cop1.rs:231
+0x000000000144c350	gopher64::device::cop1::map_instructions	src/device/cop1.rs:375
+0x000000000144d4e0	gopher64::device::cop1::set_host_flush_mode	src/device/cop1.rs:293
+0x000000000144d570	gopher64::device::cop1::get_control_registers_fpu	src/device/cop1.rs:254
+0x000000000144d5f0	gopher64::device::cop1::set_control_registers_fpu	src/device/cop1.rs:264
+0x000000000144d6e0	gopher64::device::cop1::cfc1	src/device/cop1.rs:159
+0x000000000144d780	gopher64::device::cop1::ctc1	src/device/cop1.rs:187
+0x000000000144d810	gopher64::device::cop1::init	src/device/cop1.rs:715
+0x000000000144d840	gopher64::device::cop1::ldc1	src/device/cop1.rs:59
+0x000000000144db60	gopher64::device::cop1::lwc1	src/device/cop1.rs:35
+0x000000000144de10	gopher64::device::cop1::mfc1	src/device/cop1.rs:140
+0x000000000144dec0	gopher64::device::cop1::mtc1	src/device/cop1.rs:169
+0x000000000144df60	gopher64::device::cop1::sdc1	src/device/cop1.rs:113
+0x000000000144e260	gopher64::device::cop1::swc1	src/device/cop1.rs:94
+0x000000000144e500	gopher64::device::cop1::dmfc1	src/device/cop1.rs:150
+0x000000000144e5a0	gopher64::device::cop1::dmtc1	src/device/cop1.rs:178
+0x000000000144e640	gopher64::device::cop1::unusable	src/device/cop1.rs:239
+0x000000000144e820	gopher64::device::fpu_instructions::get_fs_s32	src/device/fpu_instructions.rs:78
+0x000000000144e8b0	gopher64::device::fpu_instructions::get_fs_s64	src/device/fpu_instructions.rs:82
+0x000000000144e940	gopher64::device::fpu_instructions::set_fd_s32	src/device/fpu_instructions.rs:86
+0x000000000144e9a0	gopher64::device::fpu_instructions::set_fd_s64	src/device/fpu_instructions.rs:90
+0x000000000144ea00	gopher64::device::fpu_instructions::fd	src/device/fpu_instructions.rs:13
+0x000000000144ea10	gopher64::device::fpu_instructions::fs	src/device/fpu_instructions.rs:5
+0x000000000144ea20	gopher64::device::fpu_instructions::ft	src/device/fpu_instructions.rs:9
+0x000000000144ea30	gopher64::device::fpu_instructions::bc1f	src/device/fpu_instructions.rs:164
+0x000000000144eaf0	gopher64::device::fpu_instructions::bc1t	src/device/fpu_instructions.rs:176
+0x000000000144ebb0	gopher64::device::fpu_instructions::abs_d	src/device/fpu_instructions.rs:312
+0x000000000144ec50	gopher64::device::fpu_instructions::abs_s	src/device/fpu_instructions.rs:232
+0x000000000144ecf0	gopher64::device::fpu_instructions::add_d	src/device/fpu_instructions.rs:292
+0x000000000144edc0	gopher64::device::fpu_instructions::add_s	src/device/fpu_instructions.rs:212
+0x000000000144ee90	gopher64::device::fpu_instructions::bc1fl	src/device/fpu_instructions.rs:188
+0x000000000144ef50	gopher64::device::fpu_instructions::bc1tl	src/device/fpu_instructions.rs:200
+0x000000000144f010	gopher64::device::fpu_instructions::div_d	src/device/fpu_instructions.rs:304
+0x000000000144f0e0	gopher64::device::fpu_instructions::div_s	src/device/fpu_instructions.rs:224
+0x000000000144f1b0	gopher64::device::fpu_instructions::mov_d	src/device/fpu_instructions.rs:316
+0x000000000144f1d0	gopher64::device::fpu_instructions::mov_s	src/device/fpu_instructions.rs:237
+0x000000000144f2c0	gopher64::device::fpu_instructions::mul_d	src/device/fpu_instructions.rs:300
+0x000000000144f390	gopher64::device::fpu_instructions::mul_s	src/device/fpu_instructions.rs:220
+0x000000000144f460	gopher64::device::fpu_instructions::neg_d	src/device/fpu_instructions.rs:320
+0x000000000144f500	gopher64::device::fpu_instructions::neg_s	src/device/fpu_instructions.rs:242
+0x000000000144f5a0	gopher64::device::fpu_instructions::sub_d	src/device/fpu_instructions.rs:296
+0x000000000144f670	gopher64::device::fpu_instructions::sub_s	src/device/fpu_instructions.rs:216
+0x000000000144f740	gopher64::device::fpu_instructions::sqrt_d	src/device/fpu_instructions.rs:308
+0x000000000144f7e0	gopher64::device::fpu_instructions::sqrt_s	src/device/fpu_instructions.rs:228
+0x000000000144f880	gopher64::device::fpu_instructions::cvt_d_l	src/device/fpu_instructions.rs:376
+0x000000000144f8f0	gopher64::device::fpu_instructions::cvt_d_s	src/device/fpu_instructions.rs:278
+0x000000000144f990	gopher64::device::fpu_instructions::cvt_d_w	src/device/fpu_instructions.rs:388
+0x000000000144fa00	gopher64::device::fpu_instructions::cvt_l_d	src/device/fpu_instructions.rs:365
+0x000000000144fb20	gopher64::device::fpu_instructions::cvt_l_s	src/device/fpu_instructions.rs:287
+0x000000000144fc40	gopher64::device::fpu_instructions::cvt_s_d	src/device/fpu_instructions.rs:356
+0x000000000144fce0	gopher64::device::fpu_instructions::cvt_s_l	src/device/fpu_instructions.rs:370
+0x000000000144fd50	gopher64::device::fpu_instructions::cvt_s_w	src/device/fpu_instructions.rs:382
+0x000000000144fdc0	gopher64::device::fpu_instructions::cvt_w_d	src/device/fpu_instructions.rs:360
+0x000000000144fee0	gopher64::device::fpu_instructions::cvt_w_s	src/device/fpu_instructions.rs:282
+0x0000000001450000	gopher64::device::fpu_instructions::ceil_l_d	src/device/fpu_instructions.rs:332
+0x00000000014500a0	gopher64::device::fpu_instructions::ceil_l_s	src/device/fpu_instructions.rs:254
+0x0000000001450140	gopher64::device::fpu_instructions::ceil_w_d	src/device/fpu_instructions.rs:348
+0x00000000014501e0	gopher64::device::fpu_instructions::ceil_w_s	src/device/fpu_instructions.rs:270
+0x0000000001450280	gopher64::device::fpu_instructions::floor_l_d	src/device/fpu_instructions.rs:336
+0x0000000001450320	gopher64::device::fpu_instructions::floor_l_s	src/device/fpu_instructions.rs:258
+0x00000000014503c0	gopher64::device::fpu_instructions::floor_w_d	src/device/fpu_instructions.rs:352
+0x0000000001450460	gopher64::device::fpu_instructions::floor_w_s	src/device/fpu_instructions.rs:274
+0x0000000001450500	gopher64::device::fpu_instructions::round_l_d	src/device/fpu_instructions.rs:324
+0x00000000014505a0	gopher64::device::fpu_instructions::round_l_s	src/device/fpu_instructions.rs:246
+0x0000000001450640	gopher64::device::fpu_instructions::round_w_d	src/device/fpu_instructions.rs:340
+0x00000000014506e0	gopher64::device::fpu_instructions::round_w_s	src/device/fpu_instructions.rs:262
+0x0000000001450780	gopher64::device::fpu_instructions::trunc_l_d	src/device/fpu_instructions.rs:328
+0x0000000001450820	gopher64::device::fpu_instructions::trunc_l_s	src/device/fpu_instructions.rs:250
+0x00000000014508c0	gopher64::device::fpu_instructions::trunc_w_d	src/device/fpu_instructions.rs:344
+0x0000000001450960	gopher64::device::fpu_instructions::trunc_w_s	src/device/fpu_instructions.rs:266
+0x0000000001450ed0	gopher64::device::fpu_instructions::c_cond::<f64, 0>	src/device/fpu_instructions.rs:148
+0x0000000001450fd0	gopher64::device::fpu_instructions::c_cond::<f64, 1>	src/device/fpu_instructions.rs:148
+0x00000000014510d0	gopher64::device::fpu_instructions::c_cond::<f64, 2>	src/device/fpu_instructions.rs:148
+0x00000000014511d0	gopher64::device::fpu_instructions::c_cond::<f64, 3>	src/device/fpu_instructions.rs:148
+0x00000000014512d0	gopher64::device::fpu_instructions::c_cond::<f64, 4>	src/device/fpu_instructions.rs:148
+0x00000000014513d0	gopher64::device::fpu_instructions::c_cond::<f64, 5>	src/device/fpu_instructions.rs:148
+0x00000000014514d0	gopher64::device::fpu_instructions::c_cond::<f64, 6>	src/device/fpu_instructions.rs:148
+0x00000000014515d0	gopher64::device::fpu_instructions::c_cond::<f64, 7>	src/device/fpu_instructions.rs:148
+0x00000000014516d0	gopher64::device::fpu_instructions::c_cond::<f64, 8>	src/device/fpu_instructions.rs:148
+0x00000000014517d0	gopher64::device::fpu_instructions::c_cond::<f64, 9>	src/device/fpu_instructions.rs:148
+0x00000000014518d0	gopher64::device::fpu_instructions::c_cond::<f64, 10>	src/device/fpu_instructions.rs:148
+0x00000000014519d0	gopher64::device::fpu_instructions::c_cond::<f64, 11>	src/device/fpu_instructions.rs:148
+0x0000000001451ad0	gopher64::device::fpu_instructions::c_cond::<f64, 12>	src/device/fpu_instructions.rs:148
+0x0000000001451bd0	gopher64::device::fpu_instructions::c_cond::<f64, 13>	src/device/fpu_instructions.rs:148
+0x0000000001451cd0	gopher64::device::fpu_instructions::c_cond::<f64, 14>	src/device/fpu_instructions.rs:148
+0x0000000001451dd0	gopher64::device::fpu_instructions::c_cond::<f64, 15>	src/device/fpu_instructions.rs:148
+0x0000000001451ed0	gopher64::device::fpu_instructions::c_cond::<f32, 0>	src/device/fpu_instructions.rs:148
+0x0000000001451fd0	gopher64::device::fpu_instructions::c_cond::<f32, 1>	src/device/fpu_instructions.rs:148
+0x00000000014520d0	gopher64::device::fpu_instructions::c_cond::<f32, 2>	src/device/fpu_instructions.rs:148
+0x00000000014521d0	gopher64::device::fpu_instructions::c_cond::<f32, 3>	src/device/fpu_instructions.rs:148
+0x00000000014522d0	gopher64::device::fpu_instructions::c_cond::<f32, 4>	src/device/fpu_instructions.rs:148
+0x00000000014523d0	gopher64::device::fpu_instructions::c_cond::<f32, 5>	src/device/fpu_instructions.rs:148
+0x00000000014524d0	gopher64::device::fpu_instructions::c_cond::<f32, 6>	src/device/fpu_instructions.rs:148
+0x00000000014525d0	gopher64::device::fpu_instructions::c_cond::<f32, 7>	src/device/fpu_instructions.rs:148
+0x00000000014526d0	gopher64::device::fpu_instructions::c_cond::<f32, 8>	src/device/fpu_instructions.rs:148
+0x00000000014527d0	gopher64::device::fpu_instructions::c_cond::<f32, 9>	src/device/fpu_instructions.rs:148
+0x00000000014528d0	gopher64::device::fpu_instructions::c_cond::<f32, 10>	src/device/fpu_instructions.rs:148
+0x00000000014529d0	gopher64::device::fpu_instructions::c_cond::<f32, 11>	src/device/fpu_instructions.rs:148
+0x0000000001452ad0	gopher64::device::fpu_instructions::c_cond::<f32, 12>	src/device/fpu_instructions.rs:148
+0x0000000001452bd0	gopher64::device::fpu_instructions::c_cond::<f32, 13>	src/device/fpu_instructions.rs:148
+0x0000000001452cd0	gopher64::device::fpu_instructions::c_cond::<f32, 14>	src/device/fpu_instructions.rs:148
+0x0000000001452dd0	gopher64::device::fpu_instructions::c_cond::<f32, 15>	src/device/fpu_instructions.rs:148
+0x0000000001458450	gopher64::device::cache::dcache_hit	src/device/cache.rs:84
+0x0000000001458520	gopher64::device::cache::icache_hit	src/device/cache.rs:22
+0x0000000001458600	gopher64::device::cache::dcache_fill	src/device/cache.rs:106
+0x00000000014588f0	gopher64::device::cache::dcache_line	src/device/cache.rs:68
+0x0000000001458910	gopher64::device::cache::dcache_read	src/device/cache.rs:125
+0x0000000001458aa0	gopher64::device::cache::icache_fill	src/device/cache.rs:43
+0x0000000001458e70	gopher64::device::cache::icache_line	src/device/cache.rs:64
+0x0000000001458e90	gopher64::device::cache::dcache_write	src/device/cache.rs:138
+0x0000000001459080	gopher64::device::cache::icache_fetch	src/device/cache.rs:72
+0x00000000014591f0	gopher64::device::cache::dcache_writeback	src/device/cache.rs:89
+0x0000000001459410	gopher64::device::cache::icache_writeback	src/device/cache.rs:27
+0x0000000001459650	gopher64::device::cache::init	src/device/cache.rs:160
+0x00000000030c5fd0	rdp_onscreen_message	parallel-rdp/interface.cpp:985
+0x00000000030c6330	rdp_idle	parallel-rdp/interface.cpp:477
+0x00000000030c6350	rdp_init	parallel-rdp/interface.cpp:555
+0x00000000030c69b0	rdp_close	parallel-rdp/interface.cpp:644
+0x00000000030c6ba0	rdp_new_processor()	parallel-rdp/interface.cpp:479
+0x00000000030c7060	rdp_set_vi_register	parallel-rdp/interface.cpp:873
+0x00000000030c7090	rdp_render_frame	parallel-rdp/interface.cpp:877
+0x00000000030c7d30	rdp_update_screen	parallel-rdp/interface.cpp:882
+0x00000000030c7d70	rdp_check_callback	parallel-rdp/interface.cpp:901
+0x00000000030c7e00	rdp_check_rdram	parallel-rdp/interface.cpp:915
+0x00000000030c8200	rdp_state_size	parallel-rdp/interface.cpp:930
+0x00000000030c8220	rdp_save_state	parallel-rdp/interface.cpp:935
+0x00000000030c8410	rdp_load_state	parallel-rdp/interface.cpp:955
+0x00000000030c86f0	rdp_translate_busy_until	parallel-rdp/interface.cpp:1090
+0x00000000030c8730	rdp_process_commands	parallel-rdp/interface.cpp:1096
+0x00000000030c8f00	rdp_add_busy(unsigned long)	parallel-rdp/interface.cpp:1008
+0x00000000030c8f20	rdp_pixel_clocks(unsigned long)	parallel-rdp/interface.cpp:1012
+0x00000000030c8f80	rdp_triangle_pixels(unsigned int const*)	parallel-rdp/interface.cpp:1073
+0x00000000030c9100	rdp_rectangle_pixels(unsigned int, unsigned int)	parallel-rdp/interface.cpp:1050
+0x00000000030c9180	rdp_rectangle_rows(unsigned int, unsigned int)	parallel-rdp/interface.cpp:1061
+0x00000000030c96e0	rdp_set_fps	parallel-rdp/interface.cpp:1285
+0x00000000030c9730	rdp_set_fps_callback(void*)	parallel-rdp/interface.cpp:1273
+0x00000000030cc6a0	rdp_new_processor()::$_0::operator void (*)(unsigned int, unsigned long)() const	parallel-rdp/interface.cpp:524
+0x00000000030ce0f0	rdp_new_processor()::$_0::__invoke(unsigned int, unsigned long)	parallel-rdp/interface.cpp:524
+0x00000000030ce140	rdp_new_processor()::$_0::operator()(unsigned int, unsigned long) const	parallel-rdp/interface.cpp:524
+0x00000000030d1660	rdp_scissor_rows(int, int)	parallel-rdp/interface.cpp:1027
+0x00000000030d1700	rdp_scissor_rows(int, int)::$_0::operator()(int) const	parallel-rdp/interface.cpp:1034
+0x00000000030d1720	rdp_clipped_area(int, int, int, int)	parallel-rdp/interface.cpp:1040
+0x00000000031ca410	RDP::CommandProcessor::op_sync_full(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:264
+0x00000000031ca6b0	RDP::CommandProcessor::op_fill_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:347
+0x00000000031ca730	RDP::CommandProcessor::op_shade_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:354
+0x00000000031caa00	RDP::CommandProcessor::op_shade_z_buffer_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:363
+0x00000000031cab30	RDP::CommandProcessor::op_shade_texture_z_buffer_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:373
+0x00000000031cadc0	RDP::CommandProcessor::op_fill_z_buffer_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:384
+0x00000000031cae80	RDP::CommandProcessor::op_texture_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:393
+0x00000000031caf40	RDP::CommandProcessor::op_texture_z_buffer_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:402
+0x00000000031cb020	RDP::CommandProcessor::op_shade_texture_triangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:412
+0x00000000031cb100	RDP::CommandProcessor::op_set_color_image(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:422
+0x00000000031cb210	RDP::CommandProcessor::op_set_mask_image(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:456
+0x00000000031cb250	RDP::CommandProcessor::op_set_scissor(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:462
+0x00000000031cb4f0	RDP::CommandProcessor::op_set_other_modes(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:499
+0x00000000031cbb90	RDP::CommandProcessor::op_set_texture_image(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:568
+0x00000000031cbc10	RDP::CommandProcessor::op_set_tile(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:581
+0x00000000031cbdf0	RDP::CommandProcessor::op_load_tile(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:620
+0x00000000031cbed0	RDP::CommandProcessor::op_load_tlut(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:639
+0x00000000031cbfb0	RDP::CommandProcessor::op_load_block(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:658
+0x00000000031cc090	RDP::CommandProcessor::op_set_tile_size(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:677
+0x00000000031cc120	RDP::CommandProcessor::op_set_combine(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:687
+0x00000000031cc280	RDP::CommandProcessor::op_set_blend_color(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:712
+0x00000000031cc2b0	RDP::CommandProcessor::op_set_env_color(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:717
+0x00000000031cc2e0	RDP::CommandProcessor::op_set_fog_color(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:722
+0x00000000031cc310	RDP::CommandProcessor::op_set_prim_color(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:727
+0x00000000031cc370	RDP::CommandProcessor::op_set_fill_color(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:734
+0x00000000031cc3a0	RDP::CommandProcessor::op_fill_rectangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:739
+0x00000000031cc490	RDP::CommandProcessor::op_texture_rectangle(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:761
+0x00000000031cc750	RDP::CommandProcessor::op_texture_rectangle_flip(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:805
+0x00000000031cc9c0	RDP::CommandProcessor::op_set_prim_depth(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:849
+0x00000000031cca00	RDP::CommandProcessor::op_set_convert(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:854
+0x00000000031ccae0	RDP::CommandProcessor::op_set_key_gb(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:867
+0x00000000031ccba0	RDP::CommandProcessor::op_set_key_r(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:879
+0x00000000031ccc10	RDP::CommandProcessor::op_sync_load(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:887
+0x00000000031ccc20	RDP::CommandProcessor::op_sync_pipe(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:887
+0x00000000031ccc30	RDP::CommandProcessor::op_sync_tile(unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:888
+0x00000000031ccc40	RDP::CommandProcessor::enqueue_command_inner(unsigned int, unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:892
+0x00000000031ccc90	RDP::CommandProcessor::enqueue_command_direct(unsigned int, unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:925
+0x00000000031cce20	RDP::CommandProcessor::enqueue_command(unsigned int, unsigned int const*)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:900
+0x00000000031cd640	RDP::CommandProcessor::scanout(RDP::ScanoutOptions const&, VkImageLayout)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:1108
+0x00000000031cd880	RDP::CommandProcessor::scanout(RDP::ScanoutOptions const&)	parallel-rdp/parallel-rdp-standalone/parallel-rdp/rdp_device.cpp:1138

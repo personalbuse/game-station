@@ -1,0 +1,15 @@
+01eb6a10	MOVZX EAX,byte ptr [RDI + 0x48d88]
+01eb6a17	CMP EAX,0x8
+01eb6a1a	JZ 0x01eb6a4e
+01eb6a1c	CMP EAX,0x3
+01eb6a1f	JZ 0x01eb6a4e
+01eb6a21	SHR ESI,0x12
+01eb6a24	AND ESI,0xf8
+01eb6a2a	MOV RAX,qword ptr [RDI + RSI*0x1 + 0x48b80]
+01eb6a32	TEST AL,0x3
+01eb6a34	MOV ECX,0x1
+01eb6a39	MOV EDX,0x7
+01eb6a3e	CMOVZ EDX,ECX
+01eb6a41	MOV byte ptr [RDI + 0x48d88],DL
+01eb6a47	MOV qword ptr [RDI + 0x48d80],RAX
+01eb6a4e	RET

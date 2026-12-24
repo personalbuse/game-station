@@ -1,0 +1,26 @@
+rom 80371240 normalized 4096 bytes
+rom 37804012 normalized 4096 bytes
+rom 40123780 normalized 4096 bytes
+pal DFIPSUXY
+addiu ffffffff80000000
+vmulf [32767, 32766, 0, 0, 0, -8192, 376, -376]
+pif [12, cd, 56, 01]
+sp 1 x 8 read 38 write 38
+sp 4 x 8 read 83 write 104
+sp 2 x 4096 read 1813 write 1921
+audio queued 0 ratio 0.999990
+audio queued 2 ratio 1.000000
+audio queued 12 ratio 1.000010
+stick 0 0
+stick 85 0
+stick 70 -70
+pak 00..1f 33
+input 0 [00550080, 00ab0040, 55000010, ab000020]
+input 1 [00000000, 00000000, 00000000, 00000000]
+input 2 [00000000, 00000000, 00000000, 00000000]
+rdp mode 0 pixels 76241 cpu_cycles 114460
+rdp mode 1 pixels 76241 cpu_cycles 228822
+rdp mode 2 pixels 76800 cpu_cycles 28899
+rdp mode 3 pixels 76800 cpu_cycles 28899
+rdp odd 0 rows 119
+rdp odd 1 rows 120

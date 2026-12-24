@@ -1,0 +1,10 @@
+01eb9ff0	MOV ECX,ESI
+01eb9ff2	SHR ECX,0x12
+01eb9ff5	AND ECX,0xf8
+01eb9ffb	MOVSX RAX,SI
+01eb9fff	ADD RAX,qword ptr [RDI + RCX*0x1 + 0x48b80]
+01eba007	JO 0x02334be0
+01eba00d	SHR ESI,0xd
+01eba010	AND ESI,0xf8
+01eba016	MOV qword ptr [RDI + RSI*0x1 + 0x48b80],RAX
+01eba01e	RET

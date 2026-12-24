@@ -1,0 +1,20 @@
+[package]
+name = "frontend"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[dependencies]
+emulator-api = {path = "../emulator-api"}
+input = {path = "../input"}
+serde.workspace = true
+serde_json.workspace = true
+leptos = {version="0.8", features=["csr"]}
+wasm-bindgen = "=0.2.129"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+web-sys = {version="0.3", features=["Window", "Element", "Node", "NodeList", "DomRect", "Document", "RequestInit", "Response", "Headers", "Location", "File", "FileList", "Blob", "BlobPropertyBag", "Url", "DataTransfer", "DragEvent", "Storage", "KeyboardEvent", "EventSource", "MessageEvent", "Navigator", "Gamepad", "GamepadButton", "Performance", "HtmlImageElement", "HtmlElement", "HtmlSelectElement", "HtmlInputElement", "DomTokenList", "Event", "CloseEvent", "WebSocket", "BinaryType", "AudioContext", "AudioContextState", "BaseAudioContext", "AudioBuffer", "AudioBufferSourceNode", "AudioScheduledSourceNode", "AudioNode", "AudioDestinationNode", "GainNode", "AudioParam"]}
+
+[lib]
+crate-type = ["cdylib","rlib"]
+

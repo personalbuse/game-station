@@ -1,0 +1,2 @@
+e2664b91efaac4ea344a658426b7c84a4af35353b029b2d769679b6cd3318c85  /var/lib/flatpak/app/io.github.gopher64.gopher64/x86_64/stable/c4b0905eca3ba4e065a7ddf2ad32535377f06fe1d0ae89f0d8327259561074ee/files/bin/gopher64
+93221261e766097e4d747ae7ecb3fd7ecd200dded1a881a182a5a2d2c4fab354  ../decompilation/text-assembly.txt.gz

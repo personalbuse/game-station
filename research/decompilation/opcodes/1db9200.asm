@@ -1,0 +1,5 @@
+01eb9200	MOV RAX,qword ptr [RDI + 0x48da8]
+01eb9207	SHR ESI,0x8
+01eb920a	AND ESI,0xf8
+01eb9210	MOV qword ptr [RDI + RSI*0x1 + 0x48b80],RAX
+01eb9218	RET

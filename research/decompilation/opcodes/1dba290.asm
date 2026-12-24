@@ -1,0 +1,11 @@
+01eba290	MOV EAX,ESI
+01eba292	SHR EAX,0x12
+01eba295	AND EAX,0xf8
+01eba29a	MOVSX RCX,SI
+01eba29e	XOR EDX,EDX
+01eba2a0	CMP qword ptr [RDI + RAX*0x1 + 0x48b80],RCX
+01eba2a8	SETC DL
+01eba2ab	SHR ESI,0xd
+01eba2ae	AND ESI,0xf8
+01eba2b4	MOV qword ptr [RDI + RSI*0x1 + 0x48b80],RDX
+01eba2bc	RET

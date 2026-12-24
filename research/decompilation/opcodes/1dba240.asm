@@ -1,0 +1,14 @@
+01eba240	MOV EAX,ESI
+01eba242	SHR EAX,0x12
+01eba245	AND EAX,0xf8
+01eba24a	MOV EAX,dword ptr [RDI + RAX*0x1 + 0x48b80]
+01eba251	SHR ESI,0xd
+01eba254	AND ESI,0xf8
+01eba25a	MOV ECX,dword ptr [RDI + RSI*0x1 + 0x48b80]
+01eba261	IMUL RCX,RAX
+01eba265	MOVSXD RAX,ECX
+01eba268	MOV qword ptr [RDI + 0x48da0],RAX
+01eba26f	SAR RCX,0x20
+01eba273	MOV qword ptr [RDI + 0x48da8],RCX
+01eba27a	ADD qword ptr [RDI + 0x4a920],0x4
+01eba282	RET

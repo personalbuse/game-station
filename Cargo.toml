@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "emulators/gopher64"]
+exclude = ["research/upstream/gopher64", "research/tools", "emulators/gopher64/core"]
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+
+[profile.dev]
+debug = 0

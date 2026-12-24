@@ -1,0 +1,19 @@
+03f0cdb0	CMP byte ptr [0x041924b8],0x1
+03f0cdb7	JNZ 0x03f0cde6
+03f0cdb9	PUSH RBP
+03f0cdba	PUSH RBX
+03f0cdbb	PUSH RAX
+03f0cdbc	MOV EBX,ESI
+03f0cdbe	MOV EBP,EDI
+03f0cdc0	MOV EDI,0x8
+03f0cdc5	CALL 0x03fe0150
+03f0cdca	MOV dword ptr [RAX],EBP
+03f0cdcc	MOV dword ptr [RAX + 0x4],EBX
+03f0cdcf	LEA RDI,[0x3f0cdf0]
+03f0cdd6	MOV RSI,RAX
+03f0cdd9	XOR EDX,EDX
+03f0cddb	ADD RSP,0x8
+03f0cddf	POP RBX
+03f0cde0	POP RBP
+03f0cde1	JMP 0x03a35db0
+03f0cde6	RET

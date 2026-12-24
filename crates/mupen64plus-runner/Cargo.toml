@@ -1,0 +1,11 @@
+[package]
+name = "mupen64plus-runner"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[dependencies]
+emulator-api = { path = "../emulator-api" }
+jpeg-encoder = { version = "0.6", features = ["simd"] }
+libc = "0.2"
+tempfile = "3"

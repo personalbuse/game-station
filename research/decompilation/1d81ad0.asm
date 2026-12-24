@@ -1,0 +1,12 @@
+01e81ad0	ADD qword ptr [RDI + 0x4a920],0x14
+01e81ad8	SHR ESI,0x2
+01e81adb	AND ESI,0x3fff
+01e81ae1	CMP ESI,0x3
+01e81ae4	JA 0x01e81aee
+01e81ae6	MOV EAX,dword ptr [RDI + RSI*0x4 + 0x4af30]
+01e81aed	RET
+01e81aee	PUSH RAX
+01e81aef	LEA RDX,[0x4004230]
+01e81af6	MOV RDI,RSI
+01e81af9	MOV ESI,0x4
+01e81afe	CALL qword ptr [0x0415a238]

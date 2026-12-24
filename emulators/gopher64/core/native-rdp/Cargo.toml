@@ -1,0 +1,7 @@
+[package]
+name = "game-station-native-rdp"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+[build-dependencies]
+cc = "1"

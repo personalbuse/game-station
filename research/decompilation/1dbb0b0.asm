@@ -1,0 +1,31 @@
+01ebb0b0	PUSH RBP
+01ebb0b1	PUSH R15
+01ebb0b3	PUSH R14
+01ebb0b5	PUSH R12
+01ebb0b7	PUSH RBX
+01ebb0b8	SHR ESI,0x2
+01ebb0bb	AND ESI,0x3fff
+01ebb0c1	LEA RAX,[RSI + -0x2]
+01ebb0c5	CMP RAX,0xa
+01ebb0c9	JA 0x01ebb1ce
+01ebb0cf	LEA R8,[0x685158]
+01ebb0d6	MOVSXD RAX,dword ptr [R8 + RAX*0x4]
+01ebb0da	ADD RAX,R8
+01ebb0dd	JMP RAX
+01ebb1ce	CMP ESI,0xe
+01ebb1d1	JNC 0x01ebb3a7
+01ebb1d7	ANDN EAX,ECX,dword ptr [RDI + RSI*0x4 + 0x4b5d0]
+01ebb1e1	AND EDX,ECX
+01ebb1e3	OR EDX,EAX
+01ebb1e5	MOV dword ptr [RDI + RSI*0x4 + 0x4b5d0],EDX
+01ebb1ec	JMP 0x01ebb39e
+01ebb39e	POP RBX
+01ebb39f	POP R12
+01ebb3a1	POP R14
+01ebb3a3	POP R15
+01ebb3a5	POP RBP
+01ebb3a6	RET
+01ebb3a7	LEA RDX,[0x4005e70]
+01ebb3ae	MOV RDI,RSI
+01ebb3b1	MOV ESI,0xe
+01ebb3b6	CALL qword ptr [0x0415a238]

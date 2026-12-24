@@ -1,0 +1,25 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[dependencies]
+axum = {version="0.8",features=["ws"]}
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+controller-bridge = { path = "../controller-bridge" }
+tokio-stream = {version = "0.1", features=["sync"]}
+tempfile = "3"
+emulator-api = { path = "../emulator-api" }
+libc = "0.2"
+
+input = {path="../input"}
+futures-util="0.3"
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+qrcode = { version = "0.14.1", default-features = false, features = ["svg"] }
+
+[dev-dependencies]
+tower = {version="0.5",features=["util"]}

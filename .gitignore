@@ -1,0 +1,53 @@
+# Compilación y dependencias generadas de Rust, C++ y WASM
+target/
+node_modules/
+__pycache__/
+*.py[cod]
+/bin/
+/emulators/gopher64/core/pkg/
+/assets/frontend.js
+/assets/frontend_bg.wasm
+/assets/frontend.d.ts
+/assets/frontend_bg.wasm.d.ts
+/assets/gopher64-*.wasm
+/assets/core/
+/assets/*.gz
+
+# Datos locales de la consola. Se crean al iniciar.
+# Copiar ROMs, partidas y carátulas al servidor por separado.
+/ROMS/
+/saves/
+/config/
+/bios/
+/assets/covers/
+*.z64
+*.v64
+*.n64
+*.battery
+*.battery.*
+*.state
+*.state.*
+*.state[1-4]
+*.state[1-4].*
+
+# Checkouts y herramientas externas, recuperables desde los commits
+# documentados en CONTEXT.md y research/upstream/README.md.
+/research/upstream/gopher64/
+/research/tools/
+/research/decompilation/text-assembly.txt.gz
+/research/rea/profile-core*/
+/research/benchmarks/controller-files.sha256
+
+# Registros de ejecución y datos temporales
+*.log
+*.tmp
+*.swp
+*.swo
+*.pid
+*.sock
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/

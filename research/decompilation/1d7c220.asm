@@ -1,0 +1,665 @@
+01e7c220	PUSH RBP
+01e7c221	PUSH R15
+01e7c223	PUSH R14
+01e7c225	PUSH R13
+01e7c227	PUSH R12
+01e7c229	PUSH RBX
+01e7c22a	SUB RSP,0x158
+01e7c231	MOV EBP,EDX
+01e7c233	MOV RBX,RSI
+01e7c236	MOV R14,RDI
+01e7c239	CMP qword ptr [RSI],-0x1
+01e7c23d	JZ 0x01e7c24d
+01e7c23f	CMP qword ptr [RBX + 0x2c8],0x0
+01e7c247	JNZ 0x01e7c651
+01e7c24d	MOV RSI,qword ptr [R14 + 0x2d8]
+01e7c254	MOV RDX,qword ptr [R14 + 0x2e0]
+01e7c25b	LEA RDI,[RSP + 0x90]
+01e7c263	CALL qword ptr [0x0415dd28]
+01e7c269	MOV R13,qword ptr [RSP + 0x90]
+01e7c271	CMP R13,-0x1
+01e7c275	JZ 0x01e7c2af
+01e7c277	LEA R15,[R14 + 0x378]
+01e7c27e	CMP qword ptr [R14 + 0x378],0x0
+01e7c286	JZ 0x01e7c295
+01e7c288	MOV RDI,qword ptr [R14 + 0x380]
+01e7c28f	CALL qword ptr [0x0415a198]
+01e7c295	MOV RAX,qword ptr [RSP + 0xa0]
+01e7c29d	MOV qword ptr [R15 + 0x10],RAX
+01e7c2a1	VMOVUPS XMM0,xmmword ptr [RSP + 0x90]
+01e7c2aa	VMOVUPS xmmword ptr [R15],XMM0
+01e7c2af	MOV RSI,qword ptr [R14 + 0x2f0]
+01e7c2b6	MOV RDX,qword ptr [R14 + 0x2f8]
+01e7c2bd	LEA RDI,[RSP + 0xa8]
+01e7c2c5	CALL qword ptr [0x0415dd28]
+01e7c2cb	MOV RAX,qword ptr [RSP + 0xa8]
+01e7c2d3	MOV qword ptr [RSP + 0x10],RAX
+01e7c2d8	CMP RAX,-0x1
+01e7c2dc	JZ 0x01e7c316
+01e7c2de	LEA R15,[R14 + 0x398]
+01e7c2e5	CMP qword ptr [R14 + 0x398],0x0
+01e7c2ed	JZ 0x01e7c2fc
+01e7c2ef	MOV RDI,qword ptr [R14 + 0x3a0]
+01e7c2f6	CALL qword ptr [0x0415a198]
+01e7c2fc	MOV RAX,qword ptr [RSP + 0xb8]
+01e7c304	MOV qword ptr [R15 + 0x10],RAX
+01e7c308	VMOVUPS XMM0,xmmword ptr [RSP + 0xa8]
+01e7c311	VMOVUPS xmmword ptr [R15],XMM0
+01e7c316	MOV RSI,qword ptr [R14 + 0x308]
+01e7c31d	MOV RDX,qword ptr [R14 + 0x310]
+01e7c324	LEA RDI,[RSP + 0xc0]
+01e7c32c	CALL qword ptr [0x0415dd28]
+01e7c332	MOV RAX,qword ptr [RSP + 0xc0]
+01e7c33a	MOV qword ptr [RSP + 0x68],RAX
+01e7c33f	CMP RAX,-0x1
+01e7c343	JZ 0x01e7c37d
+01e7c345	LEA R15,[R14 + 0x3b8]
+01e7c34c	CMP qword ptr [R14 + 0x3b8],0x0
+01e7c354	JZ 0x01e7c363
+01e7c356	MOV RDI,qword ptr [R14 + 0x3c0]
+01e7c35d	CALL qword ptr [0x0415a198]
+01e7c363	MOV RAX,qword ptr [RSP + 0xd0]
+01e7c36b	MOV qword ptr [R15 + 0x10],RAX
+01e7c36f	VMOVUPS XMM0,xmmword ptr [RSP + 0xc0]
+01e7c378	VMOVUPS xmmword ptr [R15],XMM0
+01e7c37d	MOV RSI,qword ptr [R14 + 0x320]
+01e7c384	MOV RDX,qword ptr [R14 + 0x328]
+01e7c38b	LEA RDI,[RSP + 0xd8]
+01e7c393	CALL qword ptr [0x0415dd28]
+01e7c399	MOV RAX,qword ptr [RSP + 0xd8]
+01e7c3a1	MOV qword ptr [RSP + 0x70],RAX
+01e7c3a6	CMP RAX,-0x1
+01e7c3aa	JZ 0x01e7c3e4
+01e7c3ac	LEA R15,[R14 + 0x3d8]
+01e7c3b3	CMP qword ptr [R14 + 0x3d8],0x0
+01e7c3bb	JZ 0x01e7c3ca
+01e7c3bd	MOV RDI,qword ptr [R14 + 0x3e0]
+01e7c3c4	CALL qword ptr [0x0415a198]
+01e7c3ca	MOV RAX,qword ptr [RSP + 0xe8]
+01e7c3d2	MOV qword ptr [R15 + 0x10],RAX
+01e7c3d6	VMOVUPS XMM0,xmmword ptr [RSP + 0xd8]
+01e7c3df	VMOVUPS xmmword ptr [R15],XMM0
+01e7c3e4	MOV RSI,qword ptr [R14 + 0x338]
+01e7c3eb	MOV RDX,qword ptr [R14 + 0x340]
+01e7c3f2	LEA RDI,[RSP + 0x78]
+01e7c3f7	CALL qword ptr [0x0415dd28]
+01e7c3fd	MOV R12,qword ptr [RSP + 0x78]
+01e7c402	CMP R12,-0x1
+01e7c406	JZ 0x01e7c43d
+01e7c408	LEA R15,[R14 + 0x3f8]
+01e7c40f	CMP qword ptr [R14 + 0x3f8],0x0
+01e7c417	JZ 0x01e7c426
+01e7c419	MOV RDI,qword ptr [R14 + 0x400]
+01e7c420	CALL qword ptr [0x0415a198]
+01e7c426	MOV RAX,qword ptr [RSP + 0x88]
+01e7c42e	MOV qword ptr [R15 + 0x10],RAX
+01e7c432	VMOVUPS XMM0,xmmword ptr [RSP + 0x78]
+01e7c438	VMOVUPS xmmword ptr [R15],XMM0
+01e7c43d	MOV RSI,qword ptr [R14 + 0x350]
+01e7c444	MOV RDX,qword ptr [R14 + 0x358]
+01e7c44b	LEA RDI,[RSP + 0x40]
+01e7c450	CALL qword ptr [0x0415dd28]
+01e7c456	CMP BPL,0xdd
+01e7c45a	SETNZ AL
+01e7c45d	MOV RBP,qword ptr [RSP + 0x40]
+01e7c462	CMP RBP,-0x1
+01e7c466	SETZ CL
+01e7c469	OR CL,AL
+01e7c46b	CMP CL,0x1
+01e7c46e	JNZ 0x01e7c48d
+01e7c470	CMP RBP,-0x1
+01e7c474	JZ 0x01e7cb99
+01e7c47a	TEST RBP,RBP
+01e7c47d	JZ 0x01e7c570
+01e7c483	MOV RDI,qword ptr [RSP + 0x48]
+01e7c488	JMP 0x01e7c56a
+01e7c48d	MOV qword ptr [RSP + 0x38],R13
+01e7c492	MOV R15,qword ptr [RSP + 0x48]
+01e7c497	MOV RAX,qword ptr [RSP + 0x50]
+01e7c49c	ADD RAX,R15
+01e7c49f	MOV qword ptr [RSP + 0x110],R15
+01e7c4a7	MOV qword ptr [RSP + 0x118],RAX
+01e7c4af	LEA RDI,[RSP + 0x18]
+01e7c4b4	LEA RSI,[RSP + 0x110]
+01e7c4bc	CALL 0x02175050
+01e7c4c1	MOV R13,qword ptr [RSP + 0x18]
+01e7c4c6	TEST R13,R13
+01e7c4c9	JZ 0x01e7c55d
+01e7c4cf	MOVZX EDX,byte ptr [RSP + 0x20]
+01e7c4d4	MOV RAX,qword ptr [RSP + 0x30]
+01e7c4d9	MOV qword ptr [RSP + 0x12f],RAX
+01e7c4e1	VMOVUPS XMM0,xmmword ptr [RSP + 0x21]
+01e7c4e7	VMOVAPS xmmword ptr [RSP + 0x120],XMM0
+01e7c4f0	MOV RCX,qword ptr [R14 + 0x420]
+01e7c4f7	TEST RCX,RCX
+01e7c4fa	JZ 0x01e7c52e
+01e7c4fc	LEA RAX,[RCX*0x8]
+01e7c504	AND RAX,-0x10
+01e7c508	ADD RCX,RAX
+01e7c50b	CMP RCX,-0x21
+01e7c50f	JZ 0x01e7c52e
+01e7c511	MOV RDI,qword ptr [R14 + 0x418]
+01e7c518	SUB RDI,RAX
+01e7c51b	ADD RDI,-0x10
+01e7c51f	MOV byte ptr [RSP + 0xf],DL
+01e7c523	CALL qword ptr [0x0415a198]
+01e7c529	MOVZX EDX,byte ptr [RSP + 0xf]
+01e7c52e	MOV qword ptr [R14 + 0x418],R13
+01e7c535	MOV byte ptr [R14 + 0x420],DL
+01e7c53c	VMOVAPS XMM0,xmmword ptr [RSP + 0x120]
+01e7c545	VMOVUPS xmmword ptr [R14 + 0x421],XMM0
+01e7c54e	MOV RAX,qword ptr [RSP + 0x12f]
+01e7c556	MOV qword ptr [R14 + 0x430],RAX
+01e7c55d	TEST RBP,RBP
+01e7c560	MOV R13,qword ptr [RSP + 0x38]
+01e7c565	JZ 0x01e7c570
+01e7c567	MOV RDI,R15
+01e7c56a	CALL qword ptr [0x0415a198]
+01e7c570	CMP R12,-0x1
+01e7c574	JNZ 0x01e7c597
+01e7c576	MOV RAX,qword ptr [RSP + 0x80]
+01e7c57e	MOV ECX,EAX
+01e7c580	AND ECX,0x3
+01e7c583	LEA EDX,[RCX + -0x2]
+01e7c586	CMP EDX,0x2
+01e7c589	JC 0x01e7c597
+01e7c58b	TEST RCX,RCX
+01e7c58e	JZ 0x01e7c597
+01e7c590	LEA RDI,[RAX + -0x1]
+01e7c594	CALL qword ptr [RAX + 0x17]
+01e7c597	CMP qword ptr [RSP + 0x70],-0x1
+01e7c59d	JNZ 0x01e7c5c0
+01e7c59f	MOV RAX,qword ptr [RSP + 0xe0]
+01e7c5a7	MOV ECX,EAX
+01e7c5a9	AND ECX,0x3
+01e7c5ac	LEA EDX,[RCX + -0x2]
+01e7c5af	CMP EDX,0x2
+01e7c5b2	JC 0x01e7c5c0
+01e7c5b4	TEST RCX,RCX
+01e7c5b7	JZ 0x01e7c5c0
+01e7c5b9	LEA RDI,[RAX + -0x1]
+01e7c5bd	CALL qword ptr [RAX + 0x17]
+01e7c5c0	CMP qword ptr [RSP + 0x68],-0x1
+01e7c5c6	JNZ 0x01e7c5e9
+01e7c5c8	MOV RAX,qword ptr [RSP + 0xc8]
+01e7c5d0	MOV ECX,EAX
+01e7c5d2	AND ECX,0x3
+01e7c5d5	LEA EDX,[RCX + -0x2]
+01e7c5d8	CMP EDX,0x2
+01e7c5db	JC 0x01e7c5e9
+01e7c5dd	TEST RCX,RCX
+01e7c5e0	JZ 0x01e7c5e9
+01e7c5e2	LEA RDI,[RAX + -0x1]
+01e7c5e6	CALL qword ptr [RAX + 0x17]
+01e7c5e9	CMP qword ptr [RSP + 0x10],-0x1
+01e7c5ef	JNZ 0x01e7c612
+01e7c5f1	MOV RAX,qword ptr [RSP + 0xb0]
+01e7c5f9	MOV ECX,EAX
+01e7c5fb	AND ECX,0x3
+01e7c5fe	LEA EDX,[RCX + -0x2]
+01e7c601	CMP EDX,0x2
+01e7c604	JC 0x01e7c612
+01e7c606	TEST RCX,RCX
+01e7c609	JZ 0x01e7c612
+01e7c60b	LEA RDI,[RAX + -0x1]
+01e7c60f	CALL qword ptr [RAX + 0x17]
+01e7c612	CMP R13,-0x1
+01e7c616	JNZ 0x01e7c639
+01e7c618	MOV RAX,qword ptr [RSP + 0x98]
+01e7c620	MOV ECX,EAX
+01e7c622	AND ECX,0x3
+01e7c625	LEA EDX,[RCX + -0x2]
+01e7c628	CMP EDX,0x2
+01e7c62b	JC 0x01e7c639
+01e7c62d	TEST RCX,RCX
+01e7c630	JZ 0x01e7c639
+01e7c632	LEA RDI,[RAX + -0x1]
+01e7c636	CALL qword ptr [RAX + 0x17]
+01e7c639	CMP qword ptr [RBX],-0x1
+01e7c63d	JZ 0x01e7cbfd
+01e7c643	CMP qword ptr [RBX + 0x2c8],0x0
+01e7c64b	JZ 0x01e7c869
+01e7c651	LEA R15,[R14 + 0x378]
+01e7c658	LEA RDX,[0x67d658]
+01e7c65f	LEA RDI,[RSP + 0x18]
+01e7c664	MOV ECX,0x3
+01e7c669	MOV RSI,RBX
+01e7c66c	CALL 0x01f48c40
+01e7c671	CMP qword ptr [R14 + 0x378],0x0
+01e7c679	JZ 0x01e7c688
+01e7c67b	MOV RDI,qword ptr [R14 + 0x380]
+01e7c682	CALL qword ptr [0x0415a198]
+01e7c688	MOV RAX,qword ptr [RSP + 0x28]
+01e7c68d	MOV qword ptr [R15 + 0x10],RAX
+01e7c691	VMOVUPS XMM0,xmmword ptr [RSP + 0x18]
+01e7c697	VMOVUPS xmmword ptr [R15],XMM0
+01e7c69c	CMP qword ptr [RBX],-0x1
+01e7c6a0	JZ 0x01e7ce2e
+01e7c6a6	LEA R15,[R14 + 0x398]
+01e7c6ad	LEA RDX,[0x67d65b]
+01e7c6b4	LEA RDI,[RSP + 0x18]
+01e7c6b9	MOV ECX,0x3
+01e7c6be	MOV RSI,RBX
+01e7c6c1	CALL 0x01f48c40
+01e7c6c6	CMP qword ptr [R14 + 0x398],0x0
+01e7c6ce	JZ 0x01e7c6dd
+01e7c6d0	MOV RDI,qword ptr [R14 + 0x3a0]
+01e7c6d7	CALL qword ptr [0x0415a198]
+01e7c6dd	MOV RAX,qword ptr [RSP + 0x28]
+01e7c6e2	MOV qword ptr [R15 + 0x10],RAX
+01e7c6e6	VMOVUPS XMM0,xmmword ptr [RSP + 0x18]
+01e7c6ec	VMOVUPS xmmword ptr [R15],XMM0
+01e7c6f1	CMP qword ptr [RBX],-0x1
+01e7c6f5	JZ 0x01e7ce3b
+01e7c6fb	LEA R15,[R14 + 0x3b8]
+01e7c702	LEA RDX,[0x67d65e]
+01e7c709	LEA RDI,[RSP + 0x18]
+01e7c70e	MOV ECX,0x3
+01e7c713	MOV RSI,RBX
+01e7c716	CALL 0x01f48c40
+01e7c71b	CMP qword ptr [R14 + 0x3b8],0x0
+01e7c723	JZ 0x01e7c732
+01e7c725	MOV RDI,qword ptr [R14 + 0x3c0]
+01e7c72c	CALL qword ptr [0x0415a198]
+01e7c732	MOV RAX,qword ptr [RSP + 0x28]
+01e7c737	MOV qword ptr [R15 + 0x10],RAX
+01e7c73b	VMOVUPS XMM0,xmmword ptr [RSP + 0x18]
+01e7c741	VMOVUPS xmmword ptr [R15],XMM0
+01e7c746	CMP qword ptr [RBX],-0x1
+01e7c74a	JZ 0x01e7ce48
+01e7c750	LEA R15,[R14 + 0x3d8]
+01e7c757	LEA RDX,[0x67d661]
+01e7c75e	LEA RDI,[RSP + 0x18]
+01e7c763	MOV ECX,0x3
+01e7c768	MOV RSI,RBX
+01e7c76b	CALL 0x01f48c40
+01e7c770	CMP qword ptr [R14 + 0x3d8],0x0
+01e7c778	JZ 0x01e7c787
+01e7c77a	MOV RDI,qword ptr [R14 + 0x3e0]
+01e7c781	CALL qword ptr [0x0415a198]
+01e7c787	MOV RAX,qword ptr [RSP + 0x28]
+01e7c78c	MOV qword ptr [R15 + 0x10],RAX
+01e7c790	VMOVUPS XMM0,xmmword ptr [RSP + 0x18]
+01e7c796	VMOVUPS xmmword ptr [R15],XMM0
+01e7c79b	CMP qword ptr [RBX],-0x1
+01e7c79f	JZ 0x01e7ce55
+01e7c7a5	MOV EAX,0x1
+01e7c7aa	MOV qword ptr [RSP + 0x10],RAX
+01e7c7af	XOR EBP,EBP
+01e7c7b1	LEA RDX,[0x67d664]
+01e7c7b8	LEA RDI,[RSP + 0x18]
+01e7c7bd	MOV ECX,0x3
+01e7c7c2	MOV RSI,RBX
+01e7c7c5	CALL 0x01f48c40
+01e7c7ca	MOV RBP,qword ptr [RSP + 0x18]
+01e7c7cf	MOV RAX,qword ptr [RSP + 0x20]
+01e7c7d4	MOV qword ptr [RSP + 0x10],RAX
+01e7c7d9	MOV RDX,qword ptr [RSP + 0x28]
+01e7c7de	TEST RDX,RDX
+01e7c7e1	JZ 0x01e7ca17
+01e7c7e7	LEA RCX,[0x338c08]
+01e7c7ee	LEA RDI,[RSP + 0xf0]
+01e7c7f6	MOV R8D,0x4
+01e7c7fc	MOV RSI,qword ptr [RSP + 0x10]
+01e7c801	CALL 0x01e7e9b0
+01e7c806	MOVZX EAX,word ptr [RSP + 0xf0]
+01e7c80e	TEST EAX,EAX
+01e7c810	JZ 0x01e7c9f6
+01e7c816	CMP EAX,0x1
+01e7c819	JZ 0x01e7c9d5
+01e7c81f	CMP EAX,0xffff
+01e7c824	JNZ 0x01e7ca17
+01e7c82a	LEA R15,[RSP + 0xf8]
+01e7c832	LEA R12,[R14 + 0x3f8]
+01e7c839	CMP qword ptr [R14 + 0x3f8],0x0
+01e7c841	JZ 0x01e7c850
+01e7c843	MOV RDI,qword ptr [R14 + 0x400]
+01e7c84a	CALL qword ptr [0x0415a198]
+01e7c850	MOV RAX,qword ptr [R15 + 0x10]
+01e7c854	MOV qword ptr [R12 + 0x10],RAX
+01e7c859	VMOVUPS XMM0,xmmword ptr [R15]
+01e7c85e	VMOVUPS xmmword ptr [R12],XMM0
+01e7c864	JMP 0x01e7ca17
+01e7c869	MOV RCX,qword ptr [R14 + 0x380]
+01e7c870	MOV R8,qword ptr [R14 + 0x388]
+01e7c877	LEA RSI,[0x67d658]
+01e7c87e	MOV EDX,0x3
+01e7c883	MOV RDI,RBX
+01e7c886	CALL 0x01f4c770
+01e7c88b	CMP qword ptr [RBX],-0x1
+01e7c88f	JZ 0x01e7ce88
+01e7c895	MOV RCX,qword ptr [R14 + 0x3a0]
+01e7c89c	MOV R8,qword ptr [R14 + 0x3a8]
+01e7c8a3	LEA RSI,[0x67d65b]
+01e7c8aa	MOV EDX,0x3
+01e7c8af	MOV RDI,RBX
+01e7c8b2	CALL 0x01f4c770
+01e7c8b7	CMP qword ptr [RBX],-0x1
+01e7c8bb	JZ 0x01e7ce95
+01e7c8c1	MOV RCX,qword ptr [R14 + 0x3c0]
+01e7c8c8	MOV R8,qword ptr [R14 + 0x3c8]
+01e7c8cf	LEA RSI,[0x67d65e]
+01e7c8d6	MOV EDX,0x3
+01e7c8db	MOV RDI,RBX
+01e7c8de	CALL 0x01f4c770
+01e7c8e3	CMP qword ptr [RBX],-0x1
+01e7c8e7	JZ 0x01e7cea2
+01e7c8ed	MOV RCX,qword ptr [R14 + 0x3e0]
+01e7c8f4	MOV R8,qword ptr [R14 + 0x3e8]
+01e7c8fb	LEA RSI,[0x67d661]
+01e7c902	MOV EDX,0x3
+01e7c907	MOV RDI,RBX
+01e7c90a	CALL 0x01f4c770
+01e7c90f	MOV RAX,qword ptr [R14 + 0x408]
+01e7c916	TEST RAX,RAX
+01e7c919	JZ 0x01e7cc0f
+01e7c91f	MOV RCX,qword ptr [R14 + 0x400]
+01e7c926	MOV qword ptr [RSP + 0x18],RCX
+01e7c92b	MOV qword ptr [RSP + 0x20],RAX
+01e7c930	LEA RAX,[0x338c08]
+01e7c937	MOV qword ptr [RSP + 0x28],RAX
+01e7c93c	MOV qword ptr [RSP + 0x30],0x4
+01e7c945	MOV EAX,0x1
+01e7c94a	MOV qword ptr [RSP + 0x10],RAX
+01e7c94f	XOR R13D,R13D
+01e7c952	LEA RDI,[RSP + 0x40]
+01e7c957	LEA RSI,[RSP + 0x18]
+01e7c95c	MOV EDX,0x1
+01e7c961	CALL 0x01e7de00
+01e7c966	MOVZX EAX,word ptr [RSP + 0x40]
+01e7c96b	CMP EAX,0xffff
+01e7c970	JZ 0x01e7cca5
+01e7c976	MOV ECX,0x1
+01e7c97b	MOV qword ptr [RSP + 0x10],RCX
+01e7c980	CMP EAX,0x1
+01e7c983	JZ 0x01e7cdb8
+01e7c989	TEST EAX,EAX
+01e7c98b	JNZ 0x01e7cc19
+01e7c991	MOV RAX,qword ptr [RSP + 0x48]
+01e7c996	MOV ECX,EAX
+01e7c998	AND ECX,0x3
+01e7c99b	XOR R8D,R8D
+01e7c99e	LEA EDX,[RCX + -0x2]
+01e7c9a1	CMP EDX,0x2
+01e7c9a4	JC 0x01e7cc1c
+01e7c9aa	MOV R13D,0x0
+01e7c9b0	TEST RCX,RCX
+01e7c9b3	JZ 0x01e7cc1f
+01e7c9b9	LEA RDI,[RAX + -0x1]
+01e7c9bd	MOV ECX,0x1
+01e7c9c2	MOV qword ptr [RSP + 0x10],RCX
+01e7c9c7	XOR R13D,R13D
+01e7c9ca	CALL qword ptr [RAX + 0x17]
+01e7c9cd	XOR R8D,R8D
+01e7c9d0	JMP 0x01e7cc1f
+01e7c9d5	MOV RAX,qword ptr [RSP + 0xf8]
+01e7c9dd	DEC RAX
+01e7c9e0	CMP RAX,-0x3
+01e7c9e4	JA 0x01e7ca17
+01e7c9e6	MOV RDI,qword ptr [RSP + 0x100]
+01e7c9ee	CALL qword ptr [0x0415a198]
+01e7c9f4	JMP 0x01e7ca17
+01e7c9f6	MOV RAX,qword ptr [RSP + 0xf8]
+01e7c9fe	MOV ECX,EAX
+01e7ca00	AND ECX,0x3
+01e7ca03	LEA EDX,[RCX + -0x2]
+01e7ca06	CMP EDX,0x2
+01e7ca09	JC 0x01e7ca17
+01e7ca0b	TEST RCX,RCX
+01e7ca0e	JZ 0x01e7ca17
+01e7ca10	LEA RDI,[RAX + -0x1]
+01e7ca14	CALL qword ptr [RAX + 0x17]
+01e7ca17	CMP qword ptr [RBX],-0x1
+01e7ca1b	JZ 0x01e7ce70
+01e7ca21	MOV R12D,0x1
+01e7ca27	XOR R15D,R15D
+01e7ca2a	LEA RDX,[0x67d667]
+01e7ca31	LEA RDI,[RSP + 0x18]
+01e7ca36	MOV ECX,0x3
+01e7ca3b	MOV RSI,RBX
+01e7ca3e	CALL 0x01f48c40
+01e7ca43	MOV R15,qword ptr [RSP + 0x18]
+01e7ca48	MOV R12,qword ptr [RSP + 0x20]
+01e7ca4d	MOV RDX,qword ptr [RSP + 0x28]
+01e7ca52	TEST RDX,RDX
+01e7ca55	JZ 0x01e7cbdf
+01e7ca5b	LEA RCX,[0x338c08]
+01e7ca62	LEA RDI,[RSP + 0x40]
+01e7ca67	MOV R8D,0x4
+01e7ca6d	MOV RSI,R12
+01e7ca70	CALL 0x01e7e9b0
+01e7ca75	MOVZX EAX,word ptr [RSP + 0x40]
+01e7ca7a	CMP EAX,0xffff
+01e7ca7f	JZ 0x01e7cabd
+01e7ca81	CMP EAX,0x1
+01e7ca84	JZ 0x01e7cbc4
+01e7ca8a	TEST EAX,EAX
+01e7ca8c	JNZ 0x01e7cbdf
+01e7ca92	MOV RAX,qword ptr [RSP + 0x48]
+01e7ca97	MOV ECX,EAX
+01e7ca99	AND ECX,0x3
+01e7ca9c	LEA EDX,[RCX + -0x2]
+01e7ca9f	CMP EDX,0x2
+01e7caa2	JC 0x01e7cbdf
+01e7caa8	TEST RCX,RCX
+01e7caab	JZ 0x01e7cbdf
+01e7cab1	LEA RDI,[RAX + -0x1]
+01e7cab5	CALL qword ptr [RAX + 0x17]
+01e7cab8	JMP 0x01e7cbdf
+01e7cabd	MOV RAX,qword ptr [RSP + 0x48]
+01e7cac2	MOV qword ptr [RSP + 0x68],RAX
+01e7cac7	MOV R13,qword ptr [RSP + 0x50]
+01e7cacc	MOV RAX,qword ptr [RSP + 0x58]
+01e7cad1	ADD RAX,R13
+01e7cad4	MOV qword ptr [RSP + 0x78],R13
+01e7cad9	MOV qword ptr [RSP + 0x80],RAX
+01e7cae1	LEA RDI,[RSP + 0x18]
+01e7cae6	LEA RSI,[RSP + 0x78]
+01e7caeb	CALL 0x02175050
+01e7caf0	MOV RBX,qword ptr [RSP + 0x18]
+01e7caf5	TEST RBX,RBX
+01e7caf8	JZ 0x01e7cb8c
+01e7cafe	MOVZX EDX,byte ptr [RSP + 0x20]
+01e7cb03	MOV RAX,qword ptr [RSP + 0x30]
+01e7cb08	MOV qword ptr [RSP + 0x14f],RAX
+01e7cb10	VMOVUPS XMM0,xmmword ptr [RSP + 0x21]
+01e7cb16	VMOVAPS xmmword ptr [RSP + 0x140],XMM0
+01e7cb1f	MOV RCX,qword ptr [R14 + 0x420]
+01e7cb26	TEST RCX,RCX
+01e7cb29	JZ 0x01e7cb5d
+01e7cb2b	LEA RAX,[RCX*0x8]
+01e7cb33	AND RAX,-0x10
+01e7cb37	ADD RCX,RAX
+01e7cb3a	CMP RCX,-0x21
+01e7cb3e	JZ 0x01e7cb5d
+01e7cb40	MOV RDI,qword ptr [R14 + 0x418]
+01e7cb47	SUB RDI,RAX
+01e7cb4a	ADD RDI,-0x10
+01e7cb4e	MOV byte ptr [RSP + 0x70],DL
+01e7cb52	CALL qword ptr [0x0415a198]
+01e7cb58	MOVZX EDX,byte ptr [RSP + 0x70]
+01e7cb5d	MOV qword ptr [R14 + 0x418],RBX
+01e7cb64	MOV byte ptr [R14 + 0x420],DL
+01e7cb6b	VMOVAPS XMM0,xmmword ptr [RSP + 0x140]
+01e7cb74	VMOVUPS xmmword ptr [R14 + 0x421],XMM0
+01e7cb7d	MOV RAX,qword ptr [RSP + 0x14f]
+01e7cb85	MOV qword ptr [R14 + 0x430],RAX
+01e7cb8c	CMP qword ptr [RSP + 0x68],0x0
+01e7cb92	JZ 0x01e7cbdf
+01e7cb94	MOV RDI,R13
+01e7cb97	JMP 0x01e7cbd9
+01e7cb99	MOV RAX,qword ptr [RSP + 0x48]
+01e7cb9e	MOV ECX,EAX
+01e7cba0	AND ECX,0x3
+01e7cba3	LEA EDX,[RCX + -0x2]
+01e7cba6	CMP EDX,0x2
+01e7cba9	JC 0x01e7c570
+01e7cbaf	TEST RCX,RCX
+01e7cbb2	JZ 0x01e7c570
+01e7cbb8	LEA RDI,[RAX + -0x1]
+01e7cbbc	CALL qword ptr [RAX + 0x17]
+01e7cbbf	JMP 0x01e7c570
+01e7cbc4	MOV RAX,qword ptr [RSP + 0x48]
+01e7cbc9	CMP RAX,-0x1
+01e7cbcd	JZ 0x01e7cbdf
+01e7cbcf	TEST RAX,RAX
+01e7cbd2	JZ 0x01e7cbdf
+01e7cbd4	MOV RDI,qword ptr [RSP + 0x50]
+01e7cbd9	CALL qword ptr [0x0415a198]
+01e7cbdf	TEST R15,R15
+01e7cbe2	JZ 0x01e7cbed
+01e7cbe4	MOV RDI,R12
+01e7cbe7	CALL qword ptr [0x0415a198]
+01e7cbed	TEST RBP,RBP
+01e7cbf0	JZ 0x01e7cbfd
+01e7cbf2	MOV RDI,qword ptr [RSP + 0x10]
+01e7cbf7	CALL qword ptr [0x0415a198]
+01e7cbfd	ADD RSP,0x158
+01e7cc04	POP RBX
+01e7cc05	POP R12
+01e7cc07	POP R13
+01e7cc09	POP R14
+01e7cc0b	POP R15
+01e7cc0d	POP RBP
+01e7cc0e	RET
+01e7cc0f	MOV EAX,0x1
+01e7cc14	MOV qword ptr [RSP + 0x10],RAX
+01e7cc19	XOR R8D,R8D
+01e7cc1c	XOR R13D,R13D
+01e7cc1f	CMP qword ptr [RBX],-0x1
+01e7cc23	JZ 0x01e7ccc3
+01e7cc29	LEA RSI,[0x67d664]
+01e7cc30	MOV EDX,0x3
+01e7cc35	MOV RDI,RBX
+01e7cc38	MOV RCX,qword ptr [RSP + 0x10]
+01e7cc3d	CALL 0x01f4c770
+01e7cc42	MOV R12D,0x1
+01e7cc48	CMP qword ptr [R14 + 0x430],0x0
+01e7cc50	JZ 0x01e7cd76
+01e7cc56	ADD R14,0x418
+01e7cc5d	MOV qword ptr [RSP + 0x18],0x0
+01e7cc66	MOV qword ptr [RSP + 0x20],0x1
+01e7cc6f	MOV qword ptr [RSP + 0x28],0x0
+01e7cc78	LEA RDI,[RSP + 0x18]
+01e7cc7d	MOV RSI,R14
+01e7cc80	CALL 0x01f13ea0
+01e7cc85	CMP AL,0xff
+01e7cc87	JZ 0x01e7ccd5
+01e7cc89	CMP qword ptr [RSP + 0x18],0x0
+01e7cc8f	JZ 0x01e7cd76
+01e7cc95	MOV RDI,qword ptr [RSP + 0x20]
+01e7cc9a	CALL qword ptr [0x0415a198]
+01e7cca0	JMP 0x01e7cd76
+01e7cca5	MOV R13,qword ptr [RSP + 0x48]
+01e7ccaa	MOV RAX,qword ptr [RSP + 0x50]
+01e7ccaf	MOV qword ptr [RSP + 0x10],RAX
+01e7ccb4	MOV R8,qword ptr [RSP + 0x58]
+01e7ccb9	CMP qword ptr [RBX],-0x1
+01e7ccbd	JNZ 0x01e7cc29
+01e7ccc3	LEA RDI,[0x4003f78]
+01e7ccca	CALL qword ptr [0x0415a200]
+01e7ccd0	JMP 0x01e7cebc
+01e7ccd5	MOV R15,qword ptr [RSP + 0x18]
+01e7ccda	CMP R15,-0x1
+01e7ccde	JZ 0x01e7cd76
+01e7cce4	MOV R14,qword ptr [RSP + 0x20]
+01e7cce9	MOV RAX,qword ptr [RSP + 0x28]
+01e7ccee	MOV qword ptr [RSP + 0x18],R14
+01e7ccf3	MOV qword ptr [RSP + 0x20],RAX
+01e7ccf8	LEA RAX,[0x338c08]
+01e7ccff	MOV qword ptr [RSP + 0x28],RAX
+01e7cd04	MOV qword ptr [RSP + 0x30],0x4
+01e7cd0d	LEA RDI,[RSP + 0x40]
+01e7cd12	LEA RSI,[RSP + 0x18]
+01e7cd17	MOV EDX,0x1
+01e7cd1c	CALL 0x01e7de00
+01e7cd21	MOVZX EAX,word ptr [RSP + 0x40]
+01e7cd26	CMP EAX,0xffff
+01e7cd2b	JZ 0x01e7cde0
+01e7cd31	MOV R12D,0x1
+01e7cd37	CMP EAX,0x1
+01e7cd3a	JZ 0x01e7cdf1
+01e7cd40	TEST EAX,EAX
+01e7cd42	JNZ 0x01e7ce0c
+01e7cd48	MOV RAX,qword ptr [RSP + 0x48]
+01e7cd4d	MOV ECX,EAX
+01e7cd4f	AND ECX,0x3
+01e7cd52	XOR R8D,R8D
+01e7cd55	LEA EDX,[RCX + -0x2]
+01e7cd58	CMP EDX,0x2
+01e7cd5b	JC 0x01e7ce0f
+01e7cd61	TEST RCX,RCX
+01e7cd64	JZ 0x01e7ce0f
+01e7cd6a	LEA RDI,[RAX + -0x1]
+01e7cd6e	CALL qword ptr [RAX + 0x17]
+01e7cd71	JMP 0x01e7ce0c
+01e7cd76	XOR R8D,R8D
+01e7cd79	XOR EBP,EBP
+01e7cd7b	CMP qword ptr [RBX],-0x1
+01e7cd7f	JZ 0x01e7ceaf
+01e7cd85	LEA RSI,[0x67d667]
+01e7cd8c	MOV EDX,0x3
+01e7cd91	MOV RDI,RBX
+01e7cd94	MOV RCX,R12
+01e7cd97	CALL 0x01f4c770
+01e7cd9c	TEST RBP,RBP
+01e7cd9f	JZ 0x01e7cdaa
+01e7cda1	MOV RDI,R12
+01e7cda4	CALL qword ptr [0x0415a198]
+01e7cdaa	TEST R13,R13
+01e7cdad	JNZ 0x01e7cbf2
+01e7cdb3	JMP 0x01e7cbfd
+01e7cdb8	MOV RAX,qword ptr [RSP + 0x48]
+01e7cdbd	CMP RAX,-0x1
+01e7cdc1	JZ 0x01e7cc19
+01e7cdc7	TEST RAX,RAX
+01e7cdca	JZ 0x01e7cc19
+01e7cdd0	MOV RDI,qword ptr [RSP + 0x50]
+01e7cdd5	CALL qword ptr [0x0415a198]
+01e7cddb	JMP 0x01e7cc19
+01e7cde0	MOV RBP,qword ptr [RSP + 0x48]
+01e7cde5	MOV R12,qword ptr [RSP + 0x50]
+01e7cdea	MOV R8,qword ptr [RSP + 0x58]
+01e7cdef	JMP 0x01e7ce11
+01e7cdf1	MOV RAX,qword ptr [RSP + 0x48]
+01e7cdf6	CMP RAX,-0x1
+01e7cdfa	JZ 0x01e7ce0c
+01e7cdfc	TEST RAX,RAX
+01e7cdff	JZ 0x01e7ce0c
+01e7ce01	MOV RDI,qword ptr [RSP + 0x50]
+01e7ce06	CALL qword ptr [0x0415a198]
+01e7ce0c	XOR R8D,R8D
+01e7ce0f	XOR EBP,EBP
+01e7ce11	TEST R15,R15
+01e7ce14	JZ 0x01e7cd7b
+01e7ce1a	MOV RDI,R14
+01e7ce1d	MOV R14,R8
+01e7ce20	CALL qword ptr [0x0415a198]
+01e7ce26	MOV R8,R14
+01e7ce29	JMP 0x01e7cd7b
+01e7ce2e	LEA RDI,[0x4003fa8]
+01e7ce35	CALL qword ptr [0x0415a200]
+01e7ce3b	LEA RDI,[0x4003fc0]
+01e7ce42	CALL qword ptr [0x0415a200]
+01e7ce48	LEA RDI,[0x4003fd8]
+01e7ce4f	CALL qword ptr [0x0415a200]
+01e7ce55	MOV EAX,0x1
+01e7ce5a	MOV qword ptr [RSP + 0x10],RAX
+01e7ce5f	XOR EBP,EBP
+01e7ce61	LEA RDI,[0x4003ff0]
+01e7ce68	CALL qword ptr [0x0415a200]
+01e7ce6e	JMP 0x01e7cebc
+01e7ce70	MOV R12D,0x1
+01e7ce76	XOR R15D,R15D
+01e7ce79	LEA RDI,[0x4004008]
+01e7ce80	CALL qword ptr [0x0415a200]
+01e7ce86	JMP 0x01e7cebc
+01e7ce88	LEA RDI,[0x4003f30]
+01e7ce8f	CALL qword ptr [0x0415a200]
+01e7ce95	LEA RDI,[0x4003f48]
+01e7ce9c	CALL qword ptr [0x0415a200]
+01e7cea2	LEA RDI,[0x4003f60]
+01e7cea9	CALL qword ptr [0x0415a200]
+01e7ceaf	LEA RDI,[0x4003f90]
+01e7ceb6	CALL qword ptr [0x0415a200]
+01e7cebc	UD2

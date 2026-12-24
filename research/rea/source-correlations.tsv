@@ -1,0 +1,540 @@
+start	end_exclusive	instruction	ghidra_entry	source_location	nearest_preceding_fn	source_line
+1c05ed0	1c07cd1	1c060ae	01d05ed0	src/device/controller/bk2.rs:190:21	parse_frame:159	buttons[port] |= 1 << bit;
+1c05ed0	1c07cd1	1c07b70	01d05ed0	src/device/controller/bk2.rs:192:29	parse_frame:159	line = &line[value.len_utf8()..];
+1c05ed0	1c07cd1	1c07bcf	01d05ed0	src/device/controller/bk2.rs:170:17	parse_frame:159	axes[port][axis] = match value.trim().parse::<i8>() {
+1c19dc0	1c1a37c	1c1a30c	01d19dc0	src/ui/audio.rs:140:23	play_audio:120	primary_buffer[i + 1] = *device.rdram.mem.get(dram_addr + (i * 2)).unwrap_or(&0) as i16
+1c19dc0	1c1a37c	1c1a31f	01d19dc0	src/ui/audio.rs:136:23	play_audio:120	primary_buffer[i] = *device.rdram.mem.get(dram_addr + (i * 2) + 2).unwrap_or(&0) as i16
+1c1a530	1c1a5e9	1c1a5be	01d1a530	src/ui/audio.rs:67:9	init_game_audio:50	"panic!(""Could not create audio stream"");"
+1c1a530	1c1a5e9	1c1a5d7	01d1a530	src/ui/audio.rs:72:9	init_game_audio:50	"panic!(""Could not initialize audio stream"");"
+1ccb920	1ccbacf	1ccba59	01dcb920	src/ui.rs:31:14	install_default_crypto_provider:27	".expect(""Failed to install default rustls crypto provider"");"
+1ccbad0	1ccc1a4	1ccbf29	01dcbad0	src/ui.rs:225:48	get_dirs:219	let exe_path = std::env::current_exe().unwrap();
+1ccbad0	1ccc1a4	1ccbf42	01dcbad0	src/ui.rs:236:48	get_dirs:219	"config_dir: dirs::config_dir().unwrap().join(""gopher64""),"
+1ccbad0	1ccc1a4	1ccbf5b	01dcbad0	src/ui.rs:237:44	get_dirs:219	"data_dir: dirs::data_dir().unwrap().join(""gopher64""),"
+1ccbad0	1ccc1a4	1ccbf6a	01dcbad0	src/ui.rs:238:46	get_dirs:219	"cache_dir: dirs::cache_dir().unwrap().join(""gopher64""),"
+1ccbad0	1ccc1a4	1ccbf7e	01dcbad0	src/ui.rs:227:37	get_dirs:219	"let portable = portable_dir.unwrap().join(""portable.txt"").exists();"
+1ccc1b0	1ccc29e	1ccc25b	01dcc1b0	src/ui.rs:191:13	sdl_init:187	panic!(
+1ccc1b0	1ccc29e	1ccc287	01dcc1b0	src/ui.rs:197:60	sdl_init:187	std::ffi::CStr::from_ptr(err).to_str().unwrap()
+1ccc2a0	1ccc4ec	1ccc475	01dcc2a0	src/ui.rs:182:53	sdl_hints:165	let app_id = std::ffi::CString::new(APP_ID).unwrap();
+1cd6c80	1cd71e7	1cd7093	01dd6c80	src/ui.rs:60:21	install_default_crypto_provider:27	builder.build().unwrap()
+1d61ce0	1d620cc	1d61e66	01e61ce0	src/ui/vru.rs:17:25	prompt_for_match:5	vru_dialog_weak.unwrap().hide().unwrap();
+1d61ce0	1d620cc	1d61f8b	01e61ce0	src/ui/vru.rs:16:42	prompt_for_match:5	tx.send(chosen_word.to_string()).unwrap();
+1d61ce0	1d620cc	1d61ff3	01e61ce0	src/ui/vru.rs:17:41	prompt_for_match:5	vru_dialog_weak.unwrap().hide().unwrap();
+1d620d0	1d62138	1d62123	01e620d0	src/ui/retroachievements.rs:47:14	ra_window:5	.unwrap();
+1d62180	1d628b9	1d621a4	01e62180	src/ui/gui.rs:366:31	controller_window:241	let handle = weak_app.unwrap();
+1d628c0	1d62948	1d6290d	01e628c0	src/ui/cheats.rs:15:9	cheats_window:6	tokio::spawn(async move {
+1d62c00	1d62c68	1d62c53	01e62c00	src/ui/gui.rs:150:10	local_game_window:113	.unwrap();
+1d62ce0	1d6326f	1d62d08	01e62ce0	src/ui/gui.rs:352:31	controller_window:241	let handle = weak_app.unwrap();
+1d63db0	1d63e1a	1d63de7	01e63db0	src/ui/gui.rs:443:13	controller_window:241	tokio::spawn(async move {
+1d64100	1d64362	1d642d0	01e64100	src/ui/cheats.rs:116:6	clear_cheats:107	.unwrap();
+1d644b0	1d644f5	1d644de	01e644b0	src/ui/gui.rs:142:10	local_game_window:113	.unwrap();
+1d64650	1d646ea	1d646d5	01e64650	src/ui/gui.rs:337:14	controller_window:241	.unwrap();
+1d64830	1d649d5	1d6496f	01e64830	src/ui/netplay.rs:260:14	setup_callbacks:126	.unwrap();
+1d64a70	1d64c1b	1d64a75	01e64a70	src/ui/gui.rs:342:31	controller_window:241	let handle = weak_app.unwrap();
+1d64c20	1d64c65	1d64c4e	01e64c20	src/ui/netplay.rs:227:14	setup_callbacks:126	.unwrap();
+1d64e50	1d650af	1d64e64	01e64e50	src/ui/gui.rs:391:31	controller_window:241	let handle = weak_app.unwrap();
+1d64e50	1d650af	1d64ffa	01e64e50	src/ui/gui.rs:404:13	controller_window:241	tokio::spawn(async move {
+1d66450	1d66523	1d664d2	01e66450	src/ui/retroachievements.rs:47:14	ra_window:5	.unwrap();
+1d66670	1d66779	1d666c7	01e66670	src/ui/cheats.rs:15:9	cheats_window:6	tokio::spawn(async move {
+1d66850	1d66923	1d668d2	01e66850	src/ui/gui.rs:150:10	local_game_window:113	.unwrap();
+1d66cd0	1d66d9c	1d66d0a	01e66cd0	src/ui/gui.rs:443:13	controller_window:241	tokio::spawn(async move {
+1d670f0	1d671a6	1d67155	01e670f0	src/ui/gui.rs:142:10	local_game_window:113	.unwrap();
+1d67290	1d673df	1d673af	01e67290	src/ui/gui.rs:337:14	controller_window:241	.unwrap();
+1d676a0	1d67756	1d67705	01e676a0	src/ui/netplay.rs:227:14	setup_callbacks:126	.unwrap();
+1d733d0	1d7355c	1d73494	01e733d0	src/ui/retroachievements.rs:113:5	set_current_user_message:110	tokio::spawn(async move {
+1d73560	1d760f0	1d73598	01e73560	src/ui/gui.rs:568:5	app_window:562	tokio::spawn(async move {
+1d73560	1d760f0	1d73955	01e73560	src/ui/gui.rs:33:5	check_latest_version:29	tokio::spawn(async move {
+1d73560	1d760f0	1d75106	01e73560	src/ui/gui.rs:605:9	app_window:562	tokio::runtime::Handle::current().block_on(async {
+1d73560	1d760f0	1d7513e	01e73560	src/ui/gui.rs:605:43	app_window:562	tokio::runtime::Handle::current().block_on(async {
+1d73560	1d760f0	1d7560e	01e73560	src/ui/gui.rs:597:15	app_window:562	app.run().unwrap();
+1d73560	1d760f0	1d75672	01e73560	src/ui/gui.rs:603:67	app_window:562	let mut lobby_tasks = std::mem::take(&mut *lobby_tasks.lock().unwrap());
+1d760f0	1d761ca	1d76179	01e760f0	src/ui/gui.rs:91:6	run_with_path:70	.unwrap();
+1d761d0	1d7766a	1d76f23	01e761d0	src/ui/gui.rs:505:74	save_settings:482	config.input.gb_rom_path[i] = app.get_gb_rom_paths().row_data(i).unwrap().to_string();
+1d761d0	1d7766a	1d76f53	01e761d0	src/ui/gui.rs:506:74	save_settings:482	config.input.gb_ram_path[i] = app.get_gb_ram_paths().row_data(i).unwrap().to_string();
+1d761d0	1d7766a	1d76f65	01e761d0	src/ui/gui.rs:512:14	save_settings:482	.unwrap()
+1d761d0	1d7766a	1d77055	01e761d0	src/ui/gui.rs:521:18	save_settings:482	.unwrap()
+1d761d0	1d7766a	1d77109	01e761d0	src/ui/gui.rs:504:9	save_settings:482	config.input.transfer_pak[i] = transferpak_enabled;
+1d761d0	1d7766a	1d77125	01e761d0	src/ui/gui.rs:509:9	save_settings:482	config.input.input_profile_binding[i] = app
+1d761d0	1d7766a	1d771dd	01e761d0	src/ui/gui.rs:526:17	save_settings:482	config.input.controller_assignment[i] = Some(controller_path);
+1d761d0	1d7766a	1d771f7	01e761d0	src/ui/gui.rs:524:17	save_settings:482	config.input.controller_assignment[i] = None;
+1d761d0	1d7766a	1d77242	01e761d0	src/ui/gui.rs:497:28	save_settings:482	config.video.upscale = upscale_values[app.get_resolution() as usize];
+1d761d0	1d7766a	1d77286	01e761d0	src/ui/gui.rs:501:9	save_settings:482	config.input.controller_enabled[i] = controller_enabled;
+1d77670	1d77eb6	1d77bae	01e77670	src/ui/gui.rs:715:40	update_recent_roms:702	if rom.0 != file_path.to_str().unwrap() && recent_roms.row_count() < 5 && rom_exists(&rom.0)
+1d77670	1d77eb6	1d77be7	01e77670	src/ui/gui.rs:705:28	update_recent_roms:702	file_path.to_str().unwrap().into(),
+1d77670	1d77eb6	1d77bf0	01e77670	src/ui/gui.rs:706:62	update_recent_roms:702	std::path::Path::new(&decode_path(file_path.to_str().unwrap()))
+1d77670	1d77eb6	1d77c17	01e77670	src/ui/gui.rs:710:14	update_recent_roms:702	.unwrap()
+1d77670	1d77eb6	1d77cf7	01e77670	src/ui/gui.rs:708:14	update_recent_roms:702	.unwrap()
+1d77ec0	1d78b35	1d7898e	01e77ec0	src/ui/gui.rs:211:32	update_input_profiles:204	.unwrap_or_else(|| config.input.input_profile_binding[i].as_str().into());
+1d77ec0	1d78b35	1d789a5	01e77ec0	src/ui/gui.rs:172:40	input_profiles:164	let default_profile = profiles.remove(pos);
+1d78b40	1d78c89	1d78bf4	01e78b40	src/ui/gui.rs:839:5	open_rom:832	tokio::spawn(async move {
+1d78f90	1d79216	1d79173	01e78f90	src/ui/input.rs:490:17	assign_controller:474	config.input.controller_assignment[port - 1] =
+1d78f90	1d79216	1d791a4	01e78f90	src/ui/input.rs:491:75	assign_controller:474	Some(unsafe { std::ffi::CStr::from_ptr(path).to_str().unwrap().to_string() });
+1d78f90	1d79216	1d791bd	01e78f90	src/ui/input.rs:477:9	assign_controller:474	config.input.controller_assignment[port - 1] = None;
+1d78f90	1d79216	1d791d4	01e78f90	src/ui/input.rs:479:36	assign_controller:474	let joystick_id = joysticks[controller as usize];
+1d79220	1d79404	1d793b7	01e79220	src/ui/input.rs:503:9	bind_input_profile:501	config.input.input_profile_binding[port - 1] = profile;
+1d79410	1d79736	1d796a0	01e79410	src/ui/input.rs:266:66	get_controller_names:253	unsafe { std::ffi::CStr::from_ptr(name).to_str().unwrap() }.to_string()
+1d79740	1d799e6	1d7996e	01e79740	src/ui/input.rs:289:66	get_controller_paths:276	unsafe { std::ffi::CStr::from_ptr(path).to_str().unwrap() }.to_string()
+1d799f0	1d7bceb	1d7bcac	01e799f0	src/ui/input.rs:68:14	set_axis_value:62	_ => unreachable!(),
+1d799f0	1d7bceb	1d7bcc1	01e799f0	src/ui/input.rs:88:22	set_axis:72	for input in profile.inputs[axis].iter() {
+1d799f0	1d7bceb	1d7bcd9	01e799f0	src/ui/input.rs:389:25	get:386	let profile_name = &ui.config.input.input_profile_binding[channel];
+1d7bcf0	1d7c128	1d7c0d7	01e7bcf0	src/ui/input.rs:557:77	init:531	&& unsafe { std::ffi::CStr::from_ptr(path).to_str().unwrap() }
+1d7bcf0	1d7c128	1d7c0fa	01e7bcf0	src/ui/input.rs:538:9	init:531	"panic!(""Could not get keyboard state"");"
+1d7c220	1d7d02e	1d7ccc3	01e7c220	src/ui/storage.rs:321:49	load_saves:261	"netplay::send_save(netplay.as_mut().unwrap(), ""img"", &compressed_sd);"
+1d7c220	1d7d02e	1d7ce2e	01e7c220	src/ui/storage.rs:338:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7ce3b	01e7c220	src/ui/storage.rs:343:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7ce48	01e7c220	src/ui/storage.rs:348:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7ce61	01e7c220	src/ui/storage.rs:354:52	load_saves:261	"netplay::receive_save(netplay.as_mut().unwrap(), ""img"", &mut compressed_sd);"
+1d7c220	1d7d02e	1d7ce79	01e7c220	src/ui/storage.rs:362:52	load_saves:261	"netplay::receive_save(netplay.as_mut().unwrap(), ""rom"", &mut compressed_romsave);"
+1d7c220	1d7d02e	1d7ce88	01e7c220	src/ui/storage.rs:300:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7ce95	01e7c220	src/ui/storage.rs:305:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7cea2	01e7c220	src/ui/storage.rs:310:34	load_saves:261	netplay.as_mut().unwrap(),
+1d7c220	1d7d02e	1d7ceaf	01e7c220	src/ui/storage.rs:330:49	load_saves:261	"netplay::send_save(netplay.as_mut().unwrap(), ""rom"", &compressed_romsave);"
+1d7d040	1d7d66d	1d7d5f6	01e7d040	src/ui/storage.rs:553:5	write_save:513	tokio::spawn(async move {
+1d7d670	1d7d95b	1d7d91b	01e7d670	src/ui/storage.rs:445:44	writeback_sdcard:415	device.ui.storage.saves.sdcard.data[offset..offset + 512]
+1d7d670	1d7d95b	1d7d932	01e7d670	src/ui/storage.rs:446:40	writeback_sdcard:415	.copy_from_slice(&save_data[i * 512..(i + 1) * 512]);
+1d7d670	1d7d95b	1d7d948	01e7d670	src/ui/storage.rs:444:55	writeback_sdcard:415	let offset = device.cart.sc64.writeback_sector[i] as usize * 512;
+1d7dbe0	1d7ddfe	1d7dd64	01e7dbe0	src/ui/storage.rs:179:31	get_game_crc:176	u32::from_be_bytes(rom[0x10..0x14].try_into().unwrap())
+1d7dbe0	1d7ddfe	1d7dd7e	01e7dbe0	src/ui/storage.rs:183:31	get_game_crc:176	u32::from_be_bytes(rom[0x14..0x18].try_into().unwrap())
+1d7dbe0	1d7ddfe	1d7dd9a	01e7dbe0	src/ui/storage.rs:185:43	get_game_crc:176	"let country_code = format!(""{:02X}"", &rom[0x3E]);"
+1d7e060	1d7e9af	1d7e7d3	01e7e060	src/ui/storage.rs:191:48	get_game_name:190	let header_value = std::str::from_utf8(&rom[0x20..0x34]);
+1d7e060	1d7e9af	1d7e814	01e7e060	src/ui/storage.rs:193:56	get_game_name:190	"let re = regex::Regex::new(r""[^a-zA-Z0-9_ -]"").unwrap();"
+1d7f2a0	1d800a0	1d7fe84	01e7f2a0	src/ui/storage.rs:102:53	get_save_type:101	if let Ok(header_type) = std::str::from_utf8(rom[0x3C..0x3E].try_into().unwrap())
+1d7f2a0	1d800a0	1d7ffda	01e7f2a0	src/ui/storage.rs:114:18	get_save_type:101	"_ => panic!(""Unknown save type: {save_type}""),"
+1d7f2a0	1d800a0	1d8000c	01e7f2a0	src/ui/storage.rs:105:25	get_save_type:101	let save_type = rom[0x3F] >> 4;
+1d800a0	1d800d4	1d800bf	01e800a0	src/device/rsp_interface.rs:375:5	read_regs2:369	device.rsp.regs2[((address & 0xFFFF) >> 2) as usize]
+1d800e0	1d802df	1d802b8	01e800e0	src/device/rsp_interface.rs:249:9	fifo_push:247	"panic!(""RSP DMA already full"")"
+1d800e0	1d802df	1d802ca	01e800e0	src/device/rsp_interface.rs:365:51	write_regs:342	_ => device::memory::masked_write_32(&mut device.rsp.regs[reg as usize], value, mask),
+1d802e0	1d8033e	1d80329	01e802e0	src/device/rsp_interface.rs:390:51	write_regs2:378	_ => device::memory::masked_write_32(&mut device.rsp.regs2[reg as usize], value, mask),
+1d80340	1d80376	1d8035e	01e80340	src/device/rsp_interface.rs:99:23	read_mem_fast:92	device.rsp.mem[masked_address..masked_address + 4]
+1d80790	1d8105a	1d8102f	01e80790	src/device/rsp_interface.rs:168:35	do_dma:148	device.rsp.mem[(offset + (mem_addr & 0xFFF)) as usize
+1d80790	1d8105a	1d81048	01e80790	src/device/rsp_interface.rs:207:31	do_dma:148	device.rsp.mem[(offset + (mem_addr & 0xFFF)) as usize
+1d81170	1d811c8	1d811b0	01e81170	src/device/rsp_interface.rs:123:23	read_mem:105	device.rsp.mem[masked_address..masked_address + 4]
+1d811d0	1d8126b	1d81256	01e811d0	src/device/rsp_interface.rs:338:14	read_regs:303	_ => device.rsp.regs[reg as usize],
+1d81420	1d81528	1d81513	01e81420	src/device/rsp_interface.rs:132:23	write_mem:129	device.rsp.mem[masked_address..masked_address + 4]
+1d81ad0	1d81b04	1d81aef	01e81ad0	src/device/mi.rs:58:5	read_regs:52	device.mi.regs[((address & 0xFFFF) >> 2) as usize]
+1d81b10	1d81b71	1d81b5c	01e81b10	src/device/pi.rs:52:14	read_regs:41	_ => device.pi.regs[reg as usize],
+1d81b80	1d81bc8	1d81bb3	01e81b80	src/device/ri.rs:44:42	write_regs:39	device::memory::masked_write_32(&mut device.ri.regs[reg as usize], value, mask);
+1d81bd0	1d81c47	1d81c32	01e81bd0	src/device/ri.rs:35:14	read_regs:19	_ => device.ri.regs[reg as usize],
+1d81c50	1d81c84	1d81c6f	01e81c50	src/device/si.rs:43:5	read_regs:37	device.si.regs[((address & 0xFFFF) >> 2) as usize]
+1d81c90	1d81d23	1d81d0e	01e81c90	src/device/rdp.rs:77:14	read_regs_dpc:51	_ => device.rdp.regs_dpc[reg as usize],
+1d81d30	1d81d64	1d81d4f	01e81d30	src/device/rdp.rs:146:5	read_regs_dps:140	device.rdp.regs_dps[((address & 0xFFFF) >> 2) as usize]
+1d81d70	1d8206d	1d82058	01e81d70	src/device/rdp.rs:112:51	write_regs_dpc:81	_ => device::memory::masked_write_32(&mut device.rdp.regs_dpc[reg as usize], value, mask),
+1d82070	1d820aa	1d82095	01e82070	src/device/rdp.rs:151:14	write_regs_dps:149	&mut device.rdp.regs_dps[((address & 0xFFFF) >> 2) as usize],
+1d821c0	1d826b7	1d826a2	01e821c0	src/device/cache.rs:46:5	icache_fill:43	device.memory.icache[line_index].valid = true;
+1d826c0	1d827a2	1d8278d	01e826c0	src/device/cache.rs:92:27	dcache_writeback:89	let cache_address = ((device.memory.dcache[line_index].tag
+1d827b0	1d8290e	1d828f9	01e827b0	src/device/cache.rs:30:27	icache_writeback:27	let cache_address = ((device.memory.icache[line_index].tag
+1d82910	1d82958	1d82946	01e82910	src/device/rdram.rs:182:14	write_regs:178	&mut device.rdram.regs[chip_id as usize][reg as usize],
+1d82990	1d82f23	1d82f11	01e82990	src/device/rdram.rs:125:9	write_mem_repeat:123	"panic!(""RDRAM write_mem_repeat called with mask {:#x}"", mask);"
+1d82f30	1d82fc5	1d82fb1	01e82f30	src/device/rdram.rs:68:49	read_mem:56	device::memory::AccessSize::None => unreachable!(),
+1d82fd0	1d83048	1d83033	01e82fd0	src/device/rdram.rs:174:14	read_regs:156	_ => device.rdram.regs[chip_id as usize][reg as usize],
+1d830b0	1d832f1	1d832dc	01e830b0	src/device/memory.rs:123:9	data_write:112	device.memory.memory_map_write[(phys_address >> 16) as usize](
+1d836a0	1d83890	1d8387b	01e836a0	src/device/memory.rs:104:9	data_read:95	device.memory.memory_map_read[(phys_address >> 16) as usize](
+1db6970	1db6a10	1db69fb	01eb6970	src/device/cpu_instructions.rs:65:12	check_absolute_idle_loop:63	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db7410	1db74d3	1db74be	01eb7410	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db74e0	1db75a3	1db758e	01eb74e0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db7650	1db772b	1db7716	01eb7650	src/device/cpu_instructions.rs:65:12	check_absolute_idle_loop:63	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8ae0	1db8ba3	1db8b8e	01eb8ae0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8bb0	1db8c61	1db8c4c	01eb8bb0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8c70	1db8d21	1db8d0c	01eb8c70	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8d30	1db8de1	1db8dcc	01eb8d30	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8df0	1db8ea1	1db8e8c	01eb8df0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db8eb0	1db8f73	1db8f5e	01eb8eb0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db9940	1db99f1	1db99dc	01eb9940	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db9a00	1db9ab1	1db9a9c	01eb9a00	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db9ac0	1db9b71	1db9b5c	01eb9ac0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db9b80	1db9c31	1db9c1c	01eb9b80	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1db9c40	1db9ff0	1db9fde	01eb9c40	src/device/cpu_instructions.rs:742:13	cache:630	"panic!(""unknown cache code {:x}"", rt(opcode))"
+1dba440	1dba520	1dba50b	01eba440	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1dba520	1dba5dd	1dba5c8	01eba520	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1dba6f0	1dba7ad	1dba798	01eba6f0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1dba7b0	1dba86d	1dba858	01eba7b0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1dba9f0	1dbadf5	1dbadc6	01eba9f0	src/device/ai.rs:162:51	write_regs:141	_ => device::memory::masked_write_32(&mut device.ai.regs[reg as usize], value, mask),
+1dba9f0	1dbadf5	1dbaddb	01eba9f0	src/device/ai.rs:53:5	get_dma_duration:49	(length * device.cpu.clock_rate) / (bytes_per_sample * device.ai.freq)
+1dba9f0	1dbadf5	1dbade8	01eba9f0	src/device/ai.rs:157:34	write_regs:141	device.ai.freq = device.vi.clock / (1 + (value & mask)) as u64;
+1dbafe0	1dbb0ab	1dbb096	01ebafe0	src/device/ai.rs:135:14	read_regs:123	_ => device.ai.regs[reg as usize],
+1dbb0b0	1dbb3bc	1dbb3a7	01ebb0b0	src/device/pi.rs:167:51	write_regs:138	_ => device::memory::masked_write_32(&mut device.pi.regs[reg as usize], value, mask),
+1dbc220	1dbc71f	1dbc70a	01ebc220	src/device/si.rs:102:51	write_regs:92	_ => device::memory::masked_write_32(&mut device.si.regs[reg as usize], value, mask),
+1dbc720	1dbcae9	1dbcad7	01ebc720	src/device/si.rs:132:10	dma_event:127	".expect(""SI event without a transfer"")"
+1dbd210	1dbd5b6	1dbd58f	01ebd210	src/device/events.rs:79:5	trigger_event:77	device.cpu.events[next_event_name].enabled = false;
+1dbd210	1dbd5b6	1dbd5a1	01ebd210	src/device/cpu.rs:278:26	run:261	let opcode = device.memory.memory_map_read[(device.cpu.pc_phys >> 16) as usize](
+1dbf350	1dbf443	1dbf431	01ebf350	src/device/cop1.rs:259:13	get_control_registers_fpu:254	"panic!(""unknown FCR register"")"
+1dbf450	1dbf659	1dbf647	01ebf450	src/device/cop1.rs:288:13	set_control_registers_fpu:264	"panic!(""unknown FCR register"")"
+1dc0130	1dc014a	1dc0138	01ec0130	src/device/events.rs:108:5	dummy_event:107	"panic!(""dummy event"")"
+1dc2110	1dc25af	1dc2585	01ec2110	src/device/cart/sram.rs:304:47	flashram_command:284	device.ui.storage.saves.flash.data[base..base + FLASHRAM_PAGE_SIZE]
+1dc2110	1dc25af	1dc259f	01ec2110	src/device/cart/sram.rs:296:25	flashram_command:284	data[base..base + FLASHRAM_SECTOR_SIZE].fill(0xff)
+1e164a0	1e16aa0	1e16899	01f164a0	src/ui/gui.rs:467:42	controller_window:241	.unwrap();
+1e164a0	1e16aa0	1e16977	01f164a0	src/ui/gui.rs:238:6	clear_gb_paths:229	.unwrap();
+1e164a0	1e16aa0	1e16990	01f164a0	src/ui/gui.rs:450:42	controller_window:241	tokio::spawn(async move {
+1e164a0	1e16aa0	1e1699d	01f164a0	src/ui/gui.rs:450:42	controller_window:241	tokio::spawn(async move {
+1e164a0	1e16aa0	1e169aa	01f164a0	src/ui/gui.rs:817:71	select_gb_ram:817	pub async fn select_gb_ram(player: i32) -> Option<std::path::PathBuf> {
+1e164a0	1e16aa0	1e169b9	01f164a0	src/ui/gui.rs:817:71	select_gb_ram:817	pub async fn select_gb_ram(player: i32) -> Option<std::path::PathBuf> {
+1e16aa0	1e17362	1e16e7c	01f16aa0	src/ui/gui.rs:405:51	controller_window:241	let exe = std::env::current_exe().unwrap();
+1e16aa0	1e17362	1e1716e	01f16aa0	src/ui/gui.rs:432:22	controller_window:241	.unwrap();
+1e16aa0	1e17362	1e17187	01f16aa0	src/ui/gui.rs:404:26	controller_window:241	tokio::spawn(async move {
+1e16aa0	1e17362	1e17194	01f16aa0	src/ui/gui.rs:404:26	controller_window:241	tokio::spawn(async move {
+1e16aa0	1e17362	1e171a1	01f16aa0	src/ui/gui.rs:408:22	controller_window:241	.unwrap()
+1e17370	1e17901	1e1772a	01f17370	src/ui/gui.rs:473:26	controller_window:241	.unwrap();
+1e17370	1e17901	1e177f1	01f17370	src/ui/gui.rs:238:6	clear_gb_paths:229	.unwrap();
+1e17370	1e17901	1e1780a	01f17370	src/ui/gui.rs:443:26	controller_window:241	tokio::spawn(async move {
+1e17370	1e17901	1e17817	01f17370	src/ui/gui.rs:443:26	controller_window:241	tokio::spawn(async move {
+1e17370	1e17901	1e17824	01f17370	src/ui/gui.rs:802:71	select_gb_rom:802	pub async fn select_gb_rom(player: i32) -> Option<std::path::PathBuf> {
+1e17370	1e17901	1e17833	01f17370	src/ui/gui.rs:802:71	select_gb_rom:802	pub async fn select_gb_rom(player: i32) -> Option<std::path::PathBuf> {
+1e17910	1e18031	1e17989	01f17910	src/ui/usb.rs:40:35	handle_connection:29	let mut reader = tokio::spawn(async move {
+1e17910	1e18031	1e17996	01f17910	src/ui/usb.rs:40:35	handle_connection:29	let mut reader = tokio::spawn(async move {
+1e17910	1e18031	1e17f11	01f17910	src/ui/usb.rs:47:66	handle_connection:29	usb_buffer.extend_from_slice(&incoming_buffer[0..n]);
+1e18040	1e18815	1e183ee	01f18040	src/ui/cheats.rs:116:6	clear_cheats:107	.unwrap();
+1e18040	1e18815	1e1847c	01f18040	src/ui/cheats.rs:75:18	cheats_window:6	.unwrap();
+1e18040	1e18815	1e18630	01f18040	src/ui/cheats.rs:24:18	cheats_window:6	.unwrap();
+1e18040	1e18815	1e18662	01f18040	src/ui/cheats.rs:26:86	cheats_window:6	"serde_json::from_slice(include_bytes!(""../../data/cheats.json"")).unwrap();"
+1e18040	1e18815	1e1868c	01f18040	src/ui/cheats.rs:116:6	clear_cheats:107	.unwrap();
+1e18040	1e18815	1e186b4	01f18040	src/ui/cheats.rs:66:22	cheats_window:6	.unwrap();
+1e18040	1e18815	1e186da	01f18040	src/ui/cheats.rs:15:22	cheats_window:6	tokio::spawn(async move {
+1e18040	1e18815	1e186e7	01f18040	src/ui/cheats.rs:15:22	cheats_window:6	tokio::spawn(async move {
+1e1e090	1e1e27b	1e1e1bd	01f1e090	src/ui/retroachievements.rs:114:18	set_current_user_message:110	rx.await.unwrap();
+1e1e090	1e1e27b	1e1e1e8	01f1e090	src/ui/retroachievements.rs:126:14	set_current_user_message:110	.unwrap();
+1e1e090	1e1e27b	1e1e201	01f1e090	src/ui/retroachievements.rs:113:18	set_current_user_message:110	tokio::spawn(async move {
+1e1e090	1e1e27b	1e1e20e	01f1e090	src/ui/retroachievements.rs:113:18	set_current_user_message:110	tokio::spawn(async move {
+1e1e280	1e1f5a9	1e1f16d	01f1e280	src/ui/gui.rs:776:23	load_no_intro:735	"Err(e) => panic!(""Error at position {}: {:?}"", reader.error_position(), e),"
+1e1e280	1e1f5a9	1e1f1af	01f1e280	src/ui/gui.rs:568:18	app_window:562	tokio::spawn(async move {
+1e1e280	1e1f5a9	1e1f1bc	01f1e280	src/ui/gui.rs:568:18	app_window:562	tokio::spawn(async move {
+1e1e280	1e1f5a9	1e1f1c9	01f1e280	src/ui/gui.rs:737:3	load_no_intro:735	) {
+1e1e280	1e1f5a9	1e1f1d8	01f1e280	src/ui/gui.rs:737:3	load_no_intro:735	) {
+1e1f5b0	1e1fcb4	1e1fba6	01f1f5b0	src/ui/gui.rs:783:85	select_rom:783	pub async fn select_rom(rom_dir: slint::SharedString) -> Option<std::path::PathBuf> {
+1e1f5b0	1e1fcb4	1e1fbb3	01f1f5b0	src/ui/gui.rs:783:85	select_rom:783	pub async fn select_rom(rom_dir: slint::SharedString) -> Option<std::path::PathBuf> {
+1e1fcc0	1e20305	1e201ff	01f1fcc0	src/ui/gui.rs:726:13	get_nointro_name:723	) -> String {
+1e1fcc0	1e20305	1e2020c	01f1fcc0	src/ui/gui.rs:726:13	get_nointro_name:723	) -> String {
+1e20310	1e20d09	1e20681	01f20310	src/ui/gui.rs:39:72	check_latest_version:29	Ok(data) => match semver::Version::parse(&data.tag_name[1..]) {
+1e20310	1e20d09	1e20a27	01f20310	src/ui/gui.rs:51:85	check_latest_version:29	"let current_version = semver::Version::parse(env!(""CARGO_PKG_VERSION"")).unwrap();"
+1e20310	1e20d09	1e20a59	01f20310	src/ui/gui.rs:48:71	check_latest_version:29	"semver::Version::parse(env!(""CARGO_PKG_VERSION"")).unwrap()"
+1e20310	1e20d09	1e20b29	01f20310	src/ui/gui.rs:54:22	check_latest_version:29	.unwrap();
+1e20310	1e20d09	1e20b59	01f20310	src/ui/gui.rs:43:75	check_latest_version:29	"semver::Version::parse(env!(""CARGO_PKG_VERSION"")).unwrap()"
+1e20310	1e20d09	1e20b70	01f20310	src/ui/gui.rs:33:18	check_latest_version:29	tokio::spawn(async move {
+1e20310	1e20d09	1e20b7d	01f20310	src/ui/gui.rs:33:18	check_latest_version:29	tokio::spawn(async move {
+1e20d10	1e220eb	1e21b34	01f20d10	src/ui/gui.rs:631:14	run_rom:619	.unwrap();
+1e20d10	1e220eb	1e21b71	01f20d10	src/ui/gui.rs:634:14	run_rom:619	.unwrap()
+1e20d10	1e220eb	1e21bae	01f20d10	src/ui/gui.rs:641:37	run_rom:619	std::env::current_exe().unwrap()
+1e20d10	1e220eb	1e21be3	01f20d10	src/ui/gui.rs:673:14	run_rom:619	.unwrap()
+1e20d10	1e220eb	1e21c17	01f20d10	src/ui/gui.rs:691:10	run_rom:619	.unwrap();
+1e20d10	1e220eb	1e21c36	01f20d10	src/ui/gui.rs:670:37	run_rom:619	.arg(file_path.to_str().unwrap())
+1e20d10	1e220eb	1e21c75	01f20d10	src/ui/gui.rs:653:68	run_rom:619	serde_json::to_writer_pretty(f, &game_settings.cheats).unwrap();
+1e20d10	1e220eb	1e21c94	01f20d10	src/ui/gui.rs:665:38	run_rom:619	cheats_path.to_str().unwrap(),
+1e20d10	1e220eb	1e21ca6	01f20d10	src/ui/gui.rs:629:18	run_rom:619	tokio::spawn(async move {
+1e20d10	1e220eb	1e21cb3	01f20d10	src/ui/gui.rs:629:18	run_rom:619	tokio::spawn(async move {
+1e20d10	1e220eb	1e21cc0	01f20d10	src/ui/gui.rs:636:14	run_rom:619	.unwrap()
+1e20d10	1e220eb	1e21d22	01f20d10	src/ui/gui.rs:652:57	run_rom:619	let f = std::fs::File::create(&cheats_path).unwrap();
+1e220f0	1e22288	1e221b6	01f220f0	src/ui/gui.rs:629:5	run_rom:619	tokio::spawn(async move {
+1e220f0	1e22288	1e2222c	01f220f0	src/ui/gui.rs:839:18	open_rom:832	tokio::spawn(async move {
+1e220f0	1e22288	1e22239	01f220f0	src/ui/gui.rs:839:18	open_rom:832	tokio::spawn(async move {
+1e22290	1e23b6b	1e22786	01f22290	src/ui/usb.rs:120:31	init:104	let handle = tokio::spawn(async move {
+1e22290	1e23b6b	1e22793	01f22290	src/ui/usb.rs:120:31	init:104	let handle = tokio::spawn(async move {
+1e22290	1e23b6b	1e227c4	01f22290	src/ui/usb.rs:35:3	handle_connection:29	) {
+1e22290	1e23b6b	1e227d6	01f22290	src/ui/usb.rs:35:3	handle_connection:29	) {
+1e22290	1e23b6b	1e233fc	01f22290	src/ui/usb.rs:123:17	init:104	tokio::select! {
+1e22290	1e23b6b	1e2370f	01f22290	src/ui/usb.rs:40:22	handle_connection:29	let mut reader = tokio::spawn(async move {
+1e22290	1e23b6b	1e237d2	01f22290	src/ui/usb.rs:75:9	handle_connection:29	tokio::select! {
+1e23b70	1e23f0d	1e23bd6	01f23b70	src/ui/usb.rs:159:16	close:150	if tokio::time::timeout(std::time::Duration::from_secs(1), &mut handle)
+1e23b70	1e23f0d	1e23e30	01f23b70	src/ui/usb.rs:159:16	close:150	if tokio::time::timeout(std::time::Duration::from_secs(1), &mut handle)
+1e23b70	1e23f0d	1e23e5f	01f23b70	src/ui/usb.rs:158:28	close:150	tokio::task::spawn(async move {
+1e23b70	1e23f0d	1e23e6c	01f23b70	src/ui/usb.rs:158:28	close:150	tokio::task::spawn(async move {
+1e23f10	1e24169	1e23f3c	01f23f10	src/ui/video.rs:151:18	fps_counter:148	tokio::spawn(async move {
+1e23f10	1e24169	1e23f49	01f23f10	src/ui/video.rs:151:18	fps_counter:148	tokio::spawn(async move {
+1e23f10	1e24169	1e23fe5	01f23f10	src/ui/video.rs:170:13	fps_counter:148	tokio::time::sleep(std::time::Duration::from_secs(1)).await;
+1e24170	1e24cbe	1e243fc	01f24170	src/ui/netplay.rs:119:18	select_rom:68	.unwrap();
+1e24170	1e24cbe	1e24a31	01f24170	src/ui/netplay.rs:104:18	select_rom:68	.unwrap();
+1e24170	1e24cbe	1e24a4d	01f24170	src/ui/netplay.rs:74:18	select_rom:68	tokio::spawn(async move {
+1e24170	1e24cbe	1e24a5a	01f24170	src/ui/netplay.rs:74:18	select_rom:68	tokio::spawn(async move {
+1e24170	1e24cbe	1e24a67	01f24170	src/device/cart/rom.rs:150:12	is_system_pal:147	if rom_contents[0x3E] == i {
+1e24170	1e24cbe	1e24a81	01f24170	src/ui/netplay.rs:89:50	select_rom:68	game_name = file.file_name().unwrap().to_string_lossy().to_string();
+1e24170	1e24cbe	1e24ad0	01f24170	src/ui/netplay.rs:86:72	select_rom:68	parsed_cheats = serde_json::to_string(game_cheats).unwrap();
+1e24cc0	1e24e54	1e24ddd	01f24cc0	src/ui/netplay.rs:622:18	update_ping:603	tokio::spawn(async move {
+1e24cc0	1e24e54	1e24dea	01f24cc0	src/ui/netplay.rs:622:18	update_ping:603	tokio::spawn(async move {
+1e24e60	1e257f9	1e24ed7	01f24e60	src/ui/netplay.rs:672:18	update_ping:603	tokio::spawn(async move {
+1e24e60	1e257f9	1e24ee4	01f24e60	src/ui/netplay.rs:672:18	update_ping:603	tokio::spawn(async move {
+1e24e60	1e257f9	1e251f4	01f24e60	src/ui/netplay.rs:731:42	update_ping:603	.unwrap();
+1e24e60	1e257f9	1e25533	01f24e60	src/ui/netplay.rs:705:38	update_ping:603	.unwrap()
+1e24e60	1e257f9	1e255a3	01f24e60	src/ui/netplay.rs:675:13	update_ping:603	tokio::select! {
+1e24e60	1e257f9	1e255c1	01f24e60	src/ui/netplay.rs:675:13	update_ping:603	tokio::select! {
+1e24e60	1e257f9	1e255eb	01f24e60	src/ui/netplay.rs:699:79	update_ping:603	let data = postcard::to_stdvec(&pong_message).unwrap();
+1e24e60	1e257f9	1e2561b	01f24e60	src/ui/netplay.rs:682:29	update_ping:603	"panic!(""close_ping_rx lagged"");"
+1e25800	1e26152	1e25856	01f25800	src/ui/netplay.rs:632:18	update_ping:603	tokio::spawn(async move {
+1e25800	1e26152	1e25863	01f25800	src/ui/netplay.rs:632:18	update_ping:603	tokio::spawn(async move {
+1e25800	1e26152	1e259fe	01f25800	src/ui/netplay.rs:640:18	update_ping:603	.unwrap();
+1e25800	1e26152	1e25b5a	01f25800	src/ui/netplay.rs:654:13	update_ping:603	tokio::select! {
+1e25800	1e26152	1e25b78	01f25800	src/ui/netplay.rs:661:29	update_ping:603	"panic!(""close_ping_rx lagged"");"
+1e25800	1e26152	1e25f1d	01f25800	src/ui/netplay.rs:668:21	update_ping:603	_ = tokio::time::sleep(std::time::Duration::from_secs(1)) => {}
+1e25800	1e26152	1e2603a	01f25800	src/ui/netplay.rs:644:22	update_ping:603	.unwrap()
+1e25800	1e26152	1e26099	01f25800	src/ui/netplay.rs:651:63	update_ping:603	let data = postcard::to_stdvec(&ping_message).unwrap();
+1e26160	1e272bd	1e2684a	01f26160	src/ui/netplay.rs:489:15	create_session:438	match tokio::time::timeout(
+1e26160	1e272bd	1e26ab7	01f26160	src/ui/netplay.rs:540:26	create_session:438	.unwrap();
+1e26160	1e272bd	1e26e15	01f26160	src/ui/netplay.rs:489:15	create_session:438	match tokio::time::timeout(
+1e26160	1e272bd	1e26e41	01f26160	src/ui/netplay.rs:565:22	create_session:438	.unwrap();
+1e26160	1e272bd	1e26e90	01f26160	src/ui/netplay.rs:549:26	create_session:438	.unwrap();
+1e26160	1e272bd	1e26eaf	01f26160	src/ui/netplay.rs:452:18	create_session:438	tokio::spawn(async move {
+1e26160	1e272bd	1e26ebc	01f26160	src/ui/netplay.rs:452:18	create_session:438	tokio::spawn(async move {
+1e26160	1e272bd	1e26f64	01f26160	src/ui/netplay.rs:554:17	create_session:438	"panic!(""netplay_read_receiver error: {err}"");"
+1e272c0	1e2c256	1e2744b	01f272c0	src/ui/netplay.rs:338:28	manage_websocket:305	let result = match tokio::time::timeout(
+1e272c0	1e2c256	1e284b2	01f272c0	src/ui/netplay.rs:338:28	manage_websocket:305	let result = match tokio::time::timeout(
+1e272c0	1e2c256	1e284f3	01f272c0	src/ui/netplay.rs:337:23	manage_websocket:305	lobby_tasks.spawn(async move {
+1e272c0	1e2c256	1e28500	01f272c0	src/ui/netplay.rs:337:23	manage_websocket:305	lobby_tasks.spawn(async move {
+1e272c0	1e2c256	1e28574	01f272c0	src/ui/netplay.rs:344:36	manage_websocket:305	Ok(Ok((socket, _))) => async {
+1e272c0	1e2c256	1e28586	01f272c0	src/ui/netplay.rs:344:36	manage_websocket:305	Ok(Ok((socket, _))) => async {
+1e272c0	1e2c256	1e2910b	01f272c0	src/ui/netplay.rs:356:29	manage_websocket:305	tokio::time::timeout(
+1e272c0	1e2c256	1e29443	01f272c0	src/ui/netplay.rs:366:37	manage_websocket:305	tokio::time::timeout(
+1e272c0	1e2c256	1e298d6	01f272c0	src/ui/netplay.rs:373:45	manage_websocket:305	let _ = tokio::time::timeout(
+1e272c0	1e2c256	1e29f1a	01f272c0	src/ui/netplay.rs:356:29	manage_websocket:305	tokio::time::timeout(
+1e272c0	1e2c256	1e29f38	01f272c0	src/ui/netplay.rs:366:37	manage_websocket:305	tokio::time::timeout(
+1e272c0	1e2c256	1e29ffd	01f272c0	src/ui/netplay.rs:354:21	manage_websocket:305	tokio::select! {
+1e2c260	1e2d8aa	1e2c2a0	01f2c260	src/ui/netplay.rs:936:18	setup_join_window:912	tokio::spawn(async move {
+1e2c260	1e2d8aa	1e2c2ad	01f2c260	src/ui/netplay.rs:936:18	setup_join_window:912	tokio::spawn(async move {
+1e2c260	1e2d8aa	1e2c5c2	01f2c260	src/ui/netplay.rs:1058:22	setup_join_window:912	.unwrap();
+1e2c260	1e2d8aa	1e2d348	01f2c260	src/ui/netplay.rs:998:84	setup_join_window:912	slint::SharedString::from(remote_session.game_name.unwrap()),
+1e2c260	1e2d8aa	1e2d36f	01f2c260	src/ui/netplay.rs:1044:26	setup_join_window:912	.unwrap();
+1e2c260	1e2d8aa	1e2d3a0	01f2c260	src/ui/netplay.rs:1036:26	setup_join_window:912	.unwrap();
+1e2c260	1e2d8aa	1e2d3ec	01f2c260	src/ui/netplay.rs:985:26	setup_join_window:912	.unwrap();
+1e2d8b0	1e2e517	1e2d8f7	01f2d8b0	src/ui/netplay.rs:796:18	setup_wait_window:762	tokio::spawn(async move {
+1e2d8b0	1e2e517	1e2d904	01f2d8b0	src/ui/netplay.rs:796:18	setup_wait_window:762	tokio::spawn(async move {
+1e2d8b0	1e2e517	1e2dbb7	01f2d8b0	src/ui/netplay.rs:835:30	setup_wait_window:762	.unwrap();
+1e2d8b0	1e2e517	1e2debb	01f2d8b0	src/ui/netplay.rs:826:30	setup_wait_window:762	.unwrap();
+1e2d8b0	1e2e517	1e2e275	01f2d8b0	src/ui/netplay.rs:886:34	setup_wait_window:762	.unwrap();
+1e2d8b0	1e2e517	1e2e2a9	01f2d8b0	src/ui/netplay.rs:876:34	setup_wait_window:762	.unwrap();
+1e2d8b0	1e2e517	1e2e2cc	01f2d8b0	src/ui/netplay.rs:897:21	setup_wait_window:762	"panic!(""netplay_read_receiver lagged"");"
+1e2e520	1e2eda3	1e2eadb	01f2e520	src/ui/netplay.rs:754:14	update_ice_config:745	.unwrap();
+1e2e520	1e2eda3	1e2eb41	01f2e520	src/ui/netplay.rs:751:56	update_ice_config:745	serde_json::to_vec(&ice_server_config).unwrap(),
+1e2e520	1e2eda3	1e2eb5d	01f2e520	src/ui/netplay.rs:746:18	update_ice_config:745	tokio::spawn(async move {
+1e2e520	1e2eda3	1e2eb6a	01f2e520	src/ui/netplay.rs:746:18	update_ice_config:745	tokio::spawn(async move {
+1e2edb0	1e2effc	1e2ef63	01f2edb0	src/ui/storage.rs:553:18	write_save:513	tokio::spawn(async move {
+1e2edb0	1e2effc	1e2ef70	01f2edb0	src/ui/storage.rs:553:18	write_save:513	tokio::spawn(async move {
+1e2f2a0	1e2f77d	1e2f698	01f2f2a0	src/ui/gui.rs:458:65	controller_window:241	gb_rom.to_str().unwrap().into(),
+1e2f2a0	1e2f77d	1e2f6a1	01f2f2a0	src/ui/gui.rs:462:65	controller_window:241	gb_ram.to_str().unwrap().into(),
+1e2f9c0	1e2feba	1e2fdef	01f2f9c0	src/ui/gui.rs:450:29	controller_window:241	tokio::spawn(async move {
+1e32140	1e337d4	1e332e9	01f32140	src/ui/gui.rs:292:43	controller_window:241	current_selected_paths[i] = handle
+1e33fb0	1e3430d	1e3427d	01f33fb0	src/ui/gui.rs:683:55	run_rom:619	if let Some(rom_dir) = file_path.parent().unwrap().to_str() {
+1e34cb0	1e35484	1e35295	01f34cb0	src/ui/netplay.rs:102:63	select_rom:68	handle.set_netplay_rom_path(file.to_str().unwrap().into());
+1e35cd0	1e36aeb	1e364b3	01f35cd0	src/ui/netplay.rs:531:66	create_session:438	overclock: overclock.parse().unwrap(),
+1e35cd0	1e36aeb	1e3650e	01f35cd0	src/ui/netplay.rs:532:90	create_session:438	disable_expansion_pak: disable_expansion_pak.parse().unwrap(),
+1e35cd0	1e36aeb	1e3676e	01f35cd0	src/ui/netplay.rs:506:34	create_session:438	.unwrap()
+1e35cd0	1e36aeb	1e36785	01f35cd0	src/ui/netplay.rs:525:65	create_session:438	session.server_address.as_ref().unwrap().clone(),
+1e35cd0	1e36aeb	1e3679c	01f35cd0	src/ui/netplay.rs:528:60	create_session:438	session.game_name.as_ref().unwrap().into(),
+1e35cd0	1e36aeb	1e367fe	01f35cd0	src/ui/netplay.rs:533:74	create_session:438	cheats: serde_json::from_str(cheats).unwrap(),
+1e35cd0	1e36aeb	1e3681a	01f35cd0	src/ui/netplay.rs:500:90	create_session:438	let (session_name, session) = message.sessions.iter().next().unwrap();
+1e35cd0	1e36aeb	1e3685b	01f35cd0	src/ui/netplay.rs:531:66	create_session:438	overclock: overclock.parse().unwrap(),
+1e35cd0	1e36aeb	1e36864	01f35cd0	src/ui/netplay.rs:532:90	create_session:438	disable_expansion_pak: disable_expansion_pak.parse().unwrap(),
+1e37090	1e3800a	1e37cb9	01f37090	src/ui/netplay.rs:936:5	setup_join_window:912	tokio::spawn(async move {
+1e38320	1e39167	1e38ac5	01f38320	src/ui/netplay.rs:976:66	setup_join_window:912	overclock: overclock.parse().unwrap(),
+1e38320	1e39167	1e38b25	01f38320	src/ui/netplay.rs:977:90	setup_join_window:912	disable_expansion_pak: disable_expansion_pak.parse().unwrap(),
+1e38320	1e39167	1e38dca	01f38320	src/ui/netplay.rs:951:34	setup_join_window:912	.unwrap()
+1e38320	1e39167	1e38ddc	01f38320	src/ui/netplay.rs:970:65	setup_join_window:912	session.server_address.as_ref().unwrap().clone(),
+1e38320	1e39167	1e38dee	01f38320	src/ui/netplay.rs:973:60	setup_join_window:912	session.game_name.as_ref().unwrap().into(),
+1e38320	1e39167	1e38e4b	01f38320	src/ui/netplay.rs:978:74	setup_join_window:912	cheats: serde_json::from_str(cheats).unwrap(),
+1e38320	1e39167	1e38e67	01f38320	src/ui/netplay.rs:945:90	setup_join_window:912	let (session_name, session) = message.sessions.iter().next().unwrap();
+1e38320	1e39167	1e38ea3	01f38320	src/ui/netplay.rs:976:66	setup_join_window:912	overclock: overclock.parse().unwrap(),
+1e38320	1e39167	1e38eac	01f38320	src/ui/netplay.rs:977:90	setup_join_window:912	disable_expansion_pak: disable_expansion_pak.parse().unwrap(),
+1e39c70	1e3a096	1e39f70	01f39c70	src/ui/netplay.rs:832:86	setup_wait_window:762	"chat_text.push_str(&format!(""{}\n"", response.message.unwrap()));"
+1e3a0a0	1e3a940	1e3a53a	01f3a0a0	src/ui/gui.rs:629:5	run_rom:619	tokio::spawn(async move {
+1e3a0a0	1e3a940	1e3a752	01f3a0a0	src/ui/netplay.rs:850:61	setup_wait_window:762	session.input_delay.unwrap()
+1e3a0a0	1e3a940	1e3a75b	01f3a0a0	src/ui/netplay.rs:855:42	setup_wait_window:762	.unwrap();
+1e3a0a0	1e3a940	1e3a776	01f3a0a0	src/ui/netplay.rs:842:85	setup_wait_window:762	let session = response.sessions.values().next().unwrap();
+1e3abc0	1e3b1f3	1e3b05b	01f3abc0	src/ui/netplay.rs:815:79	setup_wait_window:762	handle.set_netplay_motd(session.motd.as_ref().unwrap().into());
+1e3abc0	1e3b1f3	1e3b102	01f3abc0	src/ui/netplay.rs:812:79	setup_wait_window:762	let session = response.sessions.iter().next().unwrap().1;
+1e3b200	1e3b60f	1e3b46d	01f3b200	src/ui/gui.rs:629:5	run_rom:619	tokio::spawn(async move {
+1e4ca20	1e4cc66	1e4cbfc	01f4ca20	src/ui/netplay.rs:74:5	select_rom:68	tokio::spawn(async move {
+1e4d130	1e4d4e2	1e4d478	01f4d130	src/ui/netplay.rs:452:5	create_session:438	tokio::spawn(async move {
+1e4d4f0	1e4e412	1e4d546	01f4d4f0	src/ui/netplay.rs:1077:9	netplay_window:1068	) = tokio::sync::broadcast::channel(5);
+1e4d4f0	1e4e412	1e4d577	01f4d4f0	src/ui/netplay.rs:1082:9	netplay_window:1068	) = tokio::sync::broadcast::channel(5);
+1e4d4f0	1e4e412	1e4d5a8	01f4d4f0	src/ui/netplay.rs:1087:9	netplay_window:1068	) = tokio::sync::broadcast::channel(5);
+1e4e690	1e4f80a	1e4ea78	01f4e690	src/ui/netplay.rs:315:10	manage_websocket:305	.unwrap();
+1e4e690	1e4f80a	1e4eab7	01f4e690	src/ui/netplay.rs:320:10	manage_websocket:305	.unwrap()
+1e4e690	1e4f80a	1e4f430	01f4e690	src/ui/netplay.rs:335:46	manage_websocket:305	let mut lobby_tasks = lobby_tasks.lock().unwrap();
+1e4e690	1e4f80a	1e4f560	01f4e690	src/ui/netplay.rs:337:17	manage_websocket:305	lobby_tasks.spawn(async move {
+1e4e690	1e4f80a	1e4f59e	01f4e690	src/ui/netplay.rs:331:66	manage_websocket:305	".insert(""Authorization"", format!(""{hash}_{now}"").parse().unwrap());"
+1e4fb20	1e51b1a	1e5119e	01f4fb20	src/ui/netplay.rs:627:42	update_ping:603	let channel = socket.take_channel(0).unwrap();
+1e4fb20	1e51b1a	1e5131c	01f4fb20	src/ui/netplay.rs:622:5	update_ping:603	tokio::spawn(async move {
+1e4fb20	1e51b1a	1e5137e	01f4fb20	src/ui/netplay.rs:632:5	update_ping:603	tokio::spawn(async move {
+1e4fb20	1e51b1a	1e513d5	01f4fb20	src/ui/netplay.rs:672:5	update_ping:603	tokio::spawn(async move {
+1e4fb20	1e51b1a	1e5143a	01f4fb20	src/ui/netplay.rs:796:5	setup_wait_window:762	tokio::spawn(async move {
+1e4fb20	1e51b1a	1e514ae	01f4fb20	src/ui/netplay.rs:746:5	update_ice_config:745	tokio::spawn(async move {
+1e51b20	1e51fbb	1e51f99	01f51b20	src/device/vi.rs:173:53	write_regs:149	let _ = device.ui.video.fps_tx.as_ref().unwrap().send(true);
+1e51b20	1e51fbb	1e51fa6	01f51b20	src/device/vi.rs:156:15	write_regs:149	let old = device.vi.regs[reg];
+1e52110	1e5392f	1e534a0	01f52110	src/device/vi.rs:217:33	update_screen:180	device.netplay.as_mut().unwrap().inputs = netplay::process_requests(device);
+1e52110	1e5392f	1e5367d	01f52110	src/ui/video.rs:311:57	onscreen_message:309	let c_message = std::ffi::CString::new(message).unwrap();
+1e52110	1e5392f	1e53696	01f52110	src/device/vi.rs:208:49	update_screen:180	let _ = device.ui.video.vis_tx.as_ref().unwrap().send(true);
+1e52110	1e5392f	1e536aa	01f52110	src/device/vi.rs:310:28	speed_limiter:277	let mut next = deadline + interval;
+1e52110	1e5392f	1e536f8	01f52110	src/device/vi.rs:295:63	speed_limiter:277	device.ui.speed_limiter.next_pace_deadline = Some(now + interval);
+1e53930	1e53b49	1e53b3c	01f53930	src/device/vi.rs:74:9	schedule_field:57	vi.half_lines * h_total * device.cpu.clock_rate / (2 * vi.clock)
+1e53c50	1e53d2a	1e53d08	01f53c50	src/device/vi.rs:143:9	read_regs:134	device.vi.regs[reg]
+1e53c50	1e53d2a	1e53d1d	01f53c50	src/device/vi.rs:130:16	current_line:122	let line = elapsed * vi.half_lines / vi.field_cycles;
+1e54360	1e54776	1e546c5	01f54360	src/device/cart/rom.rs:158:47	set_cic:157	let hash = calculate_hash(&device.cart.rom[0x40..0x1000]);
+1e54360	1e54776	1e546ef	01f54360	src/device/cart/rom.rs:150:12	is_system_pal:147	if rom_contents[0x3E] == i {
+1e54360	1e54776	1e54734	01f54360	src/device/cart/rom.rs:139:81	init:130	device.ui.game_id = String::from_utf8(device.cart.rom[0x3B..0x3E].to_vec()).unwrap();
+1e58260	1e58450	1e58318	01f58260	src/ui/gui.rs:606:72	app_window:562	if tokio::time::timeout(std::time::Duration::from_secs(2), async {
+1e58260	1e58450	1e58325	01f58260	src/ui/gui.rs:606:72	app_window:562	if tokio::time::timeout(std::time::Duration::from_secs(2), async {
+1f1fc30	1f1fcc9	1f1fcb4	0201fc30	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1f1fcd0	1f1fd69	1f1fd54	0201fcd0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1f1fed0	1f1ff69	1f1ff54	0201fed0	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1f1ff70	1f20009	1f1fff4	0201ff70	src/device/cpu_instructions.rs:53:12	check_relative_idle_loop:51	&& device.memory.fast_read[(device.cpu.pc_phys >> 16) as usize](
+1f60ac0	1f61585	1f60c58	02060ac0	src/device/cart.rs:220:13	af_rtc_write_block:200	"panic!(""AF-RTC writing block 2 is not implemented !"");"
+1f60ac0	1f61585	1f61121	02060ac0	src/device/cart.rs:211:13	af_rtc_write_block:200	"panic!(""AF-RTC writing block 1 is not implemented !"");"
+1f60ac0	1f61585	1f613be	02060ac0	src/device/cart.rs:165:47	rtc_time:161	"time::UtcOffset::local_offset_at(utc).expect(""could not determine local timezone offset"");"
+1f60ac0	1f61585	1f613e1	02060ac0	src/device/cart.rs:186:13	af_rtc_read_block:180	"panic!(""AF-RTC reading block 1 is not implemented !"");"
+1f60ac0	1f61585	1f613f3	02060ac0	src/device/cart.rs:118:48	process:74	device.ui.storage.saves.eeprom.data[address..address + EEPROM_BLOCK_SIZE]
+1f60ac0	1f61585	1f61403	02060ac0	src/device/cart.rs:107:61	process:74	let block = &device.ui.storage.saves.eeprom.data[address..address + EEPROM_BLOCK_SIZE];
+1f60ac0	1f61585	1f6143e	02060ac0	src/device/cart.rs:163:68	rtc_time:161	let utc = time::OffsetDateTime::from_unix_timestamp(timestamp).unwrap();
+1f60ac0	1f61585	1f6145c	02060ac0	src/device/cart.rs:192:13	af_rtc_read_block:180	"panic!(""AF-RTC read invalid block"");"
+1f60ac0	1f61585	1f61475	02060ac0	src/device/cart.rs:224:13	af_rtc_write_block:200	"panic!(""AF-RTC write invalid block"");"
+1f60ac0	1f61585	1f6155b	02060ac0	src/device/cart.rs:80:11	process:74	match tx[0] {
+1f60ac0	1f61585	1f61573	02060ac0	src/device/cart.rs:166:19	rtc_time:161	let now = utc.to_offset(local_offset);
+1f61eb0	1f62064	1f62040	02061eb0	src/device/rsp_cpu.rs:177:17	run:128	unreachable!() // VR4300-only states
+1f61eb0	1f62064	1f62052	02061eb0	src/device/rsp_cpu.rs:135:27	run:128	let instruction = device.rsp.cpu.instructions
+1f62070	1f623e3	1f6235e	02062070	src/device/controller/gbcart.rs:511:34	read:492	"CartType::Unsupported => panic!(""Unsupported cart type""),"
+1f62070	1f623e3	1f6238d	02062070	src/device/controller/gbcart.rs:428:9	read_mbc3:396	"panic!(""Unsupported read address {address:x}"");"
+1f62070	1f623e3	1f6239f	02062070	src/device/controller/transferpak.rs:34:20	read:28	let pak = &mut device.transferpaks[channel];
+1f62070	1f623e3	1f623d1	02062070	src/device/controller/gbcart.rs:488:9	read_mbc5:463	"panic!(""Unsupported read address {address:x}"");"
+1f623f0	1f6483e	1f62754	020623f0	src/device/controller/transferpak.rs:88:30	write:85	let value = *data.last().unwrap();
+1f623f0	1f6483e	1f64795	020623f0	src/device/controller/gbcart.rs:532:34	write:515	"CartType::Unsupported => panic!(""Unsupported cart type""),"
+1f623f0	1f6483e	1f647a7	020623f0	src/device/controller/transferpak.rs:86:20	write:85	let pak = &mut device.transferpaks[channel];
+1f623f0	1f6483e	1f647df	020623f0	src/device/controller/gbcart.rs:392:9	write_mbc3:356	"panic!(""Unsupported write address {address:x}"");"
+1f623f0	1f6483e	1f64817	020623f0	src/device/controller/gbcart.rs:459:9	write_mbc5:432	"panic!(""Unsupported write address {address:x}"");"
+1f623f0	1f6483e	1f6482c	020623f0	src/device/controller/gbcart.rs:389:13	write_mbc3:356	cart.rtc_regs[cart.ram_bank as usize - 0x8] = value;
+1f96850	1f979d6	1f96e59	02096850	src/device/controller/vru.rs:96:23	process:71	while device.vru.word_buffer[offset] == 0 && offset < 40 {
+1f96850	1f979d6	1f97057	02096850	src/device/controller/vru.rs:109:31	process:71	while device.vru.word_buffer[offset + length as usize] != 0 {
+1f96850	1f979d6	1f975b7	02096850	src/device/controller/vru.rs:137:29	process:71	"panic!(""Unknown VRU word {data}"");"
+1f96850	1f979d6	1f975f5	02096850	src/device/controller/vru.rs:141:21	process:71	"panic!(""Unknown command in JCMD_VRU_READ_STATUS."");"
+1f96850	1f979d6	1f977b3	02096850	src/device/controller/vru.rs:119:29	process:71	"panic!(""Failed to decode Japanese word {data:X?}"");"
+1f96850	1f979d6	1f9783c	02096850	src/device/controller/vru.rs:77:11	process:71	match tx[0] {
+1f96850	1f979d6	1f97857	02096850	src/device/controller/vru.rs:130:33	process:71	device.vru.word_buffer[offset + i as usize]
+1f96850	1f979d6	1f97884	02096850	src/device/controller/vru.rs:43:23	reset_vru:41	if device.cart.rom[0x3E] == /* Japan */ 0x4A || device.cart.rom[0x3E] == /* Demo */ 0x00 {
+1f96850	1f979d6	1f978a0	02096850	src/device/controller/vru.rs:104:39	process:71	if device.cart.rom[0x3E] == /* Japan */ 0x4A
+1f96850	1f979d6	1f97955	02096850	src/device/controller/vru.rs:103:38	process:71	let mut length = device.vru.word_buffer[offset];
+1f97b10	1f9823c	1f97be3	02097b10	src/device/controller/gbcart.rs:101:30	init:89	gb_cart.ram = ram[..ram.len() - 48].to_vec();
+1f97b10	1f9823c	1f98103	02097b10	src/device/controller/gbcart.rs:93:10	init:89	.unwrap()
+1f97b10	1f9823c	1f9811a	02097b10	src/device/controller/gbcart.rs:97:30	init:89	gb_cart.ram = ram[..ram.len() - 44].to_vec();
+1f97b10	1f9823c	1f9812f	02097b10	src/device/controller/gbcart.rs:113:31	init:89	u32::from_le_bytes(ram[offset..offset + 4].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f98142	02097b10	src/device/controller/gbcart.rs:115:31	init:89	u32::from_le_bytes(ram[offset + 4..offset + 8].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f98158	02097b10	src/device/controller/gbcart.rs:117:31	init:89	u32::from_le_bytes(ram[offset + 8..offset + 12].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f9816e	02097b10	src/device/controller/gbcart.rs:119:31	init:89	u32::from_le_bytes(ram[offset + 12..offset + 16].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f98181	02097b10	src/device/controller/gbcart.rs:121:31	init:89	u32::from_le_bytes(ram[offset + 16..offset + 20].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f98197	02097b10	src/device/controller/gbcart.rs:124:31	init:89	u32::from_le_bytes(ram[offset + 20..offset + 24].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f981aa	02097b10	src/device/controller/gbcart.rs:126:31	init:89	u32::from_le_bytes(ram[offset + 24..offset + 28].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f981c0	02097b10	src/device/controller/gbcart.rs:128:31	init:89	u32::from_le_bytes(ram[offset + 28..offset + 32].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f981d3	02097b10	src/device/controller/gbcart.rs:130:31	init:89	u32::from_le_bytes(ram[offset + 32..offset + 36].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f981e9	02097b10	src/device/controller/gbcart.rs:132:31	init:89	u32::from_le_bytes(ram[offset + 36..offset + 40].try_into().unwrap()) as u8;
+1f97b10	1f9823c	1f981fc	02097b10	src/device/controller/gbcart.rs:137:31	init:89	u32::from_le_bytes(ram[offset + 40..offset + 44].try_into().unwrap()) as i64
+1f98240	1f98e90	1f987ab	02098240	src/device/controller/gbcart.rs:176:35	save:164	f.write_all(&gb_cart.ram).unwrap();
+1f98240	1f98e90	1f987f8	02098240	src/device/controller/gbcart.rs:180:18	save:164	.unwrap();
+1f98240	1f98e90	1f98845	02098240	src/device/controller/gbcart.rs:182:18	save:164	.unwrap();
+1f98240	1f98e90	1f98892	02098240	src/device/controller/gbcart.rs:184:18	save:164	.unwrap();
+1f98240	1f98e90	1f988df	02098240	src/device/controller/gbcart.rs:186:18	save:164	.unwrap();
+1f98240	1f98e90	1f9892c	02098240	src/device/controller/gbcart.rs:188:18	save:164	.unwrap();
+1f98240	1f98e90	1f98979	02098240	src/device/controller/gbcart.rs:191:18	save:164	.unwrap();
+1f98240	1f98e90	1f989c6	02098240	src/device/controller/gbcart.rs:193:18	save:164	.unwrap();
+1f98240	1f98e90	1f98a13	02098240	src/device/controller/gbcart.rs:195:18	save:164	.unwrap();
+1f98240	1f98e90	1f98a60	02098240	src/device/controller/gbcart.rs:197:18	save:164	.unwrap();
+1f98240	1f98e90	1f98aad	02098240	src/device/controller/gbcart.rs:199:18	save:164	.unwrap();
+1f98240	1f98e90	1f98ae4	02098240	src/device/controller/gbcart.rs:205:18	save:164	.unwrap()
+1f98240	1f98e90	1f98b31	02098240	src/device/controller/gbcart.rs:208:51	save:164	f.write_all(&timestamp.to_le_bytes()).unwrap();
+1f98240	1f98e90	1f98b5d	02098240	src/device/controller/gbcart.rs:210:23	save:164	f.flush().unwrap();
+1f99810	1f99895	1f99880	02099810	src/ui/input.rs:217:22	set_rumble:216	let controller = ui.input.controllers[channel].game_controller;
+1f998a0	1f9a3b3	1f99ba9	020998a0	src/device/cart/sc64.rs:148:33	write_regs:63	panic!(
+1f998a0	1f9a3b3	1f9a1d8	020998a0	src/device/cart/sc64.rs:384:42	write_regs:63	char::from_u32(value & mask).unwrap()
+1f998a0	1f9a3b3	1f9a232	020998a0	src/device/cart/sc64.rs:380:14	write_regs:63	_ => panic!(
+1f998a0	1f9a3b3	1f9a244	020998a0	src/device/cart/sc64.rs:85:52	write_regs:63	match char::from_u32(value & mask).unwrap() {
+1f998a0	1f9a3b3	1f9a272	020998a0	src/device/cart/sc64.rs:372:25	write_regs:63	panic!(
+1f998a0	1f9a3b3	1f9a2a3	020998a0	src/device/cart/sc64.rs:364:33	write_regs:63	panic!(
+1f998a0	1f9a3b3	1f9a2d2	020998a0	src/device/cart/sc64.rs:330:29	write_regs:63	"panic!(""Unknown address {address:#x} for SC64 m command"");"
+1f998a0	1f9a3b3	1f9a303	020998a0	src/device/cart/sc64.rs:289:33	write_regs:63	"panic!(""Unknown address {address:#x} for SC64 M command"");"
+1f998a0	1f9a3b3	1f9a336	020998a0	src/device/cart/sc64.rs:126:41	write_regs:63	panic!(
+1f998a0	1f9a3b3	1f9a348	020998a0	src/device/cart/sc64.rs:349:62	write_regs:63	device.cart.sc64.writeback_sector[i] = device::memory::data_read(
+1f998a0	1f9a3b3	1f9a358	020998a0	src/device/cart/sc64.rs:94:29	write_regs:63	device.cart.sc64.cfg[device.cart.sc64.regs[SC64_DATA0_REG] as usize]
+1f998a0	1f9a3b3	1f9a36a	020998a0	src/device/cart/sc64.rs:135:34	write_regs:63	&mut device.cart.sc64.cfg
+1f9a3c0	1f9a50b	1f9a4c3	0209a3c0	src/device/cart/sc64.rs:42:70	format_sdcard:38	fatfs::format_volume(buf, fatfs::FormatVolumeOptions::new()).unwrap();
+1f9a850	1f9a8c0	1f9a874	0209a850	src/device/cart/sc64.rs:404:36	read_mem:389	device.cart.sc64.buffer[masked_address..masked_address + 4]
+1f9a850	1f9a8c0	1f9a8ad	0209a850	src/device/cart/sc64.rs:397:48	read_mem:389	device.ui.storage.saves.eeprom.data[masked_address..masked_address + 4]
+1f9ab40	1f9abcf	1f9abbd	0209ab40	src/device/cart/sc64.rs:59:14	read_regs:46	"_ => panic!(""unknown read reg {reg} address {address:#x}""),"
+1f9abd0	1f9ac92	1f9ac66	0209abd0	src/device/cart/sc64.rs:426:36	write_mem:411	device.cart.sc64.buffer[masked_address..masked_address + 4]
+1f9abd0	1f9ac92	1f9ac7c	0209abd0	src/device/cart/sc64.rs:415:48	write_mem:411	device.ui.storage.saves.eeprom.data[masked_address..masked_address + 4]
+1fd3a20	1fd3bad	1fd3b69	020d3a20	src/ui/usb.rs:170:25	send_to_usb:169	usb_tx.send(buffer).unwrap();
+1fd3bb0	1fd3e15	1fd3db1	020d3bb0	src/ui/usb.rs:170:25	send_to_usb:169	usb_tx.send(buffer).unwrap();
+1fd3e20	1fd3fe5	1fd3f4a	020d3e20	src/ui/usb.rs:120:18	init:104	let handle = tokio::spawn(async move {
+1fd3ff0	1fd4190	1fd4036	020d3ff0	src/ui/usb.rs:158:9	close:150	tokio::task::spawn(async move {
+1fd4190	1fd4832	1fd4720	020d4190	src/device/controller/mempak.rs:47:51	format_mempak:8	if device.ui.storage.saves.mempak.data[offset..offset + MEMPAK_SIZE] != [0; MEMPAK_SIZE]
+1fd4190	1fd4832	1fd4737	020d4190	src/device/controller/mempak.rs:63:52	format_mempak:8	device.ui.storage.saves.mempak.data[offset + i] = 0x00;
+1fd4190	1fd4832	1fd479e	020d4190	src/device/controller/mempak.rs:64:52	format_mempak:8	device.ui.storage.saves.mempak.data[offset + i + 1] = 0x03;
+1fd4190	1fd4832	1fd47bd	020d4190	src/device/controller/mempak.rs:64:52	format_mempak:8	device.ui.storage.saves.mempak.data[offset + i + 1] = 0x03;
+1fd4190	1fd4832	1fd47dc	020d4190	src/device/controller/mempak.rs:64:52	format_mempak:8	device.ui.storage.saves.mempak.data[offset + i + 1] = 0x03;
+1fd4190	1fd4832	1fd47f8	020d4190	src/device/controller/mempak.rs:78:52	format_mempak:8	device.ui.storage.saves.mempak.data[offset + i] = 0;
+1fd4840	1fd48be	1fd48ab	020d4840	src/device/controller/mempak.rs:101:44	write:98	device.ui.storage.saves.mempak.data[offset..offset + data.len()].copy_from_slice(data);
+1fd48c0	1fd4e52	1fd4e28	020d48c0	src/device/cart/patches.rs:251:24	apply:3	device.cart.rom[offset..offset + 4].copy_from_slice(&instruction.to_be_bytes());
+1fd48c0	1fd4e52	1fd4e38	020d48c0	src/device/cart/patches.rs:254:20	apply:3	device.cart.rom[0x10..0x18].copy_from_slice(&checksum.to_be_bytes());
+202b7e0	202b9e6	202b9a3	0212b7e0	src/ui/input.rs:217:22	set_rumble:216	let controller = ui.input.controllers[channel].game_controller;
+202b7e0	202b9e6	202b9b8	0212b7e0	src/device/controller.rs:167:24	pak_switch_event:152	if device.transferpaks[i].cart.rom.is_empty() {
+202b9f0	202bddb	202bd7e	0212b9f0	src/device/controller/mempak.rs:92:66	read:84	data.copy_from_slice(&device.ui.storage.saves.mempak.data[offset..offset + PAK_CHUNK_SIZE]);
+202b9f0	202bddb	202bd8b	0212b9f0	src/device/controller.rs:40:20	process:34	let pak_type = device.pif.channels[channel].pak_type;
+202b9f0	202bddb	202bda0	0212b9f0	src/device/controller.rs:41:11	process:34	match tx[0] {
+202b9f0	202bddb	202bdb1	0212b9f0	src/device/controller.rs:54:31	process:34	netplay.inputs[channel]
+202b9f0	202bddb	202bdc4	0212b9f0	src/device/controller/bk2.rs:87:65	input:85	data: self.frames.get(self.frame).map_or(0, |frame| frame[port]),
+202d9d0	202db96	202db81	0212d9d0	src/device/rdp.rs:77:14	read_regs_dpc:51	_ => device.rdp.regs_dpc[reg as usize],
+202f0a0	202f354	202f31f	0212f0a0	src/device/pif.rs:104:30	update_pif_ram:94	let packet = &mut ram[header..PIF_COMMAND];
+202f0a0	202f354	202f33c	0212f0a0	src/device/controller.rs:142:24	start_pak_switch:137	let channel = &mut device.pif.channels[port];
+202f580	202f60c	202f5db	0212f580	src/device/pif.rs:70:27	read_mem:53	device.pif.ram[masked_address..masked_address + 4]
+202f580	202f60c	202f5f4	0212f580	src/device/pif.rs:63:27	read_mem:53	device.pif.rom[masked_address..masked_address + 4]
+202f610	202f6af	202f684	0212f610	src/device/pif.rs:84:23	write_mem:77	device.pif.ram[masked_address..masked_address + 4]
+202f610	202f6af	202f69d	0212f610	src/device/pif.rs:80:9	write_mem:77	"panic!(""write to pif rom"")"
+209c090	209cbbc	209c87a	0219c090	src/ui/vru.rs:12:44	prompt_for_match:5	let vru_dialog = gui::VruDialog::new().unwrap();
+209c090	209cbbc	209c96b	0219c090	src/ui/vru.rs:39:22	prompt_for_match:5	vru_dialog.run().unwrap();
+209d150	209d1fe	209d1c4	0219d150	src/ui/video.rs:311:57	onscreen_message:309	let c_message = std::ffi::CString::new(message).unwrap();
+209d200	209d832	209d59e	0219d200	src/ui/video.rs:151:5	fps_counter:148	tokio::spawn(async move {
+209d200	209d832	209d5ff	0219d200	src/ui.rs:207:13	ttf_init:204	"panic!(""Could not initialize TTF"");"
+209d200	209d832	209d611	0219d200	src/ui/video.rs:141:13	init:37	"panic!(""Failed to init parallel-rdp."");"
+209d200	209d832	209d634	0219d200	src/ui/video.rs:149:45	fps_counter:148	let mut fps_rx = ui.video.fps_rx.take().unwrap();
+209d200	209d832	209d64b	0219d200	src/ui/video.rs:150:45	fps_counter:148	let mut vis_rx = ui.video.vis_rx.take().unwrap();
+209d200	209d832	209d6fe	0219d200	src/ui/video.rs:105:9	init:37	panic!(
+209d200	209d832	209d777	0219d200	src/ui/video.rs:116:9	init:37	panic!(
+209d200	209d832	209d7b9	0219d200	src/ui/video.rs:110:65	init:37	unsafe { std::ffi::CStr::from_ptr(err).to_str().unwrap() }
+209d200	209d832	209d7c2	0219d200	src/ui/video.rs:121:65	init:37	unsafe { std::ffi::CStr::from_ptr(err).to_str().unwrap() }
+209f940	209f95a	209f948	0219f940	src/device/rsp_vu_instructions.rs:935:5	reserved:934	"panic!(""rsp vu reserved"")"
+212ddb0	212e798	212e150	0222ddb0	src/ui/gui.rs:606:16	app_window:562	if tokio::time::timeout(std::time::Duration::from_secs(2), async {
+212ddb0	212e798	212e487	0222ddb0	src/ui/gui.rs:606:16	app_window:562	if tokio::time::timeout(std::time::Duration::from_secs(2), async {
+212ddb0	212e798	212e56f	0222ddb0	src/ui/gui.rs:605:52	app_window:562	tokio::runtime::Handle::current().block_on(async {
+212ddb0	212e798	212e584	0222ddb0	src/ui/gui.rs:605:52	app_window:562	tokio::runtime::Handle::current().block_on(async {
+217bdf0	217c221	217c17a	0227bdf0	src/ui/input_profile.rs:692:22	get_binding_text:673	.unwrap()
+217bdf0	217c221	217c1ab	0227bdf0	src/ui/input_profile.rs:703:26	get_binding_text:673	.unwrap()
+217bdf0	217c221	217c1dc	0227bdf0	src/ui/input_profile.rs:682:22	get_binding_text:673	.unwrap()
+217c230	217c52a	217c4f0	0227c230	src/ui/input_profile.rs:652:84	draw_binding_text:639	"let gather_text = std::ffi::CString::new(format!(""{}..."", gather)).unwrap();"
+217c6c0	217f6b0	217d4e5	0227c6c0	src/ui/input_profile.rs:446:25	draw_profile_screen:168	profile.inputs[selected.0][selected.1] = Some(
+217c6c0	217f6b0	217f1e0	0227c6c0	src/ui/input_profile.rs:582:81	render_screen:508	std::ffi::CString::new(get_binding_text(&profile.inputs[i][0])).unwrap();
+217c6c0	217f6b0	217f21e	0227c6c0	src/ui/input_profile.rs:587:81	render_screen:508	std::ffi::CString::new(get_binding_text(&profile.inputs[i][1])).unwrap();
+217c6c0	217f6b0	217f2d9	0227c6c0	src/ui/input_profile.rs:572:53	render_screen:508	let c_text = std::ffi::CString::new(*label).unwrap();
+217c6c0	217f6b0	217f314	0227c6c0	src/ui.rs:207:13	ttf_init:204	"panic!(""Could not initialize TTF"");"
+217c6c0	217f6b0	217f34b	0227c6c0	src/ui/input_profile.rs:74:67	configure_input_profile:28	"let title = std::ffi::CString::new(""configure input profile"").unwrap();"
+217c6c0	217f6b0	217f36d	0227c6c0	src/ui/input_profile.rs:91:9	configure_input_profile:28	"panic!(""Could not create window and renderer"")"
+217c6c0	217f6b0	217f382	0227c6c0	src/ui/input_profile.rs:94:9	configure_input_profile:28	"panic!(""Could not show window"")"
+217c6c0	217f6b0	217f427	0227c6c0	src/ui/input_profile.rs:231:25	draw_profile_screen:168	profile.inputs[selected.0][selected.1] = Some(
+217c6c0	217f6b0	217f430	0227c6c0	src/ui/input_profile.rs:295:25	draw_profile_screen:168	profile.inputs[selected.0][selected.1] =
+217c6c0	217f6b0	217f439	0227c6c0	src/ui/input_profile.rs:348:29	draw_profile_screen:168	profile.inputs[selected.0][selected.1] = Some(
+217c6c0	217f6b0	217f442	0227c6c0	src/ui/input_profile.rs:402:29	draw_profile_screen:168	profile.inputs[selected.0][selected.1] = Some(
+217c6c0	217f6b0	217f44b	0227c6c0	src/ui/input_profile.rs:272:29	draw_profile_screen:168	profile.inputs[selected.0][selected.1] =
+217f6b0	217f6e1	217f6d4	0227f6b0	src/device/is_viewer.rs:12:37	read_mem:5	device.cart.is_viewer_buffer[masked_address..masked_address + 4]
+217f6f0	217f7bd	217f798	0227f6f0	src/device/is_viewer.rs:23:42	write_mem:18	&device.cart.is_viewer_buffer[0x20_usize..(0x20 + length) as usize],
+217f6f0	217f7bd	217f7aa	0227f6f0	src/device/is_viewer.rs:30:41	write_mem:18	device.cart.is_viewer_buffer[masked_address..masked_address + 4]
+21d2aa0	21d52b1	21d51cf	022d2aa0	src/device.rs:139:75	set_rng:138	rand::rngs::Xoshiro256PlusPlus::try_from_rng(&mut rand::rngs::SysRng).unwrap()
+21e6820	21e7b02	21e75ca	022e6820	src/device.rs:205:48	get_rom_contents:192	let mut file = archive.by_index(i).unwrap();
+21e6820	21e7b02	21e75e9	022e6820	src/device.rs:206:59	get_rom_contents:192	if let Some(extension) = file.enclosed_name().unwrap().extension()
+21e6820	21e7b02	21e7645	022e6820	src/device.rs:175:51	swap_rom:166	let temp = u16::from_ne_bytes(contents[i..i + 2].try_into().unwrap());
+21e6820	21e7b02	21e7663	022e6820	src/device.rs:183:51	swap_rom:166	let temp = u32::from_ne_bytes(contents[i..i + 4].try_into().unwrap());
+21e6820	21e7b02	21e767b	022e6820	src/device.rs:167:43	swap_rom:166	let test = u32::from_be_bytes(contents[0..4].try_into().unwrap());
+21e6820	21e7b02	21e76d1	022e6820	src/device.rs:203:58	get_rom_contents:192	let mut archive = zip::ZipArchive::new(zip_file).unwrap();
+21e6820	21e7b02	21e76f3	022e6820	src/device.rs:207:77	get_rom_contents:192	&& N64_EXTENSIONS_UNCOMPRESSED.contains(&extension.to_str().unwrap())
+21e6820	21e7b02	21e7769	022e6820	src/device.rs:224:92	get_rom_contents:192	sevenz_rust2::ArchiveReader::new(sevenz_file, sevenz_rust2::Password::empty()).unwrap();
+21e6820	21e7b02	21e77b5	022e6820	src/device.rs:245:14	get_rom_contents:192	".expect(""ok"");"
+21e6820	21e7b02	21e77ed	022e6820	src/device.rs:210:22	get_rom_contents:192	".expect(""could not read zip file"");"
+21e6820	21e7b02	21e7827	022e6820	src/device.rs:202:55	get_rom_contents:192	let zip_file = std::fs::File::open(file_path).unwrap();
+21e6820	21e7b02	21e7874	022e6820	src/device.rs:222:58	get_rom_contents:192	let sevenz_file = std::fs::File::open(file_path).unwrap();
+21e6820	21e7b02	21e78ab	022e6820	src/device.rs:250:55	get_rom_contents:192	let mut file = std::fs::File::open(file_path).unwrap();
+21e6820	21e7b02	21e78e0	022e6820	src/device.rs:251:41	get_rom_contents:192	file.read_to_end(&mut contents).unwrap();
+21e7b10	21e8768	21e864e	022e7b10	src/device.rs:155:10	init_rng_rtc:142	.unwrap()
+21e7b10	21e8768	21e8666	022e7b10	src/device.rs:139:75	set_rng:138	rand::rngs::Xoshiro256PlusPlus::try_from_rng(&mut rand::rngs::SysRng).unwrap()
+21e7b10	21e8768	21e8690	022e7b10	src/device/cart/rom.rs:150:12	is_system_pal:147	if rom_contents[0x3E] == i {
+21e7b10	21e8768	21e86a7	022e7b10	src/device/controller/vru.rs:43:23	reset_vru:41	if device.cart.rom[0x3E] == /* Japan */ 0x4A || device.cart.rom[0x3E] == /* Demo */ 0x00 {
+21ec1c0	21ec3c5	21ec37f	022ec1c0	src/ui/gui.rs:128:30	local_game_window:113	.unwrap()
+21ec1c0	21ec3c5	21ec38e	022ec1c0	src/ui/gui.rs:126:30	local_game_window:113	.unwrap()
+21f9c90	21f9f8b	21f9f0e	022f9c90	src/device.rs:232:85	get_rom_contents:192	&& N64_EXTENSIONS_UNCOMPRESSED.contains(&extension.to_str().unwrap())
+21f9c90	21f9f8b	21f9f30	022f9c90	src/device.rs:236:30	get_rom_contents:192	".expect(""could not read zip file"");"

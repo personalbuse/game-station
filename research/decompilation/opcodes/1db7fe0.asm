@@ -1,0 +1,9 @@
+01eb7fe0	MOVZX EAX,SI
+01eb7fe3	MOV ECX,ESI
+01eb7fe5	SHR ECX,0x12
+01eb7fe8	AND ECX,0xf8
+01eb7fee	SHR ESI,0xd
+01eb7ff1	AND ESI,0xf8
+01eb7ff7	OR RAX,qword ptr [RDI + RCX*0x1 + 0x48b80]
+01eb7fff	MOV qword ptr [RDI + RSI*0x1 + 0x48b80],RAX
+01eb8007	RET

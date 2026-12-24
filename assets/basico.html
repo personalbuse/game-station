@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game-Station · Cliente ligero</title>
+<link rel="stylesheet" href="/assets/basico.css">
+<script defer src="/assets/basico-config.js"></script>
+<script defer src="/assets/basico.js"></script>
+</head>
+<body>
+<header id="topbar">
+  <span class="brand"><b>✚</b>Game-Station <small>cliente ligero</small></span>
+  <nav aria-label="Secciones">
+    <button id="nav-inicio" class="active" type="button">Inicio</button>
+    <button id="nav-library" type="button">Biblioteca</button>
+    <button id="nav-players" type="button">Jugadores</button>
+    <button id="nav-settings" type="button">Ajustes</button>
+    <button id="nav-game" type="button" hidden>Partida</button>
+  </nav>
+  <span id="connection" class="conn">Conectando…</span>
+</header>
+
+<main id="main">
+  <p id="notice" class="notice" role="status"></p>
+
+  <section id="view-inicio">
+    <div id="inicio-phone" class="hero">
+      <div>
+        <small>MANDO DE JUGADOR 1</small>
+        <h1>Escanea para usar tu celular como mando</h1>
+        <p id="hero-text">Conecta tu celular a la misma red que la TV.</p>
+        <button id="retry-phones" type="button" hidden>Reintentar</button>
+      </div>
+      <img id="qr-j1" class="pair-qr" alt="QR del jugador 1" hidden>
+    </div>
+    <p id="j1-connected" class="connected" hidden>Jugador 1 conectado</p>
+    <section class="shelf" id="shelf-recent" hidden>
+      <h2>Recientes</h2>
+      <div id="games-recent" class="grid"></div>
+    </section>
+    <section class="shelf" id="shelf-favorites" hidden>
+      <h2>Favoritos</h2>
+      <div id="games-favorites" class="grid"></div>
+    </section>
+    <section class="shelf" id="shelf-library">
+      <h2>Biblioteca</h2>
+      <div id="games-inicio" class="grid"></div>
+    </section>
+    <p id="inicio-empty" class="muted" hidden>La biblioteca está vacía.</p>
+    <button id="import-games-main" type="button">Importar juegos</button>
+  </section>
+
+  <section id="view-library" hidden>
+    <div class="row">
+      <h1>Biblioteca</h1>
+      <button id="refresh-games" type="button">Actualizar</button>
+      <button id="refresh-covers" type="button">Buscar portadas</button>
+    </div>
+    <div class="row">
+      <button id="open-search" type="button">Buscar por nombre</button>
+      <label class="filter-label">Filtrar
+        <select id="filter" aria-label="Filtrar">
+          <option value="">Todos</option>
+          <option value="fav">Favoritos</option>
+          <option value="n64">N64</option>
+          <option value="nes">NES</option>
+          <option value="snes">SNES</option>
+          <option value="gb">Game Boy</option>
+          <option value="gbc">Game Boy Color</option>
+          <option value="gba">Game Boy Advance</option>
+          <option value="genesis">Mega Drive / Genesis</option>
+          <option value="sms">Master System</option>
+          <option value="gg">Game Gear</option>
+          <option value="pce">PC Engine</option>
+          <option value="ngp">Neo Geo Pocket</option>
+          <option value="ngpc">Neo Geo Pocket Color</option>
+          <option value="ws">WonderSwan</option>
+          <option value="wsc">WonderSwan Color</option>
+          <option value="ps1">PlayStation 1</option>
+          <option value="PAL">PAL</option>
+          <option value="NTSC">NTSC</option>
+        </select>
+      </label>
+      <button id="import-games" type="button">Importar juegos</button>
+    </div>
+    <div id="games" class="grid"></div>
+    <p id="library-empty" class="muted" hidden>La biblioteca está vacía.</p>
+    <p id="library-no-match" class="muted" hidden>No hay juegos en esta selección.</p>
+    <p class="muted">Cliente ligero sin WebAssembly para navegadores de TV. Durante la partida usa las flechas, WASD, Z/X, Q/E, Espacio, Enter e IJKL; Esc o Atrás abre la pausa.</p>
+  </section>
+
+  <section id="view-players" hidden>
+    <h1>Sala de jugadores</h1>
+    <p>Asigna un dispositivo a cada jugador.</p>
+    <p id="players-error" class="notice" role="status"></p>
+    <div id="players" class="grid"></div>
+    <div class="row">
+      <button id="toggle-phones" type="button">Conectar celulares</button>
+    </div>
+    <details>
+      <summary>Controles por consola</summary>
+      <p>Teclado general · Flechas para la dirección · Z = B, X = A, A = Y, S = X · Q y E = L y R · Intro = Start · Shift derecho = Select. En N64 se conserva WASD, IJKL, Espacio y Q/E. Esc o Atrás abre la pausa.</p>
+      <p>PlayStation · El mando físico usa las palancas izquierda y derecha como analógicas; la cruceta y los botones funcionan en todas las consolas.</p>
+      <p><b>N64</b> · → ← ↓ ↑ · Start · Z · B · A · C→ C← C↓ C↑ · R · L</p>
+      <p><b>PlayStation 1</b> · Necesita tu propia BIOS (scph5501.bin, scph5500.bin o scph5502.bin) en la carpeta bios/ del servidor. Los discos CUE/BIN/M3U se importan dentro de un único .zip.</p>
+    </details>
+    <p class="muted">Jugadores disponibles en la selección actual: 4</p>
+  </section>
+
+  <section id="view-settings" hidden>
+    <h1>Ajustes</h1>
+    <article class="settings">
+      <h2>Backend N64</h2>
+      <p>Gopher64 es el valor predeterminado. Mupen64Plus usa OpenGL GLideN64 y guarda sus partidas y estados por separado.</p>
+      <div class="row" id="backend-options" role="group" aria-label="Backend N64">
+        <button type="button" id="backend-gopher64" data-backend="gopher64" aria-pressed="true">Gopher64</button>
+        <button type="button" id="backend-mupen64plus" data-backend="mupen64plus" aria-pressed="false">Mupen64Plus</button>
+      </div>
+      <label class="settings-range">Volumen <span id="volume-value">75</span>
+        <input id="volume-range" type="range" min="0" max="100" step="5" value="75">
+      </label>
+      <p class="muted">La selección de backend se guarda en el servidor y se aplica a los próximos juegos. Usa las flechas y Enter del mando de la TV.</p>
+    </article>
+  </section>
+</main>
+
+<div id="modal-overlay" hidden>
+  <div id="modal-box" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+</div>
+
+<section id="game-stage" hidden tabindex="-1">
+  <img id="screen" alt="Vídeo de la partida">
+  <button id="pause-button" class="stage-pause" type="button" aria-label="Pausa">Ⅱ Pausa</button>
+  <div id="pause-overlay" hidden>
+    <div class="game-menu" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <h2 id="pause-title">Partida en pausa</h2>
+      <button type="button" id="resume-button" class="primary">Continuar</button>
+      <button type="button" id="save-battery-button">Guardar</button>
+      <button type="button" id="audio-button">Activar audio</button>
+      <button type="button" id="fullscreen-button">Pantalla completa</button>
+      <div id="slot-options" class="slots" role="group" aria-label="Ranura de estado">
+        <button type="button" data-slot="1" aria-pressed="true">Ranura 1</button>
+        <button type="button" data-slot="2" aria-pressed="false">Ranura 2</button>
+        <button type="button" data-slot="3" aria-pressed="false">Ranura 3</button>
+        <button type="button" data-slot="4" aria-pressed="false">Ranura 4</button>
+      </div>
+      <button type="button" id="save-state-button">Guardar estado</button>
+      <button type="button" id="load-state-button">Cargar estado</button>
+      <div id="disc-options" hidden>
+        <p id="disc-status"></p>
+        <button type="button" id="disc-prev">Disco anterior</button>
+        <button type="button" id="disc-next">Disco siguiente</button>
+      </div>
+      <button type="button" id="stop-button">Cerrar partida</button>
+      <label class="settings-range">Volumen <span id="pause-volume-value">75</span>
+        <input id="pause-volume" type="range" min="0" max="100" step="5" value="75">
+      </label>
+      <p id="game-status" class="game-status" role="status"></p>
+      <p id="game-info" class="game-info"></p>
+    </div>
+  </div>
+</section>
+</body>
+</html>

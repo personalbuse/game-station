@@ -1,0 +1,89 @@
+03f0b440	PUSH R14
+03f0b442	PUSH RBX
+03f0b443	SUB RSP,0x1e8
+03f0b44a	MOV RBX,RDI
+03f0b44d	LEA RSI,[0x41924d0]
+03f0b454	MOV EDX,0x40050
+03f0b459	CALL 0x03fdfba0
+03f0b45e	MOV RSI,qword ptr [0x041d2530]
+03f0b465	TEST RSI,RSI
+03f0b468	JZ 0x03f0b47b
+03f0b46a	LEA RDI,[RBX + 0x40050]
+03f0b471	MOV EDX,0x1000
+03f0b476	CALL 0x03fdfba0
+03f0b47b	MOV RSI,qword ptr [0x041d2538]
+03f0b482	MOV R14,qword ptr [0x041924c8]
+03f0b489	TEST RSI,RSI
+03f0b48c	JZ 0x03f0b4a2
+03f0b48e	LEA RDI,[RBX + 0x41050]
+03f0b495	MOV RAX,qword ptr [R14 + 0x10]
+03f0b499	MOV RDX,qword ptr [RAX + 0x68]
+03f0b49d	CALL 0x03fdfba0
+03f0b4a2	VXORPS XMM0,XMM0,XMM0
+03f0b4a6	VMOVUPS ymmword ptr [RSP + 0x48],YMM0
+03f0b4ac	VMOVUPS ymmword ptr [RSP + 0x68],YMM0
+03f0b4b2	VMOVUPS ymmword ptr [RSP + 0x88],YMM0
+03f0b4bb	VMOVUPS ymmword ptr [RSP + 0x1c0],YMM0
+03f0b4c4	VMOVUPS ymmword ptr [RSP + 0x1a8],YMM0
+03f0b4cd	VMOVUPS ymmword ptr [RSP + 0x188],YMM0
+03f0b4d6	VMOVUPS ymmword ptr [RSP + 0x168],YMM0
+03f0b4df	VMOVUPS ymmword ptr [RSP + 0x148],YMM0
+03f0b4e8	VMOVUPS ymmword ptr [RSP + 0x128],YMM0
+03f0b4f1	VMOVUPS ymmword ptr [RSP + 0x108],YMM0
+03f0b4fa	VMOVUPS ymmword ptr [RSP + 0xe8],YMM0
+03f0b503	VMOVUPS ymmword ptr [RSP + 0xc8],YMM0
+03f0b50c	VMOVUPS ymmword ptr [RSP + 0xa8],YMM0
+03f0b515	MOV byte ptr [RSP + 0x65],0x2
+03f0b51a	VXORPS XMM0,XMM0,XMM0
+03f0b51e	VMOVUPS xmmword ptr [RSP + 0x66],XMM0
+03f0b524	VMOVUPS xmmword ptr [RSP + 0x75],XMM0
+03f0b52a	MOV byte ptr [RSP + 0x85],0x2
+03f0b532	VMOVUPS xmmword ptr [RSP + 0x86],XMM0
+03f0b53b	VMOVUPS xmmword ptr [RSP + 0x95],XMM0
+03f0b544	MOV byte ptr [RSP + 0xa5],0x2
+03f0b54c	VMOVUPS xmmword ptr [RSP + 0xb5],XMM0
+03f0b555	VMOVUPS xmmword ptr [RSP + 0xa6],XMM0
+03f0b55e	MOV byte ptr [RSP + 0xc5],0x2
+03f0b566	VMOVUPS xmmword ptr [RSP + 0xd5],XMM0
+03f0b56f	VMOVUPS xmmword ptr [RSP + 0xc6],XMM0
+03f0b578	MOV byte ptr [RSP + 0xe5],0x2
+03f0b580	VMOVUPS xmmword ptr [RSP + 0xf5],XMM0
+03f0b589	VMOVUPS xmmword ptr [RSP + 0xe6],XMM0
+03f0b592	MOV byte ptr [RSP + 0x105],0x2
+03f0b59a	VMOVUPS xmmword ptr [RSP + 0x115],XMM0
+03f0b5a3	VMOVUPS xmmword ptr [RSP + 0x106],XMM0
+03f0b5ac	MOV byte ptr [RSP + 0x125],0x2
+03f0b5b4	VMOVUPS xmmword ptr [RSP + 0x135],XMM0
+03f0b5bd	VMOVUPS xmmword ptr [RSP + 0x126],XMM0
+03f0b5c6	MOV byte ptr [RSP + 0x145],0x2
+03f0b5ce	MOV word ptr [RSP + 0x14a],0x0
+03f0b5d8	MOV dword ptr [RSP + 0x146],0x0
+03f0b5e3	VMOVUPS XMM0,xmmword ptr [R14 + 0x58070]
+03f0b5ec	VMOVAPS xmmword ptr [RSP],XMM0
+03f0b5f1	VMOVUPS YMM0,ymmword ptr [R14 + 0x58080]
+03f0b5fa	VMOVUPS ymmword ptr [RSP + 0x10],YMM0
+03f0b600	VMOVUPS XMM0,xmmword ptr [R14 + 0x580a0]
+03f0b609	VMOVAPS xmmword ptr [RSP + 0x30],XMM0
+03f0b60f	MOV RAX,qword ptr [R14 + 0x580b0]
+03f0b616	MOV qword ptr [RSP + 0x40],RAX
+03f0b61b	MOVZX EAX,byte ptr [R14 + 0x580b8]
+03f0b623	MOV byte ptr [RSP + 0x48],AL
+03f0b627	MOVZX EAX,byte ptr [R14 + 0x580b9]
+03f0b62f	MOV byte ptr [RSP + 0x49],AL
+03f0b633	ADD R14,0x40
+03f0b637	LEA RSI,[RSP + 0x4c]
+03f0b63c	MOV RDI,R14
+03f0b63f	VZEROUPPER
+03f0b642	CALL 0x03f9d810
+03f0b647	MOV RAX,qword ptr [0x041924c8]
+03f0b64e	MOV RAX,qword ptr [RAX + 0x10]
+03f0b652	MOV RAX,qword ptr [RAX + 0x68]
+03f0b656	LEA RDI,[RBX + RAX*0x1]
+03f0b65a	ADD RDI,0x41050
+03f0b661	MOV RSI,RSP
+03f0b664	MOV EDX,0x1e0
+03f0b669	CALL 0x03fdfba0
+03f0b66e	ADD RSP,0x1e8
+03f0b675	POP RBX
+03f0b676	POP R14
+03f0b678	RET

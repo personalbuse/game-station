@@ -1,0 +1,5 @@
+03f0b420	MOV RAX,qword ptr [0x041924c8]
+03f0b427	MOV RCX,qword ptr [RAX + 0x10]
+03f0b42b	MOV EAX,0x41230
+03f0b430	ADD RAX,qword ptr [RCX + 0x68]
+03f0b434	RET
