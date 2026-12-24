@@ -3,9 +3,9 @@
 use serde_json::{Value, json};
 use std::{io, path::PathBuf, process::Stdio, sync::Arc, time::Duration};
 use tokio::{
-    io::{AsyncBufReadExt, BufReader, Lines},
-    process::{Child, ChildStdout, Command},
-    sync::{Mutex, oneshot, watch},
+    io::{AsyncBufReadExt, AsyncWriteExt, BufReader, Lines},
+    process::{Child, ChildStdin, ChildStdout, Command},
+    sync::{Mutex, mpsc, oneshot, watch},
     task::JoinHandle,
     time::timeout,
 };
@@ -22,12 +22,14 @@ pub struct Bridge {
 struct Session {
     shutdown: oneshot::Sender<()>,
     reader: JoinHandle<()>,
+    commands: mpsc::UnboundedSender<String>,
 }
 
 fn offline() -> Value {
     json!({
         "running":false, "address":"", "connected":[false,false,false,false],
-        "controls":[[],[],[],[]], "qr":["","","",""]
+        "controls":[[],[],[],[]], "qr":["","","",""],
+        "home_request":0, "escape_request":0
     })
 }
 
@@ -101,10 +103,39 @@ impl Bridge {
             return Err(io::Error::other("Invalid Controller handshake"));
         }
         self.state.send_replace(snapshot);
+        let stdin = child
+            .stdin
+            .take()
+            .ok_or_else(|| io::Error::other("Controller stdin unavailable"))?;
         let (shutdown, signal) = oneshot::channel();
-        let reader = tokio::spawn(supervise(child, lines, self.state.clone(), signal));
-        *guard = Some(Session { shutdown, reader });
+        let (commands, commands_rx) = mpsc::unbounded_channel();
+        let reader = tokio::spawn(supervise(
+            child,
+            stdin,
+            lines,
+            self.state.clone(),
+            signal,
+            commands_rx,
+        ));
+        *guard = Some(Session {
+            shutdown,
+            reader,
+            commands,
+        });
         Ok(())
+    }
+
+    /// Send the automatic game profile to the running Controller adapter.
+    pub async fn set_profile(&self, profile: &str) -> io::Result<()> {
+        let guard = self.process.lock().await;
+        let Some(session) = guard.as_ref().filter(|session| !session.reader.is_finished()) else {
+            return Ok(());
+        };
+        let line = json!({"profile": profile}).to_string();
+        session
+            .commands
+            .send(line)
+            .map_err(|_| io::Error::new(io::ErrorKind::BrokenPipe, "Controller no disponible"))
     }
 
     pub async fn stop(&self) {
@@ -118,13 +149,23 @@ impl Bridge {
 
 async fn supervise(
     mut child: Child,
+    mut stdin: ChildStdin,
     mut lines: Lines<BufReader<ChildStdout>>,
     state: watch::Sender<Value>,
     mut shutdown: oneshot::Receiver<()>,
+    mut commands: mpsc::UnboundedReceiver<String>,
 ) {
     loop {
         let line = tokio::select! {
             _ = &mut shutdown => break,
+            Some(command) = commands.recv() => {
+                if stdin.write_all(command.as_bytes()).await.is_err()
+                    || stdin.write_all(b"\n").await.is_err()
+                {
+                    break;
+                }
+                continue;
+            }
             line = lines.next_line() => line,
         };
         let Ok(Some(line)) = line else { break };
@@ -132,7 +173,7 @@ async fn supervise(
             break;
         };
         state.send_modify(|snapshot| {
-            for key in ["controls", "connected", "home_request"] {
+            for key in ["controls", "connected", "home_request", "escape_request"] {
                 snapshot[key] = update[key].take();
             }
         });
@@ -140,7 +181,7 @@ async fn supervise(
     state.send_replace(offline());
     // EOF tells the adapter to gracefully release every button and close
     // sockets. Bound the wait in case the server has stalled.
-    drop(child.stdin.take());
+    drop(stdin);
     if timeout(Duration::from_secs(3), child.wait()).await.is_err() {
         let _ = child.kill().await;
     }

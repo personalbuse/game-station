@@ -145,7 +145,8 @@
       connected: [false, false, false, false],
       controls: [[], [], [], []],
       qr: ['', '', '', ''],
-      home_request: 0
+      home_request: 0,
+      escape_request: 0
     };
   }
 
@@ -189,6 +190,7 @@
     phones: offlinePhones(),
     phoneError: '',
     lastHomeRequest: null,
+    lastEscapeRequest: null,
     phoneWaitRelease: false,
     inputEvents: null,
     catalogEvents: null
@@ -1267,7 +1269,8 @@
         : prev.controls.map(function (list) { return list.slice(); }),
       qr: Array.isArray(snapshot.qr) && snapshot.qr.length === 4
         ? snapshot.qr.slice() : (running ? prev.qr.slice() : ['', '', '', '']),
-      home_request: typeof snapshot.home_request === 'number' ? snapshot.home_request : prev.home_request
+      home_request: typeof snapshot.home_request === 'number' ? snapshot.home_request : prev.home_request,
+      escape_request: typeof snapshot.escape_request === 'number' ? snapshot.escape_request : prev.escape_request
     };
     if (!fromSse) state.phoneError = '';
     if (next.running && !prev.running) state.phoneError = '';
@@ -1296,6 +1299,13 @@
     }
     state.lastHomeRequest = next.running ? next.home_request : null;
     if (homeRequested) handlePhoneHome();
+
+    var escapeRequested = false;
+    if (next.running && state.lastEscapeRequest !== null && next.escape_request > state.lastEscapeRequest) {
+      escapeRequested = true;
+    }
+    state.lastEscapeRequest = next.running ? next.escape_request : null;
+    if (escapeRequested) handlePhoneEscape();
 
     var held = next.controls[0] || [];
     var before = prev.controls[0] || [];
@@ -1345,6 +1355,7 @@
         state.phones = offlinePhones();
         state.phoneError = '';
         state.lastHomeRequest = null;
+        state.lastEscapeRequest = null;
         updatePhonesUI();
       }, function (error) {
         state.phoneError = friendlyError(error);
@@ -1377,6 +1388,10 @@
       renderInicioShelves();
       window.setTimeout(focusCurrentView, 0);
     }
+  }
+
+  function handlePhoneEscape() {
+    if (state.status.active && !state.status.paused) setPaused(true);
   }
 
   function connectInputEvents() {

@@ -40,6 +40,8 @@ En **Biblioteca**, **Importar juegos** muestra un QR para elegir archivos desde 
 
 En el celular de J1, abre **☰ → Volver al menú principal** para regresar a Inicio en la TV. Si hay una partida, queda en pausa. Selecciona el mismo juego para retomarla.
 
+En el mismo menú ☰ de J1 están **Escape · Pausar juego**, que pausa la partida y abre el menú de pausa igual que `Esc` en la TV, y **Perfil de juego**, con los perfiles NES, SNES, GB/GBC, GBA, PS1, N64 y N64 Pokémon Stadium. Al iniciar una partida se elige automáticamente el perfil de su consola; J1 puede cambiarlo a mano con una advertencia y el perfil automático se restaura al iniciar otro juego.
+
 Durante la partida, **Start + Select** en J1 o **Esc** en la TV abre la pausa. Desde ahí puedes continuar, ajustar el volumen, guardar el cartucho, guardar o cargar una de cuatro ranuras, cambiar de disco en juegos PS1 multidisco, cambiar a pantalla completa y cerrar la partida. El vídeo ocupa la ventana y conserva la relación de aspecto del juego. Si el navegador exige un gesto local para el sonido o la pantalla completa nativa, usa **Activar audio** o **Pantalla completa** desde la pausa en la TV. En **Más → Diagnóstico** puedes consultar FPS, cola de audio y latencia de entrada.
 
 ## Importación

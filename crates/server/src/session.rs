@@ -55,6 +55,26 @@ type LibraryHandle = Arc<StdMutex<Library>>;
 type Reply = std::result::Result<(), String>;
 type Api<T> = std::result::Result<T, Response>;
 
+/// Controller phone profile chosen automatically for a running game.
+pub(super) fn phone_profile(system: &str, name: &str) -> &'static str {
+    match system {
+        "nes" => "NES",
+        "snes" => "SNES",
+        "gb" | "gbc" => "GB/GBC",
+        "gba" => "GBA",
+        "ps1" => "PS1",
+        "n64" => {
+            let lower = name.to_lowercase();
+            if lower.contains("pokemon stadium") || lower.contains("pokémon stadium") {
+                "N64 Pokémon Stadium"
+            } else {
+                "N64"
+            }
+        }
+        _ => "Game-Station",
+    }
+}
+
 #[derive(Clone, Serialize, Default)]
 pub struct SessionStatus {
     pub active: bool,
@@ -1247,7 +1267,7 @@ async fn start(State(app): State<App>, Json(args): Json<Start>) -> Api<Json<Sess
     }
     let id = args.game_id.clone();
     let requested = args.core.clone();
-    let (descriptor, rom) = app
+    let (descriptor, rom, profile) = app
         .run(move |library| {
             library.scan()?;
             let game = library.game(&id)?;
@@ -1259,12 +1279,13 @@ async fn start(State(app): State<App>, Json(args): Json<Start>) -> Api<Json<Sess
             } else {
                 RomSource::Bytes(library.rom(&id)?)
             };
-            Ok((descriptor, rom))
+            Ok((descriptor, rom, phone_profile(descriptor.system, &game.name)))
         })
         .await
         .map_err(IntoResponse::into_response)?;
     // Permit recovery even if the preceding process stopped with an error.
-    app.sessions
+    if let Err(error) = app
+        .sessions
         .start(
             args.game_id,
             descriptor,
@@ -1273,7 +1294,11 @@ async fn start(State(app): State<App>, Json(args): Json<Start>) -> Api<Json<Sess
             app.library.clone(),
         )
         .await
-        .map_err(api_error)?;
+    {
+        let _ = app.bridge.set_profile("Game-Station").await;
+        return Err(api_error(error));
+    }
+    let _ = app.bridge.set_profile(profile).await;
     Ok(Json(app.sessions.status()))
 }
 async fn pause(State(app): State<App>, Json(args): Json<Pause>) -> Api<Json<SessionStatus>> {
@@ -1295,6 +1320,7 @@ async fn stop(State(app): State<App>) -> Api<Json<SessionStatus>> {
         .operation(Operation::Stop)
         .await
         .map_err(api_error)?;
+    let _ = app.bridge.set_profile("Game-Station").await;
     Ok(Json(app.sessions.status()))
 }
 async fn mapping(State(app): State<App>, Json(args): Json<Mappings>) -> Json<SessionStatus> {
@@ -1734,6 +1760,20 @@ mod tests {
             .enqueue(library.clone(), id.clone(), "state1".into(), Vec::new(), None)
             .is_err());
         assert!(!root.path().join("saves").join(format!("{id}.state1")).exists());
+    }
+
+    #[test]
+    fn automatic_phone_profiles_follow_system_and_stadium() {
+        assert_eq!(phone_profile("nes", "Super Mario Bros."), "NES");
+        assert_eq!(phone_profile("snes", "Chrono Trigger"), "SNES");
+        assert_eq!(phone_profile("gb", "Tetris"), "GB/GBC");
+        assert_eq!(phone_profile("gbc", "Link's Awakening"), "GB/GBC");
+        assert_eq!(phone_profile("gba", "Pokemon Emerald"), "GBA");
+        assert_eq!(phone_profile("ps1", "Gran Turismo 2"), "PS1");
+        assert_eq!(phone_profile("n64", "Mario Kart 64"), "N64");
+        assert_eq!(phone_profile("n64", "Pokemon Stadium 2 (USA)"), "N64 Pokémon Stadium");
+        assert_eq!(phone_profile("n64", "Pokémon Stadium"), "N64 Pokémon Stadium");
+        assert_eq!(phone_profile("genesis", "Sonic"), "Game-Station");
     }
 
     #[test]

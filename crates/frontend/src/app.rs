@@ -83,6 +83,8 @@ struct Phones {
     running: bool,
     #[serde(default)]
     home_request: u64,
+    #[serde(default)]
+    escape_request: u64,
     connected: [bool; 4],
     controls: [Vec<String>; 4],
     #[serde(default)]
@@ -432,8 +434,18 @@ fn listen(
             }
         }
     });
+    let escape_requested = RwSignal::new(false);
+    Effect::new(move |_| {
+        if escape_requested.get() && !menu.busy.get() {
+            escape_requested.set(false);
+            if menu.active.get_untracked() && !menu.paused.get_untracked() {
+                super::session::pause(true);
+            }
+        }
+    });
     // Treat the first SSE snapshot as a baseline, including after a TV reload.
     let mut last_home_request = None;
+    let mut last_escape_request = None;
     let mut wait_release = false;
     let receive = Closure::<dyn FnMut(MessageEvent)>::new(move |event: MessageEvent| {
         let Some(next) = event
@@ -449,6 +461,10 @@ fn listen(
             wait_release = true;
         }
         last_home_request = next.running.then_some(next.home_request);
+        if next.running && last_escape_request.is_some_and(|last| next.escape_request > last) {
+            escape_requested.set(true);
+        }
+        last_escape_request = next.running.then_some(next.escape_request);
         let connected = next.connected[0];
         let held = &next.controls[0];
         if connected && !previous.connected[0] {

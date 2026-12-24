@@ -557,6 +557,27 @@ async fn connect(state: State<App>, headers: HeaderMap) -> Result<Json<Value>> {
         .start_with_address(ip)
         .await
         .map_err(|err| Error::Controller(format!("No se pudo iniciar Controller. {err}")))?;
+    let status = state.sessions.status();
+    let profile = if status.active {
+        if let Some(id) = status.game_id {
+            state
+                .run(move |library| {
+                    Ok::<_, Error>(
+                        library
+                            .game(&id)
+                            .map(|game| session::phone_profile(game.system, &game.name))
+                            .unwrap_or("Game-Station"),
+                    )
+                })
+                .await
+                .unwrap_or("Game-Station")
+        } else {
+            "Game-Station"
+        }
+    } else {
+        "Game-Station"
+    };
+    let _ = state.bridge.set_profile(profile).await;
     Ok(phones(state).await)
 }
 async fn disconnect(State(app): State<App>) -> StatusCode {

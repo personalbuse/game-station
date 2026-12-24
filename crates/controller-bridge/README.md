@@ -17,6 +17,9 @@ El perfil de esta instancia está en `config/controller.json`. El adaptador cons
 | `qr` | Cuatro imágenes SVG en URI de datos, obtenidas de `/api/qr/{slot}` |
 | `connected` | Cuatro indicadores de sesión autenticada |
 | `controls` | Cuatro listas de botones mantenidos |
+| `escape_request` | Contador de peticiones de pausa enviadas desde el móvil |
+
+El adaptador expone además `/game-station/profiles` y `/game-station/profile` para consultar o cambiar el perfil de juego (solo J1), y recibe por la entrada estándar los comandos `{"profile":"NES"}` con el perfil automático de la partida en curso. Los perfiles conservan un layout por puesto y solo cambian los botones visibles, sus etiquetas y el layout inicial; Game-Station sigue traduciendo los nombres de los botones a cada consola.
 
 Los nombres distinguen mayúsculas y minúsculas. Se admiten `up down left right A B X Y L1 L2 R1 R2 Start Select`. El canal conserva el último estado y puede agrupar transiciones si el lector se retrasa. Trata los QR como invitaciones privadas. En el canal de entradas hacia el navegador se pueden omitir las imágenes después de la conexión.
 
